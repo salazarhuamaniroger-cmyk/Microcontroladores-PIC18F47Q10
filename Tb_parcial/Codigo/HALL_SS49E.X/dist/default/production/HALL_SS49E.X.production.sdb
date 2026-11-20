@@ -55,6 +55,8 @@
 [v ___fldiv __fldiv `(d  1 e 4 0 ]
 "8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
 [v ___flmul __flmul `(d  1 e 4 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+[v _strlen strlen `(ui  1 e 2 0 ]
 "15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
 [v ___wmul __wmul `(ui  1 e 2 0 ]
 "15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
@@ -63,7 +65,31 @@
 [v ___lmul __lmul `(ul  1 e 4 0 ]
 "91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
 [v ___omul __omul `(uo  1 e 8 0 ]
-"6 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
+"6 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+[v _POS_CURSOR POS_CURSOR `(v  1 e 1 0 ]
+"38
+[v _CURSOR_HOME CURSOR_HOME `(v  1 e 1 0 ]
+"63
+[v _CURSOR_ONOFF CURSOR_ONOFF `(v  1 e 1 0 ]
+"78
+[v _ESCRIBE_MENSAJE2 ESCRIBE_MENSAJE2 `(v  1 e 1 0 ]
+"89
+[v _ENVIA_CHAR ENVIA_CHAR `(v  1 e 1 0 ]
+"105
+[v _BORRAR_LCD BORRAR_LCD `(v  1 e 1 0 ]
+"110
+[v _LCD_CONFIG LCD_CONFIG `(v  1 e 1 0 ]
+"127
+[v _ENVIA_NIBBLE ENVIA_NIBBLE `(v  1 e 1 0 ]
+"137
+[v _ENVIA_LCD_CMD ENVIA_LCD_CMD `(v  1 e 1 0 ]
+"153
+[v _LEER_LCD LEER_LCD `(v  1 e 1 0 ]
+"193
+[v _LCD_INIT LCD_INIT `(v  1 e 1 0 ]
+"225
+[v _LCD_ESCRIBE_VAR_INT LCD_ESCRIBE_VAR_INT `(v  1 e 1 0 ]
+"6 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
 [v _configuracion configuracion `(v  1 e 1 0 ]
 "26
 [v _main main `(v  1 e 1 0 ]
@@ -85,6 +111,8 @@
 "19520
 [u S57 . 1 `S48 1 . 1 0 ]
 [v _ANSELAbits ANSELAbits `VES57  1 e 1 @3852 ]
+"20805
+[v _ANSELD ANSELD `VEuc  1 e 1 @3873 ]
 "21254
 [v _FVRCON FVRCON `VEuc  1 e 1 @3884 ]
 "24426
@@ -122,6 +150,20 @@
 [v _ADRESL ADRESL `VEuc  1 e 1 @3934 ]
 "25223
 [v _ADRESH ADRESH `VEuc  1 e 1 @3935 ]
+"27660
+[v _LATD LATD `VEuc  1 e 1 @3973 ]
+[s S200 . 1 `uc 1 LATD0 1 0 :1:0 
+`uc 1 LATD1 1 0 :1:1 
+`uc 1 LATD2 1 0 :1:2 
+`uc 1 LATD3 1 0 :1:3 
+`uc 1 LATD4 1 0 :1:4 
+`uc 1 LATD5 1 0 :1:5 
+`uc 1 LATD6 1 0 :1:6 
+`uc 1 LATD7 1 0 :1:7 
+]
+"27677
+[u S209 . 1 `S200 1 . 1 0 ]
+[v _LATDbits LATDbits `VES209  1 e 1 @3973 ]
 [s S27 . 1 `uc 1 TRISA0 1 0 :1:0 
 `uc 1 TRISA1 1 0 :1:1 
 `uc 1 TRISA2 1 0 :1:2 
@@ -134,7 +176,11 @@
 "27776
 [u S36 . 1 `S27 1 . 1 0 ]
 [v _TRISAbits TRISAbits `VES36  1 e 1 @3975 ]
-"26 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
+"28120
+[v _TRISD TRISD `VEuc  1 e 1 @3978 ]
+"28490
+[v _PORTD PORTD `VEuc  1 e 1 @3983 ]
+"26 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
 [v _main main `(v  1 e 1 0 ]
 {
 "37
@@ -151,6 +197,35 @@
 [v _configuracion configuracion `(v  1 e 1 0 ]
 {
 "24
+} 0
+"193 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+[v _LCD_INIT LCD_INIT `(v  1 e 1 0 ]
+{
+"202
+} 0
+"110
+[v _LCD_CONFIG LCD_CONFIG `(v  1 e 1 0 ]
+{
+"125
+} 0
+"63
+[v _CURSOR_ONOFF CURSOR_ONOFF `(v  1 e 1 0 ]
+{
+[v CURSOR_ONOFF@estado estado `uc  1 p 1 wreg ]
+[v CURSOR_ONOFF@estado estado `uc  1 p 1 wreg ]
+"65
+[v CURSOR_ONOFF@estado estado `uc  1 p 1 3 ]
+"67
+} 1
+"38
+[v _CURSOR_HOME CURSOR_HOME `(v  1 e 1 0 ]
+{
+"41
+} 0
+"105
+[v _BORRAR_LCD BORRAR_LCD `(v  1 e 1 0 ]
+{
+"108
 } 0
 "15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
 [v ___lmul __lmul `(ul  1 e 4 0 ]
@@ -175,3 +250,109 @@
 [v ___aldiv@divisor divisor `l  1 p 4 16 ]
 "41
 } 0
+"6 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+[v _POS_CURSOR POS_CURSOR `(v  1 e 1 0 ]
+{
+[v POS_CURSOR@fila fila `uc  1 p 1 wreg ]
+[v POS_CURSOR@fila fila `uc  1 p 1 wreg ]
+[v POS_CURSOR@columna columna `uc  1 p 1 3 ]
+"8
+[v POS_CURSOR@fila fila `uc  1 p 1 4 ]
+"24
+} 1
+"137
+[v _ENVIA_LCD_CMD ENVIA_LCD_CMD `(v  1 e 1 0 ]
+{
+[v ENVIA_LCD_CMD@dato dato `uc  1 p 1 wreg ]
+"139
+[v ENVIA_LCD_CMD@aux aux `uc  1 a 1 2 ]
+"137
+[v ENVIA_LCD_CMD@dato dato `uc  1 p 1 wreg ]
+"140
+[v ENVIA_LCD_CMD@dato dato `uc  1 p 1 1 ]
+"151
+} 1
+"225
+[v _LCD_ESCRIBE_VAR_INT LCD_ESCRIBE_VAR_INT `(v  1 e 1 0 ]
+{
+"226
+[v LCD_ESCRIBE_VAR_INT@unidad unidad `uc  1 a 1 19 ]
+[v LCD_ESCRIBE_VAR_INT@decena decena `uc  1 a 1 18 ]
+[v LCD_ESCRIBE_VAR_INT@centena centena `uc  1 a 1 17 ]
+[v LCD_ESCRIBE_VAR_INT@millar millar `uc  1 a 1 16 ]
+[v LCD_ESCRIBE_VAR_INT@d_millar d_millar `uc  1 a 1 15 ]
+"225
+[v LCD_ESCRIBE_VAR_INT@numero numero `ui  1 p 2 12 ]
+[v LCD_ESCRIBE_VAR_INT@n_digitos n_digitos `uc  1 p 1 14 ]
+"259
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 4 ]
+"7
+[v ___lwmod@dividend dividend `ui  1 p 2 0 ]
+[v ___lwmod@divisor divisor `ui  1 p 2 2 ]
+"25
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 9 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 11 ]
+"7
+[v ___lwdiv@dividend dividend `ui  1 p 2 5 ]
+[v ___lwdiv@divisor divisor `ui  1 p 2 7 ]
+"30
+} 0
+"78 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+[v _ESCRIBE_MENSAJE2 ESCRIBE_MENSAJE2 `(v  1 e 1 0 ]
+{
+"82
+[v ESCRIBE_MENSAJE2@i i `uc  1 a 1 6 ]
+"80
+[v ESCRIBE_MENSAJE2@tam tam `uc  1 a 1 5 ]
+"78
+[v ESCRIBE_MENSAJE2@cadena cadena `*.31Cuc  1 p 1 3 ]
+"87
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+[v _strlen strlen `(ui  1 e 2 0 ]
+{
+"7
+[v strlen@a a `*.31Cuc  1 a 1 2 ]
+"5
+[v strlen@s s `*.31Cuc  1 p 1 0 ]
+"12
+} 0
+"89 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+[v _ENVIA_CHAR ENVIA_CHAR `(v  1 e 1 0 ]
+{
+[v ENVIA_CHAR@dato dato `uc  1 p 1 wreg ]
+"91
+[v ENVIA_CHAR@aux aux `uc  1 a 1 2 ]
+"89
+[v ENVIA_CHAR@dato dato `uc  1 p 1 wreg ]
+"92
+[v ENVIA_CHAR@dato dato `uc  1 p 1 1 ]
+"103
+} 1
+"153
+[v _LEER_LCD LEER_LCD `(v  1 e 1 0 ]
+{
+"155
+[v LEER_LCD@aux aux `uc  1 a 1 0 ]
+"180
+} 0
+"127
+[v _ENVIA_NIBBLE ENVIA_NIBBLE `(v  1 e 1 0 ]
+{
+[v ENVIA_NIBBLE@dato dato `uc  1 p 1 wreg ]
+[v ENVIA_NIBBLE@dato dato `uc  1 p 1 wreg ]
+"129
+[v ENVIA_NIBBLE@dato dato `uc  1 p 1 0 ]
+"135
+} 1

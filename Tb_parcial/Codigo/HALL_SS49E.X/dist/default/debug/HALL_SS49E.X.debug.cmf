@@ -12,15 +12,30 @@
 # in delta units.  Any other numeric values are decimal.
 %PSECTS
 $dist/default/debug\HALL_SS49E.X.debug.o
-cinit CODE 0 1310 1310 E 1 2
-text0 CODE 0 1020 1020 152 1 2
-text1 CODE 0 12E6 12E6 2A 1 2
-text2 CODE 0 127C 127C 6A 1 2
-text3 CODE 0 1172 1172 10A 1 2
+cinit CODE 0 17FC 17FC 6 1 2
+text0 CODE 0 118C 118C 152 1 2
+text1 CODE 0 17A6 17A6 2A 1 2
+text2 CODE 0 16DC 16DC 36 1 2
+text3 CODE 0 1610 1610 52 1 2
+text4 CODE 0 1776 1776 30 1 2
+text5 CODE 0 17EC 17EC 8 1 2
+text6 CODE 0 17F4 17F4 8 1 2
+text7 CODE 0 1542 1542 6A 1 2
+text8 CODE 0 12DE 12DE 10A 1 2
+text9 CODE 0 13E8 13E8 76 1 2
+text10 CODE 0 1712 1712 32 1 2
+text11 CODE 0 1020 1020 16C 1 2
+text12 CODE 0 15AC 15AC 64 1 2
+text13 CODE 0 145E 145E 72 1 2
+text14 CODE 0 1662 1662 42 1 2
+text15 CODE 0 16A4 16A4 38 1 2
+text16 CODE 0 1744 1744 32 1 2
+text17 CODE 0 14D0 14D0 72 1 2
+text18 CODE 0 17D0 17D0 1C 1 2
 cstackCOMRAM COMRAM 1 1 1 28 1 1
 smallconst SMALLCONST 0 1000 1000 20 1 2
 config CONFIG 4 300000 300000 C 1 1
-$C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+$C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 init CODE 0 1FFFC 1FFFC 4 1 2
 reset_vec CODE 0 0 0 4 1 2
 config CONFIG 4 300000 300000 C 1 1
@@ -45,12 +60,12 @@ BANK7 700-7FF 1
 BANK8 800-8FF 1
 BANK9 900-9FF 1
 CONST 4-FFF 1
-CONST 131E-1FFFB 1
+CONST 1802-1FFFB 1
 IDLOC 200000-2000FF 1
-SMALLCONST 131E-FFFF 1
+SMALLCONST 1802-FFFF 1
 SMALLCONST 11000-1FFFB 1
 CODE 4-FFF 1
-CODE 131E-1FFFB 1
+CODE 1802-1FFFB 1
 BANK10 A00-AFF 1
 BANK11 B00-BFF 1
 BANK12 C00-CFF 1
@@ -61,7 +76,7 @@ BIGSFR D00-DFF 1
 BIGSFR E1F-FFF 1
 COMRAM 29-5F 1
 EEDATA 310000-3103FF 1
-MEDIUMCONST 131E-FFFF 1
+MEDIUMCONST 1802-FFFF 1
 MEDIUMCONST 11000-1FFFB 1
 # %LINETAB Section
 # This section enumerates the file/line to address mappings.
@@ -77,81 +92,262 @@ MEDIUMCONST 11000-1FFFB 1
 # All other numeric values are in decimal.
 %LINETAB
 $dist/default/debug\HALL_SS49E.X.debug.o
-1172 text3 CODE >7:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1172 text3 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1174 text3 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1182 text3 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1192 text3 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1196 text3 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11A4 text3 CODE >19:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11B4 text3 CODE >20:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11B8 text3 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11C8 text3 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11DE text3 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11E2 text3 CODE >25:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11E6 text3 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11F0 text3 CODE >27:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-11F2 text3 CODE >25:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1200 text3 CODE >30:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-120A text3 CODE >31:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1228 text3 CODE >32:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1238 text3 CODE >33:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-123A text3 CODE >35:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-1244 text3 CODE >36:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-124A text3 CODE >38:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-125A text3 CODE >39:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-126A text3 CODE >40:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-127A text3 CODE >41:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-127C text2 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-127C text2 CODE >119:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-128C text2 CODE >121:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-129A text2 CODE >122:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-12AA text2 CODE >123:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-12B4 text2 CODE >124:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-12BE text2 CODE >125:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-12D4 text2 CODE >128:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-12E4 text2 CODE >129:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-12E6 text1 CODE >6:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-12E6 text1 CODE >8:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-12EC text1 CODE >9:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-12F0 text1 CODE >10:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-12F4 text1 CODE >13:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-12F6 text1 CODE >14:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-12FA text1 CODE >17:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-12FE text1 CODE >20:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1304 text1 CODE >21:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1308 text1 CODE >22:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-130C text1 CODE >23:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-130E text1 CODE >24:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1020 text0 CODE >26:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1020 text0 CODE >27:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1024 text0 CODE >31:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1028 text0 CODE >32:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1036 text0 CODE >33:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1048 text0 CODE >37:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1076 text0 CODE >42:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-10CE text0 CODE >45:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1100 text0 CODE >48:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-110A text0 CODE >49:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1112 text0 CODE >51:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-111C text0 CODE >52:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-112A text0 CODE >53:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1130 text0 CODE >54:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1134 text0 CODE >55:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-113A text0 CODE >56:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-113A text0 CODE >58:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-114A text0 CODE >59:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1152 text0 CODE >61:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Electronica\ultrasonido\HCSR04_display_16x2\HALL_SS49E.X\main.c
-1310 cinit CODE >1370:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1310 cinit CODE >1372:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1310 cinit CODE >1375:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1310 cinit CODE >1381:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1310 cinit CODE >1384:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1312 cinit CODE >1385:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1314 cinit CODE >1386:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1316 cinit CODE >1387:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-1318 cinit CODE >1388:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
-131A cinit CODE >1389:C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_1.s
+17D0 text18 CODE >127:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17D2 text18 CODE >129:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17D6 text18 CODE >130:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17DA text18 CODE >131:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17DE text18 CODE >132:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17E0 text18 CODE >133:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17E8 text18 CODE >134:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17EA text18 CODE >135:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14D0 text17 CODE >153:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14D0 text17 CODE >156:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14D4 text17 CODE >157:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14D6 text17 CODE >158:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14D8 text17 CODE >159:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14DA text17 CODE >160:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14E2 text17 CODE >161:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14E6 text17 CODE >162:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14E8 text17 CODE >163:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14F0 text17 CODE >164:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14F2 text17 CODE >165:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14FA text17 CODE >166:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+14FC text17 CODE >167:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1502 text17 CODE >168:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1506 text17 CODE >170:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1508 text17 CODE >171:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1510 text17 CODE >172:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1514 text17 CODE >173:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1516 text17 CODE >174:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+151E text17 CODE >175:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1520 text17 CODE >176:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1528 text17 CODE >177:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+152E text17 CODE >168:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1540 text17 CODE >180:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1744 text16 CODE >89:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1746 text16 CODE >92:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1748 text16 CODE >93:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+174C text16 CODE >94:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+174E text16 CODE >95:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1756 text16 CODE >96:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1758 text16 CODE >97:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+175A text16 CODE >98:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+175C text16 CODE >99:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1762 text16 CODE >100:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1768 text16 CODE >101:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+176E text16 CODE >102:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1774 text16 CODE >103:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16A4 text15 CODE >5:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+16A4 text15 CODE >7:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+16A8 text15 CODE >8:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+16AC text15 CODE >9:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+16AE text15 CODE >8:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+16CE text15 CODE >11:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+16DA text15 CODE >12:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+1662 text14 CODE >78:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1662 text14 CODE >81:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+166E text14 CODE >82:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+166E text14 CODE >83:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1674 text14 CODE >85:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+168E text14 CODE >86:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16A2 text14 CODE >87:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+145E text13 CODE >7:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+145E text13 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+1464 text13 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+1476 text13 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+147A text13 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+147E text13 CODE >17:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+1484 text13 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+1486 text13 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+1494 text13 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+149A text13 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+14B0 text13 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+14B8 text13 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+14BA text13 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+14C0 text13 CODE >27:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+14C6 text13 CODE >28:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+14C6 text13 CODE >29:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+14CE text13 CODE >30:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+15AC text12 CODE >7:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15AC text12 CODE >12:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15BE text12 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15C2 text12 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15C6 text12 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15CC text12 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15CE text12 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15DC text12 CODE >19:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15F2 text12 CODE >20:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+15FA text12 CODE >21:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+1600 text12 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+1606 text12 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+1606 text12 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+160E text12 CODE >25:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+1020 text11 CODE >225:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1020 text11 CODE >227:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1038 text11 CODE >228:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1064 text11 CODE >229:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+108E text11 CODE >230:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10B6 text11 CODE >231:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10CC text11 CODE >232:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10D0 text11 CODE >234:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10D8 text11 CODE >235:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10DC text11 CODE >237:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10E4 text11 CODE >238:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10EC text11 CODE >239:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10F0 text11 CODE >241:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+10F8 text11 CODE >242:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1100 text11 CODE >243:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1108 text11 CODE >244:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+110C text11 CODE >246:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1114 text11 CODE >247:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+111C text11 CODE >248:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1124 text11 CODE >249:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+112C text11 CODE >250:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1130 text11 CODE >252:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1138 text11 CODE >253:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1140 text11 CODE >254:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1148 text11 CODE >255:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1150 text11 CODE >256:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1158 text11 CODE >257:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+115C text11 CODE >258:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1160 text11 CODE >258:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1168 text11 CODE >258:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1170 text11 CODE >258:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1178 text11 CODE >258:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1180 text11 CODE >258:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+118A text11 CODE >259:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1712 text10 CODE >137:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1714 text10 CODE >140:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1716 text10 CODE >141:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+171A text10 CODE >142:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+171C text10 CODE >143:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1724 text10 CODE >144:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1726 text10 CODE >145:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1728 text10 CODE >146:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+172A text10 CODE >147:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1730 text10 CODE >148:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1736 text10 CODE >149:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+173C text10 CODE >150:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1742 text10 CODE >151:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+13E8 text9 CODE >6:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+13EA text9 CODE >8:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+13FA text9 CODE >10:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1402 text9 CODE >11:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1406 text9 CODE >12:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1418 text9 CODE >14:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1420 text9 CODE >15:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1424 text9 CODE >16:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1436 text9 CODE >18:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+143E text9 CODE >19:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1442 text9 CODE >20:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1454 text9 CODE >22:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+145C text9 CODE >24:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+12DE text8 CODE >7:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+12DE text8 CODE >13:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+12E0 text8 CODE >14:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+12EE text8 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+12FE text8 CODE >16:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1302 text8 CODE >18:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1310 text8 CODE >19:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1320 text8 CODE >20:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1324 text8 CODE >22:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1334 text8 CODE >23:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+134A text8 CODE >24:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+134E text8 CODE >25:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1352 text8 CODE >26:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+135C text8 CODE >27:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+135E text8 CODE >25:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+136C text8 CODE >30:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1376 text8 CODE >31:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1394 text8 CODE >32:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+13A4 text8 CODE >33:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+13A6 text8 CODE >35:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+13B0 text8 CODE >36:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+13B6 text8 CODE >38:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+13C6 text8 CODE >39:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+13D6 text8 CODE >40:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+13E6 text8 CODE >41:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+1542 text7 CODE >15:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+1542 text7 CODE >119:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+1552 text7 CODE >121:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+1560 text7 CODE >122:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+1570 text7 CODE >123:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+157A text7 CODE >124:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+1584 text7 CODE >125:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+159A text7 CODE >128:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+15AA text7 CODE >129:C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+17F4 text6 CODE >105:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17F4 text6 CODE >107:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17FA text6 CODE >108:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17EC text5 CODE >38:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17EC text5 CODE >40:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17F2 text5 CODE >41:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1776 text4 CODE >63:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1778 text4 CODE >65:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+178E text4 CODE >66:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17A4 text4 CODE >67:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1610 text3 CODE >110:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1610 text3 CODE >112:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1612 text3 CODE >113:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1614 text3 CODE >114:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+161A text3 CODE >115:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1628 text3 CODE >116:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+162E text3 CODE >117:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1636 text3 CODE >118:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+163C text3 CODE >119:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1642 text3 CODE >120:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1648 text3 CODE >121:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+164E text3 CODE >122:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1654 text3 CODE >123:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+165A text3 CODE >124:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1660 text3 CODE >125:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16DC text2 CODE >193:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16DC text2 CODE >194:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16DE text2 CODE >195:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16E2 text2 CODE >196:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16F0 text2 CODE >197:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+16F4 text2 CODE >198:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1702 text2 CODE >199:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1706 text2 CODE >200:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+170A text2 CODE >201:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+1710 text2 CODE >202:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\LCD.c
+17A6 text1 CODE >6:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17A6 text1 CODE >8:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17AC text1 CODE >9:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17B0 text1 CODE >10:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17B4 text1 CODE >13:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17B6 text1 CODE >14:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17BA text1 CODE >17:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17BE text1 CODE >20:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17C4 text1 CODE >21:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17C8 text1 CODE >22:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17CC text1 CODE >23:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17CE text1 CODE >24:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+118C text0 CODE >26:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+118C text0 CODE >27:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+1190 text0 CODE >31:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+1194 text0 CODE >32:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+11A2 text0 CODE >33:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+11B4 text0 CODE >37:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+11E2 text0 CODE >42:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+123A text0 CODE >45:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+126C text0 CODE >48:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+1276 text0 CODE >49:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+127E text0 CODE >51:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+1288 text0 CODE >52:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+1296 text0 CODE >53:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+129C text0 CODE >54:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+12A0 text0 CODE >55:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+12A6 text0 CODE >56:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+12A6 text0 CODE >58:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+12B6 text0 CODE >59:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+12BE text0 CODE >61:D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\HALL_SS49E.X\main.c
+17FC cinit CODE >2535:C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_1.s
+17FC cinit CODE >2537:C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_1.s
+17FC cinit CODE >2540:C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_1.s
+17FC cinit CODE >2546:C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_1.s
+17FC cinit CODE >2548:C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_1.s
+17FE cinit CODE >2549:C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_1.s
 # %SYMTAB Section
 # An enumeration of all symbols in the program.
 # The beginning of the section is indicated by %SYMTAB.
@@ -164,63 +360,86 @@ $dist/default/debug\HALL_SS49E.X.debug.o
 # was defined in a psect then <psect> will be "-". File-name
 # is the name of the object file in which the symbol was defined.
 %SYMTAB
+___lwmod@counter 5 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Lmediumconst 0 0 MEDIUMCONST 0 mediumconst dist/default/debug\HALL_SS49E.X.debug.o
 __Hspace_0 20000 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Hspace_1 29 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Hspace_2 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Hspace_4 60000C 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+ENVIA_CHAR@aux 3 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hibigdata 0 0 CODE 0 ibigdata dist/default/debug\HALL_SS49E.X.debug.o
 __mediumconst 1000 0 SMALLCONST 0 smallconst dist/default/debug\HALL_SS49E.X.debug.o
-_POS_CURSOR$1 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+_ENVIA_LCD_CMD 1712 0 CODE 0 text10 dist/default/debug\HALL_SS49E.X.debug.o
 __Heeprom_data 0 0 EEDATA 0 eeprom_data dist/default/debug\HALL_SS49E.X.debug.o
 __L__absolute__ 0 0 ABS 0 __absolute__ dist/default/debug\HALL_SS49E.X.debug.o
-_LCD_ESCRIBE_VAR_INT 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+_LCD_ESCRIBE_VAR_INT 1020 0 CODE 0 text11 dist/default/debug\HALL_SS49E.X.debug.o
+_LCD_CONFIG 1610 0 CODE 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
 main@magnitud 25 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Lsmallconst 1000 0 SMALLCONST 0 smallconst dist/default/debug\HALL_SS49E.X.debug.o
-___sp 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-_main 1020 0 CODE 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
-___stack_hi 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-___stack_lo 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-start 1FFFC 0 CODE 0 init C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+_LATD F85 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+___sp 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+_main 118C 0 CODE 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
+ENVIA_NIBBLE@dato 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+___stack_hi 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+___stack_lo 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+__end_of_ENVIA_CHAR 1776 0 CODE 0 text16 dist/default/debug\HALL_SS49E.X.debug.o
+start 1FFFC 0 CODE 0 init C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+LCD_ESCRIBE_VAR_INT@decena 13 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 ?___lmul 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
-_LCD_INIT 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+_LCD_INIT 16DC 0 CODE 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
 __Hpowerup 0 0 CODE 0 powerup dist/default/debug\HALL_SS49E.X.debug.o
-__accesstop 60 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-intlevel0 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-intlevel1 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-intlevel2 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-intlevel3 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+__accesstop 60 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+__end_of_LCD_INIT 1712 0 CODE 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
+intlevel0 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+intlevel1 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+intlevel2 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+intlevel3 0 0 CODE 0 text C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 ___aldiv@divisor 11 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __LnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hifardata 0 0 CODE 0 ifardata dist/default/debug\HALL_SS49E.X.debug.o
 ___aldiv@sign 16 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+LCD_ESCRIBE_VAR_INT@millar 11 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hclrtext 0 0 ABS 0 clrtext dist/default/debug\HALL_SS49E.X.debug.o
+LCD_ESCRIBE_VAR_INT@n_digitos F 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+LCD_ESCRIBE_VAR_INT@numero D 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_LCD_CONFIG 1662 0 CODE 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
 _ADCON0 F5B 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 _ADRESH F5F 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 _ADRESL F5E 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
-___inthi_sp 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-___intlo_sp 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+_ANSELD F21 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+_CURSOR_HOME 17EC 0 CODE 0 text5 dist/default/debug\HALL_SS49E.X.debug.o
+___inthi_sp 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+___intlo_sp 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 __Hintcode_body 0 0 ABS 0 intcode_body dist/default/debug\HALL_SS49E.X.debug.o
-__end_of___lmul 12E6 0 CODE 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
-__end_of_configuracion 1310 0 CODE 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
+__end_of___lmul 15AC 0 CODE 0 text7 dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_configuracion 17D0 0 CODE 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
 __Lintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/debug\HALL_SS49E.X.debug.o
+LCD_ESCRIBE_VAR_INT@unidad 14 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hmediumconst 0 0 MEDIUMCONST 0 mediumconst dist/default/debug\HALL_SS49E.X.debug.o
 _FVRCON F2C 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Hintcodelo 18 0 CODE 0 intcodelo dist/default/debug\HALL_SS49E.X.debug.o
-__end_of___aldiv 127C 0 CODE 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
-_LCD_ESCRIBE_VAR_INT$0 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
-_LCD_ESCRIBE_VAR_INT$1 3 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_LCD_ESCRIBE_VAR_INT 118C 0 CODE 0 text11 dist/default/debug\HALL_SS49E.X.debug.o
+___lwmod@divisor 3 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+__end_of___aldiv 13E8 0 CODE 0 text8 dist/default/debug\HALL_SS49E.X.debug.o
+__end_of___lwdiv 14D0 0 CODE 0 text13 dist/default/debug\HALL_SS49E.X.debug.o
+__end_of___lwmod 1610 0 CODE 0 text12 dist/default/debug\HALL_SS49E.X.debug.o
+?_strlen 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+___lwdiv@quotient A 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_ENVIA_LCD_CMD 1744 0 CODE 0 text10 dist/default/debug\HALL_SS49E.X.debug.o
+___lwmod@dividend 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Lintcodelo 18 0 CODE 0 intcodelo dist/default/debug\HALL_SS49E.X.debug.o
-start_initialization 1310 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
-_ESCRIBE_MENSAJE2$0 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
-_ESCRIBE_MENSAJE2 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+start_initialization 17FC 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
+_ESCRIBE_MENSAJE2 1662 0 CODE 0 text14 dist/default/debug\HALL_SS49E.X.debug.o
 _OSCFRQ ED9 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __HnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/debug\HALL_SS49E.X.debug.o
 _TRISAbits F87 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 main@voltaje_mV 1F 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 ___aldiv@quotient 17 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 ___rparam_used 1 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
-isa$xinst 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+_BORRAR_LCD 17F4 0 CODE 0 text6 dist/default/debug\HALL_SS49E.X.debug.o
+LEER_LCD@aux 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+LCD_ESCRIBE_VAR_INT@centena 12 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+isa$xinst 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 __Hbank0 0 0 ABS 0 bank0 dist/default/debug\HALL_SS49E.X.debug.o
 __Hbank1 0 0 ABS 0 bank1 dist/default/debug\HALL_SS49E.X.debug.o
 __Hbank2 0 0 ABS 0 bank2 dist/default/debug\HALL_SS49E.X.debug.o
@@ -233,21 +452,29 @@ __Hbank8 0 0 ABS 0 bank8 dist/default/debug\HALL_SS49E.X.debug.o
 __Hbank9 0 0 ABS 0 bank9 dist/default/debug\HALL_SS49E.X.debug.o
 __Hcinit 0 0 ABS 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
 __Hconst 0 0 CONST 0 const dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_strlen 16DC 0 CODE 0 text15 dist/default/debug\HALL_SS49E.X.debug.o
 __Hidata 0 0 CODE 0 idata dist/default/debug\HALL_SS49E.X.debug.o
 __Hidloc 0 0 ABS 0 idloc dist/default/debug\HALL_SS49E.X.debug.o
 __Hnvbit 0 0 COMRAM 1 nvbit dist/default/debug\HALL_SS49E.X.debug.o
-__Hparam 0 0 ABS 0 rparam dist/default/debug\HALL_SS49E.X.debug.o
+__Hparam 0 0 COMRAM 1 rparam dist/default/debug\HALL_SS49E.X.debug.o
 __Hrdata 0 0 COMRAM 1 rdata dist/default/debug\HALL_SS49E.X.debug.o
 __Hstack 0 0 STACK 2 stack dist/default/debug\HALL_SS49E.X.debug.o
 __Htext0 0 0 ABS 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
 __Htext1 0 0 ABS 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
 __Htext2 0 0 ABS 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
 __Htext3 0 0 ABS 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext4 0 0 ABS 0 text4 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext5 0 0 ABS 0 text5 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext6 0 0 ABS 0 text6 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext7 0 0 ABS 0 text7 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext8 0 0 ABS 0 text8 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext9 0 0 ABS 0 text9 dist/default/debug\HALL_SS49E.X.debug.o
+___lwdiv@counter C 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hbank10 0 0 ABS 0 bank10 dist/default/debug\HALL_SS49E.X.debug.o
 __Hbank11 0 0 ABS 0 bank11 dist/default/debug\HALL_SS49E.X.debug.o
 __Hbank12 0 0 ABS 0 bank12 dist/default/debug\HALL_SS49E.X.debug.o
 __Hbank14 0 0 ABS 0 bank14 dist/default/debug\HALL_SS49E.X.debug.o
-_POS_CURSOR 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+_POS_CURSOR 13E8 0 CODE 0 text9 dist/default/debug\HALL_SS49E.X.debug.o
 __Hbigbss 0 0 BIGRAM 1 bigbss dist/default/debug\HALL_SS49E.X.debug.o
 __Hbigram 0 0 ABS 0 bigram dist/default/debug\HALL_SS49E.X.debug.o
 __Hbigsfr 0 0 ABS 0 bigsfr dist/default/debug\HALL_SS49E.X.debug.o
@@ -269,13 +496,19 @@ __Lconst 0 0 CONST 0 const dist/default/debug\HALL_SS49E.X.debug.o
 __Lidata 0 0 CODE 0 idata dist/default/debug\HALL_SS49E.X.debug.o
 __Lidloc 0 0 ABS 0 idloc dist/default/debug\HALL_SS49E.X.debug.o
 __Lnvbit 0 0 COMRAM 1 nvbit dist/default/debug\HALL_SS49E.X.debug.o
-__Lparam 0 0 ABS 0 rparam dist/default/debug\HALL_SS49E.X.debug.o
+__Lparam 0 0 COMRAM 1 rparam dist/default/debug\HALL_SS49E.X.debug.o
 __Lrdata 0 0 COMRAM 1 rdata dist/default/debug\HALL_SS49E.X.debug.o
 __Lstack 0 0 STACK 2 stack dist/default/debug\HALL_SS49E.X.debug.o
 __Ltext0 0 0 ABS 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
 __Ltext1 0 0 ABS 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
 __Ltext2 0 0 ABS 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
 __Ltext3 0 0 ABS 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext4 0 0 ABS 0 text4 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext5 0 0 ABS 0 text5 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext6 0 0 ABS 0 text6 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext7 0 0 ABS 0 text7 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext8 0 0 ABS 0 text8 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext9 0 0 ABS 0 text9 dist/default/debug\HALL_SS49E.X.debug.o
 __Hfarbss 0 0 FARRAM 0 farbss dist/default/debug\HALL_SS49E.X.debug.o
 __Lintcode_body 0 0 ABS 0 intcode_body dist/default/debug\HALL_SS49E.X.debug.o
 __Habs1 0 0 ABS 0 abs1 dist/default/debug\HALL_SS49E.X.debug.o
@@ -294,23 +527,52 @@ __Lrbit 0 0 COMRAM 1 rbit dist/default/debug\HALL_SS49E.X.debug.o
 __Lrbss 0 0 COMRAM 1 rbss dist/default/debug\HALL_SS49E.X.debug.o
 __Ltemp 0 0 COMRAM 1 temp dist/default/debug\HALL_SS49E.X.debug.o
 __Ltext 0 0 ABS 0 text dist/default/debug\HALL_SS49E.X.debug.o
-___lmul 127C 0 CODE 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
+___lmul 1542 0 CODE 0 text7 dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_BORRAR_LCD 17FC 0 CODE 0 text6 dist/default/debug\HALL_SS49E.X.debug.o
 __HcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+POS_CURSOR@fila 5 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hintret 0 0 ABS 0 intret dist/default/debug\HALL_SS49E.X.debug.o
+_CURSOR_ONOFF 1776 0 CODE 0 text4 dist/default/debug\HALL_SS49E.X.debug.o
 __Hirdata 0 0 CODE 0 irdata dist/default/debug\HALL_SS49E.X.debug.o
 __S0 20000 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __S1 29 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __S4 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __S5 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_ESCRIBE_MENSAJE2 16A4 0 CODE 0 text14 dist/default/debug\HALL_SS49E.X.debug.o
 __Lbigdata 0 0 BIGRAM 1 bigdata dist/default/debug\HALL_SS49E.X.debug.o
 __Hnvrram 0 0 COMRAM 1 nvrram dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_POS_CURSOR 145E 0 CODE 0 text9 dist/default/debug\HALL_SS49E.X.debug.o
 __Lintentry 0 0 ABS 0 intentry dist/default/debug\HALL_SS49E.X.debug.o
 __Hramtop 1000 0 RAM 0 ramtop dist/default/debug\HALL_SS49E.X.debug.o
-__Hrparam 0 0 ABS 0 rparam dist/default/debug\HALL_SS49E.X.debug.o
-__activetblptr 1 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+strlen@a 3 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+strlen@s 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+_ENVIA_NIBBLE 17D0 0 CODE 0 text18 dist/default/debug\HALL_SS49E.X.debug.o
+__Hrparam 0 0 COMRAM 1 rparam dist/default/debug\HALL_SS49E.X.debug.o
+__activetblptr 3 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Hstruct 0 0 COMRAM 1 struct dist/default/debug\HALL_SS49E.X.debug.o
+__Htext10 0 0 ABS 0 text10 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext11 0 0 ABS 0 text11 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext12 0 0 ABS 0 text12 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext13 0 0 ABS 0 text13 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext14 0 0 ABS 0 text14 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext15 0 0 ABS 0 text15 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext16 0 0 ABS 0 text16 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext17 0 0 ABS 0 text17 dist/default/debug\HALL_SS49E.X.debug.o
+__Htext18 0 0 ABS 0 text18 dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_CURSOR_HOME 17F4 0 CODE 0 text5 dist/default/debug\HALL_SS49E.X.debug.o
 main@adc_raw 23 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
-___aldiv 1172 0 CODE 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext10 1712 0 CODE 0 text10 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext11 1020 0 CODE 0 text11 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext12 15AC 0 CODE 0 text12 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext13 145E 0 CODE 0 text13 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext14 1662 0 CODE 0 text14 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext15 16A4 0 CODE 0 text15 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext16 1744 0 CODE 0 text16 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext17 14D0 0 CODE 0 text17 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext18 17D0 0 CODE 0 text18 dist/default/debug\HALL_SS49E.X.debug.o
+___aldiv 12DE 0 CODE 0 text8 dist/default/debug\HALL_SS49E.X.debug.o
+___lwdiv 145E 0 CODE 0 text13 dist/default/debug\HALL_SS49E.X.debug.o
+___lwmod 15AC 0 CODE 0 text12 dist/default/debug\HALL_SS49E.X.debug.o
 __Lbank10 0 0 ABS 0 bank10 dist/default/debug\HALL_SS49E.X.debug.o
 __Lbank11 0 0 ABS 0 bank11 dist/default/debug\HALL_SS49E.X.debug.o
 __Lbank12 0 0 ABS 0 bank12 dist/default/debug\HALL_SS49E.X.debug.o
@@ -321,15 +583,19 @@ __Lbigsfr 0 0 ABS 0 bigsfr dist/default/debug\HALL_SS49E.X.debug.o
 ___lmul@multiplier 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Lcomram 0 0 ABS 0 comram dist/default/debug\HALL_SS49E.X.debug.o
 __Lconfig 0 0 CONFIG 4 config dist/default/debug\HALL_SS49E.X.debug.o
+_LATDbits F85 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_CURSOR_ONOFF 17A6 0 CODE 0 text4 dist/default/debug\HALL_SS49E.X.debug.o
 __Lsivt_hi 0 0 CODE 0 sivt_hi dist/default/debug\HALL_SS49E.X.debug.o
 __Lsivt_lo 18 0 CODE 0 sivt_lo dist/default/debug\HALL_SS49E.X.debug.o
 __Lfarbss 0 0 FARRAM 0 farbss dist/default/debug\HALL_SS49E.X.debug.o
-___inthi_stack_hi 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-___inthi_stack_lo 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+___inthi_stack_hi 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+___inthi_stack_lo 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+___lwdiv@divisor 8 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+_strlen 16A4 0 CODE 0 text15 dist/default/debug\HALL_SS49E.X.debug.o
 __Lfardata 0 0 FARRAM 0 fardata dist/default/debug\HALL_SS49E.X.debug.o
-isa$std 1 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-stackhi 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-stacklo 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+isa$std 1 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+stackhi 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+stacklo 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 __Lintcode 8 0 CODE 0 intcode dist/default/debug\HALL_SS49E.X.debug.o
 _OSCCON1 ED3 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Lintret 0 0 ABS 0 intret dist/default/debug\HALL_SS49E.X.debug.o
@@ -339,45 +605,75 @@ __Lspace_0 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Lspace_1 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Lspace_2 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Lspace_4 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+_LEER_LCD 14D0 0 CODE 0 text17 dist/default/debug\HALL_SS49E.X.debug.o
 __LcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
-end_of_initialization 1310 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_ENVIA_NIBBLE 17EC 0 CODE 0 text18 dist/default/debug\HALL_SS49E.X.debug.o
+end_of_initialization 17FC 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
 __Lnvrram 0 0 COMRAM 1 nvrram dist/default/debug\HALL_SS49E.X.debug.o
 __Hintentry 0 0 ABS 0 intentry dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_LEER_LCD 1542 0 CODE 0 text17 dist/default/debug\HALL_SS49E.X.debug.o
+ESCRIBE_MENSAJE2@cadena 4 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 ?___aldiv D 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+___lwdiv@dividend 6 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+?___lwdiv 6 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+?___lwmod 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hreset_vec 4 0 CODE 0 reset_vec dist/default/debug\HALL_SS49E.X.debug.o
 __Lramtop 1000 0 RAM 0 ramtop dist/default/debug\HALL_SS49E.X.debug.o
-__Lrparam 0 0 ABS 0 rparam dist/default/debug\HALL_SS49E.X.debug.o
-__pcinit 1310 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
-__ptext0 1020 0 CODE 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
-__ptext1 12E6 0 CODE 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
-__ptext2 127C 0 CODE 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
-__ptext3 1172 0 CODE 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
+LCD_ESCRIBE_VAR_INT@d_millar 10 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+__Lrparam 0 0 COMRAM 1 rparam dist/default/debug\HALL_SS49E.X.debug.o
+__pcinit 17FC 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
+__ptext0 118C 0 CODE 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext1 17A6 0 CODE 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext2 16DC 0 CODE 0 text2 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext3 1610 0 CODE 0 text3 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext4 1776 0 CODE 0 text4 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext5 17EC 0 CODE 0 text5 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext6 17F4 0 CODE 0 text6 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext7 1542 0 CODE 0 text7 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext8 12DE 0 CODE 0 text8 dist/default/debug\HALL_SS49E.X.debug.o
+__ptext9 13E8 0 CODE 0 text9 dist/default/debug\HALL_SS49E.X.debug.o
 __Lstruct 0 0 COMRAM 1 struct dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext10 0 0 ABS 0 text10 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext11 0 0 ABS 0 text11 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext12 0 0 ABS 0 text12 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext13 0 0 ABS 0 text13 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext14 0 0 ABS 0 text14 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext15 0 0 ABS 0 text15 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext16 0 0 ABS 0 text16 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext17 0 0 ABS 0 text17 dist/default/debug\HALL_SS49E.X.debug.o
+__Ltext18 0 0 ABS 0 text18 dist/default/debug\HALL_SS49E.X.debug.o
 main@campo_gauss 27 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
-__ramtop 1000 0 RAM 0 ramtop C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+__ramtop 1000 0 RAM 0 ramtop C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 ___aldiv@dividend D 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Lpowerup 0 0 CODE 0 powerup dist/default/debug\HALL_SS49E.X.debug.o
 __Leeprom_data 0 0 EEDATA 0 eeprom_data dist/default/debug\HALL_SS49E.X.debug.o
 __H__absolute__ 0 0 ABS 0 __absolute__ dist/default/debug\HALL_SS49E.X.debug.o
+ENVIA_LCD_CMD@dato 2 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __psmallconst 1000 0 SMALLCONST 0 smallconst dist/default/debug\HALL_SS49E.X.debug.o
 __Lreset_vec 0 0 CODE 0 reset_vec dist/default/debug\HALL_SS49E.X.debug.o
-___heap_hi 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-___heap_lo 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+___heap_hi 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+___heap_lo 0 0 ABS 0 - C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 ___param_bank 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
-___intlo_stack_hi 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
-___intlo_stack_lo 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAs5iw.0\driver_tmp_9.o
+___intlo_stack_hi 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
+___intlo_stack_lo 0 0 STACK 2 stack C:\Users\Lenovo\AppData\Local\Temp\xcAslf8.0\driver_tmp_9.o
 __Hbigdata 0 0 BIGRAM 1 bigdata dist/default/debug\HALL_SS49E.X.debug.o
-__end_of__initialization 1310 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
+__end_of__initialization 17FC 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
 __Libigdata 0 0 CODE 0 ibigdata dist/default/debug\HALL_SS49E.X.debug.o
+POS_CURSOR@columna 4 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+ESCRIBE_MENSAJE2@i 7 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Lclrtext 0 0 ABS 0 clrtext dist/default/debug\HALL_SS49E.X.debug.o
 ___lmul@product 9 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 ___lmul@multiplicand 5 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __pcstackCOMRAM 1 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
+ENVIA_CHAR@dato 2 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 ___aldiv@counter 15 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
-__end_of_main 1172 0 CODE 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
+__end_of_main 12DE 0 CODE 0 text0 dist/default/debug\HALL_SS49E.X.debug.o
+ESCRIBE_MENSAJE2@tam 6 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 _ADPCH F5A 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 _ADREF F53 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 _OSCEN ED7 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+_PORTD F8F 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
+_TRISD F8A 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __HRAM 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Hbss 0 0 RAM 1 bss dist/default/debug\HALL_SS49E.X.debug.o
 __Hram 0 0 ABS 0 ram dist/default/debug\HALL_SS49E.X.debug.o
@@ -386,17 +682,19 @@ __LRAM 1 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Lbss 0 0 RAM 1 bss dist/default/debug\HALL_SS49E.X.debug.o
 __Lram 0 0 ABS 0 ram dist/default/debug\HALL_SS49E.X.debug.o
 __Lsfr 0 0 ABS 0 sfr dist/default/debug\HALL_SS49E.X.debug.o
-_ENVIA_CHAR 0 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
-_configuracion 12E6 0 CODE 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
+_ENVIA_CHAR 1744 0 CODE 0 text16 dist/default/debug\HALL_SS49E.X.debug.o
+_configuracion 17A6 0 CODE 0 text1 dist/default/debug\HALL_SS49E.X.debug.o
 __Hsivt_hi 0 0 CODE 0 sivt_hi dist/default/debug\HALL_SS49E.X.debug.o
 __Hsivt_lo 18 0 CODE 0 sivt_lo dist/default/debug\HALL_SS49E.X.debug.o
-__initialization 1310 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
+__initialization 17FC 0 CODE 0 cinit dist/default/debug\HALL_SS49E.X.debug.o
+ENVIA_LCD_CMD@aux 3 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 __Hfardata 0 0 FARRAM 0 fardata dist/default/debug\HALL_SS49E.X.debug.o
 __Hsmallconst 1020 0 SMALLCONST 0 smallconst dist/default/debug\HALL_SS49E.X.debug.o
 __Lifardata 0 0 CODE 0 ifardata dist/default/debug\HALL_SS49E.X.debug.o
 _ANSELAbits F0C 0 ABS 0 - dist/default/debug\HALL_SS49E.X.debug.o
 __Hintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/debug\HALL_SS49E.X.debug.o
 __Hintcode 8 0 CODE 0 intcode dist/default/debug\HALL_SS49E.X.debug.o
+CURSOR_ONOFF@estado 4 0 COMRAM 1 cstackCOMRAM dist/default/debug\HALL_SS49E.X.debug.o
 # %SPLITSTAB Section
 # This section enumerates all the psect splits performed by the assembler.
 # The beginning of the section is indicated by %SPLITSTAB.
@@ -421,7 +719,7 @@ __Hintcode 8 0 CODE 0 intcode dist/default/debug\HALL_SS49E.X.debug.o
 # and size are in units of delta. The file address is in units of bytes.
 # All other numeric quantities are in decimal.
 %SEGMENTS
-text0 0 1020 1020 2FE 1
+text11 0 1020 1020 7E2 1
 cstackCOMRAM 1 1 1 28 1
 init 0 1FFFC 1FFFC 4 1
 reset_vec 0 0 0 4 1

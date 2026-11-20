@@ -8,86 +8,133 @@ Version 4.0 HI-TECH Software Intermediate Code
 "16903
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 16903: extern volatile unsigned char OSCEN __attribute__((address(0xED7)));
 [v _OSCEN `Vuc ~T0 @X0 0 e@3799 ]
-"27765
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27765:     struct {
-[s S1209 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1209 . TRISA0 TRISA1 TRISA2 TRISA3 TRISA4 TRISA5 TRISA6 TRISA7 ]
-"27764
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27764: typedef union {
-[u S1208 `S1209 1 ]
-[n S1208 . . ]
-"27776
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27776: extern volatile TRISAbits_t TRISAbits __attribute__((address(0xF87)));
-[v _TRISAbits `VS1208 ~T0 @X0 0 e@3975 ]
-"19509
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 19509:     struct {
-[s S847 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S847 . ANSELA0 ANSELA1 ANSELA2 ANSELA3 ANSELA4 ANSELA5 ANSELA6 ANSELA7 ]
-"19508
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 19508: typedef union {
-[u S846 `S847 1 ]
-[n S846 . . ]
-"19520
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 19520: extern volatile ANSELAbits_t ANSELAbits __attribute__((address(0xF0C)));
-[v _ANSELAbits `VS846 ~T0 @X0 0 e@3852 ]
-"19261
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 19261:     struct {
-[s S839 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S839 . INLVLA0 INLVLA1 INLVLA2 INLVLA3 INLVLA4 INLVLA5 INLVLA6 INLVLA7 ]
-"19260
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 19260: typedef union {
-[u S838 `S839 1 ]
-[n S838 . . ]
-"19272
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 19272: extern volatile INLVLAbits_t INLVLAbits __attribute__((address(0xF08)));
-[v _INLVLAbits `VS838 ~T0 @X0 0 e@3848 ]
-"27887
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27887:     struct {
-[s S1213 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1213 . TRISB0 TRISB1 TRISB2 TRISB3 TRISB4 TRISB5 TRISB6 TRISB7 ]
-"27886
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27886: typedef union {
-[u S1212 `S1213 1 ]
-[n S1212 . . ]
-"27898
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27898: extern volatile TRISBbits_t TRISBbits __attribute__((address(0xF88)));
-[v _TRISBbits `VS1212 ~T0 @X0 0 e@3976 ]
-"20005
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20005:     struct {
-[s S863 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S863 . ANSELB0 ANSELB1 ANSELB2 ANSELB3 ANSELB4 ANSELB5 ANSELB6 ANSELB7 ]
-"20004
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20004: typedef union {
-[u S862 `S863 1 ]
-[n S862 . . ]
-"20016
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20016: extern volatile ANSELBbits_t ANSELBbits __attribute__((address(0xF14)));
-[v _ANSELBbits `VS862 ~T0 @X0 0 e@3860 ]
-"27542
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27542:     struct {
-[s S1201 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1201 . LATB0 LATB1 LATB2 LATB3 LATB4 LATB5 LATB6 LATB7 ]
-"27541
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27541: typedef union {
-[u S1200 `S1201 1 ]
-[n S1200 . . ]
-"27553
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27553: extern volatile LATBbits_t LATBbits __attribute__((address(0xF83)));
-[v _LATBbits `VS1200 ~T0 @X0 0 e@3971 ]
+"38208
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38208:     struct {
+[s S1745 :1 `uc 1 :1 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1745 . INT0EDG INT1EDG INT2EDG . IPEN PEIE_GIEL GIE_GIEH ]
+"38217
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38217:     struct {
+[s S1746 :6 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1746 . . PEIE GIE ]
+"38222
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38222:     struct {
+[s S1747 :6 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1747 . . GIEL GIEH ]
+"38207
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38207: typedef union {
+[u S1744 `S1745 1 `S1746 1 `S1747 1 ]
+[n S1744 . . . . ]
+"38228
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38228: extern volatile INTCONbits_t INTCONbits __attribute__((address(0xFF2)));
+[v _INTCONbits `VS1744 ~T0 @X0 0 e@4082 ]
+"29260
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 29260:     struct {
+[s S1274 :4 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1274 . SSPM CKP SSPEN SSPOV WCOL ]
+"29267
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 29267:     struct {
+[s S1275 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1275 . SSPM0 SSPM1 SSPM2 SSPM3 ]
+"29273
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 29273:     struct {
+[s S1276 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1276 . SSPM01 SSPM11 SSPM21 SSPM31 CKP1 SSPEN1 SSPOV1 WCOL1 ]
+"29259
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 29259: typedef union {
+[u S1273 `S1274 1 `S1275 1 `S1276 1 ]
+[n S1273 . . . . ]
+"29284
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 29284: extern volatile SSP1CON1bits_t SSP1CON1bits __attribute__((address(0xF95)));
+[v _SSP1CON1bits `VS1273 ~T0 @X0 0 e@3989 ]
+"20191
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20191:     struct {
+[s S869 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S869 . IOCCP0 IOCCP1 IOCCP2 IOCCP3 IOCCP4 IOCCP5 IOCCP6 IOCCP7 ]
+"20190
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20190: typedef union {
+[u S868 `S869 1 ]
+[n S868 . . ]
+"20202
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20202: extern volatile IOCCPbits_t IOCCPbits __attribute__((address(0xF17)));
+[v _IOCCPbits `VS868 ~T0 @X0 0 e@3863 ]
+"20129
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20129:     struct {
+[s S867 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S867 . IOCCN0 IOCCN1 IOCCN2 IOCCN3 IOCCN4 IOCCN5 IOCCN6 IOCCN7 ]
+"20128
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20128: typedef union {
+[u S866 `S867 1 ]
+[n S866 . . ]
+"20140
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20140: extern volatile IOCCNbits_t IOCCNbits __attribute__((address(0xF16)));
+[v _IOCCNbits `VS866 ~T0 @X0 0 e@3862 ]
+"28009
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28009:     struct {
+[s S1217 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1217 . TRISC0 TRISC1 TRISC2 TRISC3 TRISC4 TRISC5 TRISC6 TRISC7 ]
+"28008
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28008: typedef union {
+[u S1216 `S1217 1 ]
+[n S1216 . . ]
+"28020
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28020: extern volatile TRISCbits_t TRISCbits __attribute__((address(0xF89)));
+[v _TRISCbits `VS1216 ~T0 @X0 0 e@3977 ]
+"20501
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20501:     struct {
+[s S879 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S879 . ANSELC0 ANSELC1 ANSELC2 ANSELC3 ANSELC4 ANSELC5 ANSELC6 ANSELC7 ]
+"20500
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20500: typedef union {
+[u S878 `S879 1 ]
+[n S878 . . ]
+"20512
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20512: extern volatile ANSELCbits_t ANSELCbits __attribute__((address(0xF1C)));
+[v _ANSELCbits `VS878 ~T0 @X0 0 e@3868 ]
+"20253
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20253:     struct {
+[s S871 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S871 . INLVLC0 INLVLC1 INLVLC2 INLVLC3 INLVLC4 INLVLC5 INLVLC6 INLVLC7 ]
+"20252
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20252: typedef union {
+[u S870 `S871 1 ]
+[n S870 . . ]
+"20264
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20264: extern volatile INLVLCbits_t INLVLCbits __attribute__((address(0xF18)));
+[v _INLVLCbits `VS870 ~T0 @X0 0 e@3864 ]
+"20067
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20067:     struct {
+[s S865 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S865 . IOCCF0 IOCCF1 IOCCF2 IOCCF3 IOCCF4 IOCCF5 IOCCF6 IOCCF7 ]
+"20066
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20066: typedef union {
+[u S864 `S865 1 ]
+[n S864 . . ]
+"20078
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20078: extern volatile IOCCFbits_t IOCCFbits __attribute__((address(0xF15)));
+[v _IOCCFbits `VS864 ~T0 @X0 0 e@3861 ]
 [p mainexit ]
-"28310
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28310:     struct {
-[s S1229 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1229 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 RA7 ]
-"28309
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28309: typedef union {
-[u S1228 `S1229 1 ]
-[n S1228 . . ]
-"28321
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28321: extern volatile PORTAbits_t PORTAbits __attribute__((address(0xF8C)));
-[v _PORTAbits `VS1228 ~T0 @X0 0 e@3980 ]
+"33 ./i2c_lcd.h
+[; ;./i2c_lcd.h: 33: void LCD_Init(void);
+[v _LCD_Init `(v ~T0 @X0 0 ef ]
+"28434 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28434:     struct {
+[s S1233 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1233 . RC0 RC1 RC2 RC3 RC4 RC5 RC6 RC7 ]
+"28433
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28433: typedef union {
+[u S1232 `S1233 1 ]
+[n S1232 . . ]
+"28445
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28445: extern volatile PORTCbits_t PORTCbits __attribute__((address(0xF8E)));
+[v _PORTCbits `VS1232 ~T0 @X0 0 e@3982 ]
+"37 ./i2c_lcd.h
+[; ;./i2c_lcd.h: 37: void LCD_SetCursor(uint8_t row, uint8_t col);
+[v _LCD_SetCursor `(v ~T0 @X0 0 ef2`uc`uc ]
+"39
+[; ;./i2c_lcd.h: 39: void LCD_PrintString(const char *str);
+[v _LCD_PrintString `(v ~T0 @X0 0 ef1`*Cuc ]
 [v F205 `(v ~T0 @X0 1 tf1`ul ]
-"20 C:\Program Files\Microchip\xc8\v4.00\pic\include/builtins.h
+"20 C:\Program Files\Microchip\xc8\v3.10\pic\include/builtins.h
 [v __delay `JF205 ~T0 @X0 0 e ]
 [p i __delay ]
 "38 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
@@ -1794,173 +1841,224 @@ Version 4.0 HI-TECH Software Intermediate Code
 "38635
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38635: __asm("TOSU equ 0FFFh");
 [; <" TOSU equ 0FFFh ;# ">
-"7 ./cabecera.h
+"6 ./cabecera.h
 [p x FEXTOSC  =  ECH     ]
-"8
-[p x RSTOSC  =  EXTOSC   ]
-"11
-[p x CLKOUTEN  =  OFF    ]
-"12
-[p x CSWEN  =  ON        ]
-"13
-[p x FCMEN  =  ON        ]
-"16
-[p x MCLRE  =  EXTMCLR   ]
-"17
-[p x PWRTE  =  ON        ]
-"18
-[p x LPBOREN  =  OFF     ]
-"19
-[p x BOREN  =  OFF       ]
-"22
-[p x BORV  =  VBOR_190   ]
-"23
-[p x ZCD  =  OFF         ]
-"24
-[p x PPS1WAY  =  ON      ]
-"25
-[p x STVREN  =  ON       ]
-"26
-[p x XINST  =  OFF       ]
-"29
-[p x WDTCPS  =  WDTCPS_31 ]
-"30
-[p x WDTE  =  OFF        ]
-"33
-[p x WDTCWS  =  WDTCWS_7 ]
-"34
-[p x WDTCCS  =  SC       ]
-"37
-[p x WRT0  =  OFF        ]
-"38
-[p x WRT1  =  OFF        ]
-"39
-[p x WRT2  =  OFF        ]
-"40
-[p x WRT3  =  OFF        ]
-"41
-[p x WRT4  =  OFF        ]
-"42
-[p x WRT5  =  OFF        ]
-"43
-[p x WRT6  =  OFF        ]
-"44
-[p x WRT7  =  OFF        ]
-"47
-[p x WRTC  =  OFF        ]
-"48
-[p x WRTB  =  OFF        ]
-"49
-[p x WRTD  =  OFF        ]
-"50
-[p x SCANE  =  ON        ]
-"51
-[p x LVP  =  ON          ]
-"54
-[p x CP  =  OFF          ]
-"55
-[p x CPD  =  OFF         ]
-"60
-[p x EBTR0  =  OFF       ]
-"61
-[p x EBTR1  =  OFF       ]
-"62
-[p x EBTR2  =  OFF       ]
-"63
-[p x EBTR3  =  OFF       ]
-"64
-[p x EBTR4  =  OFF       ]
-"65
-[p x EBTR5  =  OFF       ]
-"66
-[p x EBTR6  =  OFF       ]
-"67
-[p x EBTR7  =  OFF       ]
-"70
-[p x EBTRB  =  OFF       ]
-"5 maincode.c
-[; ;maincode.c: 5: void configuracion(void) {
-[v _configuracion `(v ~T0 @X0 1 ef ]
-{
-[e :U _configuracion ]
-[f ]
-"6
-[; ;maincode.c: 6:     OSCCON1 = 0x60;
-[e = _OSCCON1 -> -> 96 `i `uc ]
 "7
-[; ;maincode.c: 7:     OSCFRQ = 0x02;
-[e = _OSCFRQ -> -> 2 `i `uc ]
-"8
-[; ;maincode.c: 8:     OSCEN = 0x40;
-[e = _OSCEN -> -> 64 `i `uc ]
+[p x RSTOSC  =  EXTOSC   ]
+"10
+[p x CLKOUTEN  =  OFF    ]
 "11
-[; ;maincode.c: 11:     TRISAbits.TRISA6 = 1;
-[e = . . _TRISAbits 0 6 -> -> 1 `i `uc ]
+[p x CSWEN  =  ON        ]
 "12
-[; ;maincode.c: 12:     ANSELAbits.ANSELA6 = 0;
-[e = . . _ANSELAbits 0 6 -> -> 0 `i `uc ]
-"13
-[; ;maincode.c: 13:     INLVLAbits.INLVLA6 = 0;
-[e = . . _INLVLAbits 0 6 -> -> 0 `i `uc ]
+[p x FCMEN  =  ON        ]
+"15
+[p x MCLRE  =  EXTMCLR   ]
 "16
-[; ;maincode.c: 16:     TRISBbits.TRISB0 = 0;
-[e = . . _TRISBbits 0 0 -> -> 0 `i `uc ]
+[p x PWRTE  =  ON        ]
 "17
-[; ;maincode.c: 17:     ANSELBbits.ANSELB0 = 0;
-[e = . . _ANSELBbits 0 0 -> -> 0 `i `uc ]
+[p x LPBOREN  =  OFF     ]
 "18
-[; ;maincode.c: 18:     LATBbits.LATB0 = 0;
-[e = . . _LATBbits 0 0 -> -> 0 `i `uc ]
-"19
-[; ;maincode.c: 19: }
-[e :UE 1796 ]
+[p x BOREN  =  OFF       ]
+"21
+[p x BORV  =  VBOR_190   ]
+"22
+[p x ZCD  =  OFF         ]
+"23
+[p x PPS1WAY  =  ON      ]
+"24
+[p x STVREN  =  ON       ]
+"25
+[p x XINST  =  OFF       ]
+"28
+[p x WDTCPS  =  WDTCPS_31 ]
+"29
+[p x WDTE  =  OFF        ]
+"32
+[p x WDTCWS  =  WDTCWS_7 ]
+"33
+[p x WDTCCS  =  SC       ]
+"36
+[p x WRT0  =  OFF        ]
+"37
+[p x WRT1  =  OFF        ]
+"38
+[p x WRT2  =  OFF        ]
+"39
+[p x WRT3  =  OFF        ]
+"40
+[p x WRT4  =  OFF        ]
+"41
+[p x WRT5  =  OFF        ]
+"42
+[p x WRT6  =  OFF        ]
+"43
+[p x WRT7  =  OFF        ]
+"46
+[p x WRTC  =  OFF        ]
+"47
+[p x WRTB  =  OFF        ]
+"48
+[p x WRTD  =  OFF        ]
+"49
+[p x SCANE  =  ON        ]
+"50
+[p x LVP  =  ON          ]
+"53
+[p x CP  =  OFF          ]
+"54
+[p x CPD  =  OFF         ]
+"59
+[p x EBTR0  =  OFF       ]
+"60
+[p x EBTR1  =  OFF       ]
+"61
+[p x EBTR2  =  OFF       ]
+"62
+[p x EBTR3  =  OFF       ]
+"63
+[p x EBTR4  =  OFF       ]
+"64
+[p x EBTR5  =  OFF       ]
+"65
+[p x EBTR6  =  OFF       ]
+"66
+[p x EBTR7  =  OFF       ]
+"69
+[p x EBTRB  =  OFF       ]
+"44 maincode.c
+[; ;maincode.c: 44: void configuro(void) {
+[v _configuro `(v ~T0 @X0 1 ef ]
+{
+[e :U _configuro ]
+[f ]
+"46
+[; ;maincode.c: 46:     OSCCON1 = 0x60;
+[e = _OSCCON1 -> -> 96 `i `uc ]
+"47
+[; ;maincode.c: 47:     OSCFRQ = 0x02;
+[e = _OSCFRQ -> -> 2 `i `uc ]
+"48
+[; ;maincode.c: 48:     OSCEN = 0x40;
+[e = _OSCEN -> -> 64 `i `uc ]
+"51
+[; ;maincode.c: 51:     INTCONbits.GIE = 0;
+[e = . . _INTCONbits 1 2 -> -> 0 `i `uc ]
+"52
+[; ;maincode.c: 52:     SSP1CON1bits.SSPEN = 0;
+[e = . . _SSP1CON1bits 0 2 -> -> 0 `i `uc ]
+"53
+[; ;maincode.c: 53:     IOCCPbits.IOCCP7 = 0;
+[e = . . _IOCCPbits 0 7 -> -> 0 `i `uc ]
+"54
+[; ;maincode.c: 54:     IOCCNbits.IOCCN7 = 0;
+[e = . . _IOCCNbits 0 7 -> -> 0 `i `uc ]
+"57
+[; ;maincode.c: 57:     TRISCbits.TRISC7 = 1;
+[e = . . _TRISCbits 0 7 -> -> 1 `i `uc ]
+"58
+[; ;maincode.c: 58:     ANSELCbits.ANSELC7 = 0;
+[e = . . _ANSELCbits 0 7 -> -> 0 `i `uc ]
+"59
+[; ;maincode.c: 59:     INLVLCbits.INLVLC7 = 0;
+[e = . . _INLVLCbits 0 7 -> -> 0 `i `uc ]
+"62
+[; ;maincode.c: 62:     IOCCFbits.IOCCF7 = 0;
+[e = . . _IOCCFbits 0 7 -> -> 0 `i `uc ]
+"63
+[; ;maincode.c: 63: }
+[e :UE 1798 ]
 }
 [v $root$_main `(v ~T0 @X0 0 e ]
-"21
-[; ;maincode.c: 21: void main(void) {
+"65
+[; ;maincode.c: 65: void main(void) {
 [v _main `(v ~T0 @X0 1 ef ]
 {
 [e :U _main ]
 [f ]
-"22
-[; ;maincode.c: 22:     configuracion();
-[e ( _configuracion ..  ]
-"24
-[; ;maincode.c: 24:     while(1) {
-[e :U 1799 ]
-{
-"26
-[; ;maincode.c: 26:         if (PORTAbits.RA6 == 1) {
-[e $ ! == -> . . _PORTAbits 0 6 `i -> 1 `i 1801  ]
-{
-"27
-[; ;maincode.c: 27:             LATBbits.LATB0 = 1;
-[e = . . _LATBbits 0 0 -> -> 1 `i `uc ]
-"28
-[; ;maincode.c: 28:         } else {
-}
-[e $U 1802  ]
+"66
+[; ;maincode.c: 66:     uint8_t pir_actual = 0;
+[v _pir_actual `uc ~T0 @X0 1 a ]
+[e = _pir_actual -> -> 0 `i `uc ]
+"67
+[; ;maincode.c: 67:     uint8_t pir_anterior = 0xFF;
+[v _pir_anterior `uc ~T0 @X0 1 a ]
+[e = _pir_anterior -> -> 255 `i `uc ]
+"70
+[; ;maincode.c: 70:     configuro();
+[e ( _configuro ..  ]
+"73
+[; ;maincode.c: 73:     LCD_Init();
+[e ( _LCD_Init ..  ]
+"75
+[; ;maincode.c: 75:     while (1) {
 [e :U 1801 ]
 {
-"29
-[; ;maincode.c: 29:             LATBbits.LATB0 = 0;
-[e = . . _LATBbits 0 0 -> -> 0 `i `uc ]
-"30
-[; ;maincode.c: 30:         }
+"76
+[; ;maincode.c: 76:         pir_actual = PORTCbits.RC7;
+[e = _pir_actual . . _PORTCbits 0 7 ]
+"79
+[; ;maincode.c: 79:         if (pir_actual != pir_anterior) {
+[e $ ! != -> _pir_actual `i -> _pir_anterior `i 1803  ]
+{
+"80
+[; ;maincode.c: 80:             pir_anterior = pir_actual;
+[e = _pir_anterior _pir_actual ]
+"82
+[; ;maincode.c: 82:             if (pir_actual == 1) {
+[e $ ! == -> _pir_actual `i -> 1 `i 1804  ]
+{
+"83
+[; ;maincode.c: 83:                 LCD_SetCursor(0, 0);
+[e ( _LCD_SetCursor (2 , -> -> 0 `i `uc -> -> 0 `i `uc ]
+"84
+[; ;maincode.c: 84:                 LCD_PrintString("Hay persona     ");
+[e ( _LCD_PrintString (1 :s 1C ]
+"85
+[; ;maincode.c: 85:                 LCD_SetCursor(1, 0);
+[e ( _LCD_SetCursor (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
+"86
+[; ;maincode.c: 86:                 LCD_PrintString("Detectada!      ");
+[e ( _LCD_PrintString (1 :s 2C ]
+"87
+[; ;maincode.c: 87:             } else {
 }
-[e :U 1802 ]
-"32
-[; ;maincode.c: 32:         _delay((unsigned long)((50)*(4000000UL/4000.0)));
+[e $U 1805  ]
+[e :U 1804 ]
+{
+"88
+[; ;maincode.c: 88:                 LCD_SetCursor(0, 0);
+[e ( _LCD_SetCursor (2 , -> -> 0 `i `uc -> -> 0 `i `uc ]
+"89
+[; ;maincode.c: 89:                 LCD_PrintString("Sin persona     ");
+[e ( _LCD_PrintString (1 :s 3C ]
+"90
+[; ;maincode.c: 90:                 LCD_SetCursor(1, 0);
+[e ( _LCD_SetCursor (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
+"91
+[; ;maincode.c: 91:                 LCD_PrintString("                ");
+[e ( _LCD_PrintString (1 :s 4C ]
+"92
+[; ;maincode.c: 92:             }
+}
+[e :U 1805 ]
+"93
+[; ;maincode.c: 93:         }
+}
+[e :U 1803 ]
+"95
+[; ;maincode.c: 95:         _delay((unsigned long)((50)*(4000000UL/4000.0)));
 [e ( __delay (1 -> * -> -> 50 `i `d / -> -> 4000000 `ul `d .4000.0 `ul ]
-"33
-[; ;maincode.c: 33:     }
+"96
+[; ;maincode.c: 96:     }
 }
-[e :U 1798 ]
-"24
-[; ;maincode.c: 24:     while(1) {
-[e $U 1799  ]
 [e :U 1800 ]
-"34
-[; ;maincode.c: 34: }
-[e :UE 1797 ]
+[e $U 1801  ]
+[e :U 1802 ]
+"97
+[; ;maincode.c: 97: }
+[e :UE 1799 ]
 }
+[a 1C 72 97 121 32 112 101 114 115 111 110 97 32 32 32 32 32 0 ]
+[a 3C 83 105 110 32 112 101 114 115 111 110 97 32 32 32 32 32 0 ]
+[a 2C 68 101 116 101 99 116 97 100 97 33 32 32 32 32 32 32 0 ]
+[a 4C 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 0 ]

@@ -1,0 +1,546 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F47Q10 ]
+[d frameptr 4065 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+[v _strlen strlen `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"6 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\LCD.c
+[v _POS_CURSOR POS_CURSOR `(v  1 e 1 0 ]
+"38
+[v _CURSOR_HOME CURSOR_HOME `(v  1 e 1 0 ]
+"63
+[v _CURSOR_ONOFF CURSOR_ONOFF `(v  1 e 1 0 ]
+"89
+[v _ENVIA_CHAR ENVIA_CHAR `(v  1 e 1 0 ]
+"105
+[v _BORRAR_LCD BORRAR_LCD `(v  1 e 1 0 ]
+"110
+[v _LCD_CONFIG LCD_CONFIG `(v  1 e 1 0 ]
+"127
+[v _ENVIA_NIBBLE ENVIA_NIBBLE `(v  1 e 1 0 ]
+"137
+[v _ENVIA_LCD_CMD ENVIA_LCD_CMD `(v  1 e 1 0 ]
+"153
+[v _LEER_LCD LEER_LCD `(v  1 e 1 0 ]
+"193
+[v _LCD_INIT LCD_INIT `(v  1 e 1 0 ]
+"204
+[v _LCD_ESCRIBE_VAR_CHAR LCD_ESCRIBE_VAR_CHAR `(v  1 e 1 0 ]
+"70 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\main.c
+[v _TIMER0_configuro TIMER0_configuro `(v  1 e 1 0 ]
+"102
+[v _TMR1_configuro TMR1_configuro `(v  1 e 1 0 ]
+"130
+[v _TMR3_configuro TMR3_configuro `(v  1 e 1 0 ]
+"164
+[v _INT_configuro INT_configuro `(v  1 e 1 0 ]
+"209
+[v _PUERTOS_configuro PUERTOS_configuro `(v  1 e 1 0 ]
+"235
+[v _configuro configuro `(v  1 e 1 0 ]
+"267
+[v _main main `(v  1 e 1 0 ]
+"315
+[v _ISR ISR `IIH(v  1 e 1 0 ]
+"12000 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
+[v _INT0PPS INT0PPS `VEuc  1 e 1 @3740 ]
+"12060
+[v _INT1PPS INT1PPS `VEuc  1 e 1 @3741 ]
+"12120
+[v _INT2PPS INT2PPS `VEuc  1 e 1 @3742 ]
+[s S71 . 1 `uc 1 INT0IE 1 0 :1:0 
+`uc 1 INT1IE 1 0 :1:1 
+`uc 1 INT2IE 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 IOCIE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+]
+"15214
+[u S78 . 1 `S71 1 . 1 0 ]
+[v _PIE0bits PIE0bits `VES78  1 e 1 @3773 ]
+[s S109 . 1 `uc 1 TMR1IE 1 0 :1:0 
+`uc 1 TMR2IE 1 0 :1:1 
+`uc 1 TMR3IE 1 0 :1:2 
+`uc 1 TMR4IE 1 0 :1:3 
+`uc 1 TMR5IE 1 0 :1:4 
+`uc 1 TMR6IE 1 0 :1:5 
+]
+"15426
+[u S116 . 1 `S109 1 . 1 0 ]
+[v _PIE4bits PIE4bits `VES116  1 e 1 @3777 ]
+[s S54 . 1 `uc 1 INT0IF 1 0 :1:0 
+`uc 1 INT1IF 1 0 :1:1 
+`uc 1 INT2IF 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 IOCIF 1 0 :1:4 
+`uc 1 TMR0IF 1 0 :1:5 
+]
+"15631
+[u S61 . 1 `S54 1 . 1 0 ]
+[v _PIR0bits PIR0bits `VES61  1 e 1 @3781 ]
+[s S92 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 TMR3IF 1 0 :1:2 
+`uc 1 TMR4IF 1 0 :1:3 
+`uc 1 TMR5IF 1 0 :1:4 
+`uc 1 TMR6IF 1 0 :1:5 
+]
+"15843
+[u S99 . 1 `S92 1 . 1 0 ]
+[v _PIR4bits PIR4bits `VES99  1 e 1 @3785 ]
+"16611
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @3795 ]
+"16903
+[v _OSCEN OSCEN `VEuc  1 e 1 @3799 ]
+"17012
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @3801 ]
+[s S270 . 1 `uc 1 ANSELA0 1 0 :1:0 
+`uc 1 ANSELA1 1 0 :1:1 
+`uc 1 ANSELA2 1 0 :1:2 
+`uc 1 ANSELA3 1 0 :1:3 
+`uc 1 ANSELA4 1 0 :1:4 
+`uc 1 ANSELA5 1 0 :1:5 
+`uc 1 ANSELA6 1 0 :1:6 
+`uc 1 ANSELA7 1 0 :1:7 
+]
+"19520
+[u S279 . 1 `S270 1 . 1 0 ]
+[v _ANSELAbits ANSELAbits `VES279  1 e 1 @3852 ]
+"19937
+[v _WPUB WPUB `VEuc  1 e 1 @3859 ]
+[s S187 . 1 `uc 1 ANSELB0 1 0 :1:0 
+`uc 1 ANSELB1 1 0 :1:1 
+`uc 1 ANSELB2 1 0 :1:2 
+`uc 1 ANSELB3 1 0 :1:3 
+`uc 1 ANSELB4 1 0 :1:4 
+`uc 1 ANSELB5 1 0 :1:5 
+`uc 1 ANSELB6 1 0 :1:6 
+`uc 1 ANSELB7 1 0 :1:7 
+]
+"20016
+[u S196 . 1 `S187 1 . 1 0 ]
+[v _ANSELBbits ANSELBbits `VES196  1 e 1 @3860 ]
+"20805
+[v _ANSELD ANSELD `VEuc  1 e 1 @3873 ]
+[s S333 . 1 `uc 1 ANSELE0 1 0 :1:0 
+`uc 1 ANSELE1 1 0 :1:1 
+`uc 1 ANSELE2 1 0 :1:2 
+]
+"21082
+[u S337 . 1 `S333 1 . 1 0 ]
+[v _ANSELEbits ANSELEbits `VES337  1 e 1 @3881 ]
+[s S312 . 1 `uc 1 LATA0 1 0 :1:0 
+`uc 1 LATA1 1 0 :1:1 
+`uc 1 LATA2 1 0 :1:2 
+`uc 1 LATA3 1 0 :1:3 
+`uc 1 LATA4 1 0 :1:4 
+`uc 1 LATA5 1 0 :1:5 
+`uc 1 LATA6 1 0 :1:6 
+`uc 1 LATA7 1 0 :1:7 
+]
+"27491
+[u S321 . 1 `S312 1 . 1 0 ]
+[v _LATAbits LATAbits `VES321  1 e 1 @3970 ]
+"27660
+[v _LATD LATD `VEuc  1 e 1 @3973 ]
+[s S527 . 1 `uc 1 LATD0 1 0 :1:0 
+`uc 1 LATD1 1 0 :1:1 
+`uc 1 LATD2 1 0 :1:2 
+`uc 1 LATD3 1 0 :1:3 
+`uc 1 LATD4 1 0 :1:4 
+`uc 1 LATD5 1 0 :1:5 
+`uc 1 LATD6 1 0 :1:6 
+`uc 1 LATD7 1 0 :1:7 
+]
+"27677
+[u S536 . 1 `S527 1 . 1 0 ]
+[v _LATDbits LATDbits `VES536  1 e 1 @3973 ]
+[s S355 . 1 `uc 1 LATE0 1 0 :1:0 
+`uc 1 LATE1 1 0 :1:1 
+`uc 1 LATE2 1 0 :1:2 
+]
+"27734
+[u S359 . 1 `S355 1 . 1 0 ]
+[v _LATEbits LATEbits `VES359  1 e 1 @3974 ]
+[s S291 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 TRISA3 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+`uc 1 TRISA6 1 0 :1:6 
+`uc 1 TRISA7 1 0 :1:7 
+]
+"27776
+[u S300 . 1 `S291 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES300  1 e 1 @3975 ]
+[s S208 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"27898
+[u S217 . 1 `S208 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES217  1 e 1 @3976 ]
+"28120
+[v _TRISD TRISD `VEuc  1 e 1 @3978 ]
+[s S344 . 1 `uc 1 TRISE0 1 0 :1:0 
+`uc 1 TRISE1 1 0 :1:1 
+`uc 1 TRISE2 1 0 :1:2 
+]
+"28259
+[u S348 . 1 `S344 1 . 1 0 ]
+[v _TRISEbits TRISEbits `VES348  1 e 1 @3979 ]
+"28490
+[v _PORTD PORTD `VEuc  1 e 1 @3983 ]
+"34559
+[v _TMR3L TMR3L `VEuc  1 e 1 @4038 ]
+"34679
+[v _TMR3H TMR3H `VEuc  1 e 1 @4039 ]
+"34799
+[v _T3CON T3CON `VEuc  1 e 1 @4040 ]
+[s S126 . 1 `uc 1 ON 1 0 :1:0 
+`uc 1 RD16 1 0 :1:1 
+`uc 1 NOT_SYNC 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 CKPS 1 0 :2:4 
+]
+"34841
+[s S132 . 1 `uc 1 TMR3ON 1 0 :1:0 
+`uc 1 T3RD16 1 0 :1:1 
+`uc 1 NOT_T3SYNC 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 T3CKPS0 1 0 :1:4 
+`uc 1 T3CKPS1 1 0 :1:5 
+]
+"34841
+[s S139 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nSYNC 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 CKPS0 1 0 :1:4 
+`uc 1 CKPS1 1 0 :1:5 
+]
+"34841
+[s S145 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 RD163 1 0 :1:1 
+]
+"34841
+[s S148 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nT3SYNC 1 0 :1:2 
+]
+"34841
+[u S151 . 1 `S126 1 . 1 0 `S132 1 . 1 0 `S139 1 . 1 0 `S145 1 . 1 0 `S148 1 . 1 0 ]
+"34841
+"34841
+[v _T3CONbits T3CONbits `VES151  1 e 1 @4040 ]
+"35478
+[v _TMR3CLK TMR3CLK `VEuc  1 e 1 @4043 ]
+"35726
+[v _TMR1L TMR1L `VEuc  1 e 1 @4044 ]
+"35846
+[v _TMR1H TMR1H `VEuc  1 e 1 @4045 ]
+"35966
+[v _T1CON T1CON `VEuc  1 e 1 @4046 ]
+"36645
+[v _TMR1CLK TMR1CLK `VEuc  1 e 1 @4049 ]
+"36886
+[v _TMR0L TMR0L `VEuc  1 e 1 @4050 ]
+"37024
+[v _TMR0H TMR0H `VEuc  1 e 1 @4051 ]
+"37278
+[v _T0CON0 T0CON0 `VEuc  1 e 1 @4052 ]
+[s S24 . 1 `uc 1 T0OUTPS 1 0 :4:0 
+`uc 1 T016BIT 1 0 :1:4 
+`uc 1 T0OUT 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 T0EN 1 0 :1:7 
+]
+"37298
+[s S30 . 1 `uc 1 T0OUTPS0 1 0 :1:0 
+`uc 1 T0OUTPS1 1 0 :1:1 
+`uc 1 T0OUTPS2 1 0 :1:2 
+`uc 1 T0OUTPS3 1 0 :1:3 
+]
+"37298
+[u S35 . 1 `S24 1 . 1 0 `S30 1 . 1 0 ]
+"37298
+"37298
+[v _T0CON0bits T0CON0bits `VES35  1 e 1 @4052 ]
+"37343
+[v _T0CON1 T0CON1 `VEuc  1 e 1 @4053 ]
+[s S233 . 1 `uc 1 INT0EDG 1 0 :1:0 
+`uc 1 INT1EDG 1 0 :1:1 
+`uc 1 INT2EDG 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 IPEN 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"38228
+[s S241 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"38228
+[s S245 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+"38228
+[u S249 . 1 `S233 1 . 1 0 `S241 1 . 1 0 `S245 1 . 1 0 ]
+"38228
+"38228
+[v _INTCONbits INTCONbits `VES249  1 e 1 @4082 ]
+"17 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\main.c
+[v _horas horas `ui  1 e 2 0 ]
+"18
+[v _minutos minutos `ui  1 e 2 0 ]
+"19
+[v _segundos segundos `ui  1 e 2 0 ]
+"28
+[v _min_crono min_crono `ui  1 e 2 0 ]
+"29
+[v _seg_crono seg_crono `ui  1 e 2 0 ]
+"30
+[v _centesimas centesimas `ui  1 e 2 0 ]
+"34
+[v _cronometro_activo cronometro_activo `ui  1 e 2 0 ]
+"44
+[v _buzzer_activo buzzer_activo `VEui  1 e 2 0 ]
+"47
+[v _tiempo_buzzer tiempo_buzzer `VEui  1 e 2 0 ]
+"59
+[v _modo modo `ui  1 e 2 0 ]
+"267
+[v _main main `(v  1 e 1 0 ]
+{
+"304
+} 0
+"235
+[v _configuro configuro `(v  1 e 1 0 ]
+{
+"258
+} 0
+"130
+[v _TMR3_configuro TMR3_configuro `(v  1 e 1 0 ]
+{
+"149
+} 0
+"102
+[v _TMR1_configuro TMR1_configuro `(v  1 e 1 0 ]
+{
+"119
+} 0
+"70
+[v _TIMER0_configuro TIMER0_configuro `(v  1 e 1 0 ]
+{
+"90
+} 0
+"209
+[v _PUERTOS_configuro PUERTOS_configuro `(v  1 e 1 0 ]
+{
+"225
+} 0
+"193 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\LCD.c
+[v _LCD_INIT LCD_INIT `(v  1 e 1 0 ]
+{
+"202
+} 0
+"110
+[v _LCD_CONFIG LCD_CONFIG `(v  1 e 1 0 ]
+{
+"125
+} 0
+"63
+[v _CURSOR_ONOFF CURSOR_ONOFF `(v  1 e 1 0 ]
+{
+[v CURSOR_ONOFF@estado estado `uc  1 p 1 wreg ]
+[v CURSOR_ONOFF@estado estado `uc  1 p 1 wreg ]
+"65
+[v CURSOR_ONOFF@estado estado `uc  1 p 1 9 ]
+"67
+} 1
+"38
+[v _CURSOR_HOME CURSOR_HOME `(v  1 e 1 0 ]
+{
+"41
+} 0
+"105
+[v _BORRAR_LCD BORRAR_LCD `(v  1 e 1 0 ]
+{
+"108
+} 0
+"164 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\main.c
+[v _INT_configuro INT_configuro `(v  1 e 1 0 ]
+{
+"199
+} 0
+"6 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\LCD.c
+[v _POS_CURSOR POS_CURSOR `(v  1 e 1 0 ]
+{
+[v POS_CURSOR@fila fila `uc  1 p 1 wreg ]
+[v POS_CURSOR@fila fila `uc  1 p 1 wreg ]
+[v POS_CURSOR@columna columna `uc  1 p 1 9 ]
+"8
+[v POS_CURSOR@fila fila `uc  1 p 1 10 ]
+"24
+} 1
+"137
+[v _ENVIA_LCD_CMD ENVIA_LCD_CMD `(v  1 e 1 0 ]
+{
+[v ENVIA_LCD_CMD@dato dato `uc  1 p 1 wreg ]
+"139
+[v ENVIA_LCD_CMD@aux aux `uc  1 a 1 8 ]
+"137
+[v ENVIA_LCD_CMD@dato dato `uc  1 p 1 wreg ]
+"140
+[v ENVIA_LCD_CMD@dato dato `uc  1 p 1 7 ]
+"151
+} 1
+"204
+[v _LCD_ESCRIBE_VAR_CHAR LCD_ESCRIBE_VAR_CHAR `(v  1 e 1 0 ]
+{
+[v LCD_ESCRIBE_VAR_CHAR@numero numero `uc  1 p 1 wreg ]
+"205
+[v LCD_ESCRIBE_VAR_CHAR@unidad unidad `uc  1 a 1 24 ]
+[v LCD_ESCRIBE_VAR_CHAR@decena decena `uc  1 a 1 22 ]
+[v LCD_ESCRIBE_VAR_CHAR@centena centena `uc  1 a 1 21 ]
+"204
+[v LCD_ESCRIBE_VAR_CHAR@numero numero `uc  1 p 1 wreg ]
+[v LCD_ESCRIBE_VAR_CHAR@n_digitos n_digitos `uc  1 p 1 20 ]
+"206
+[v LCD_ESCRIBE_VAR_CHAR@numero numero `uc  1 p 1 23 ]
+"223
+} 1
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+{
+"10
+[v ___awmod@sign sign `uc  1 a 1 11 ]
+[v ___awmod@counter counter `uc  1 a 1 10 ]
+"7
+[v ___awmod@dividend dividend `i  1 p 2 6 ]
+[v ___awmod@divisor divisor `i  1 p 2 8 ]
+"34
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+{
+"10
+[v ___awdiv@quotient quotient `i  1 a 2 18 ]
+"11
+[v ___awdiv@sign sign `uc  1 a 1 17 ]
+[v ___awdiv@counter counter `uc  1 a 1 16 ]
+"7
+[v ___awdiv@dividend dividend `i  1 p 2 12 ]
+[v ___awdiv@divisor divisor `i  1 p 2 14 ]
+"41
+} 0
+"89 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\LCD.c
+[v _ENVIA_CHAR ENVIA_CHAR `(v  1 e 1 0 ]
+{
+[v ENVIA_CHAR@dato dato `uc  1 p 1 wreg ]
+"91
+[v ENVIA_CHAR@aux aux `uc  1 a 1 8 ]
+"89
+[v ENVIA_CHAR@dato dato `uc  1 p 1 wreg ]
+"92
+[v ENVIA_CHAR@dato dato `uc  1 p 1 7 ]
+"103
+} 1
+"153
+[v _LEER_LCD LEER_LCD `(v  1 e 1 0 ]
+{
+"155
+[v LEER_LCD@aux aux `uc  1 a 1 6 ]
+"180
+} 0
+"127
+[v _ENVIA_NIBBLE ENVIA_NIBBLE `(v  1 e 1 0 ]
+{
+[v ENVIA_NIBBLE@dato dato `uc  1 p 1 wreg ]
+[v ENVIA_NIBBLE@dato dato `uc  1 p 1 wreg ]
+"129
+[v ENVIA_NIBBLE@dato dato `uc  1 p 1 6 ]
+"135
+} 1
+"315 D:\CURSOS MECA\Ciclo_5\Microcontroladores\labs\lab_03\LB3_NRC8517_Salazar_Roger_PR\MICRO202620_LB3.X\main.c
+[v _ISR ISR `IIH(v  1 e 1 0 ]
+{
+"577
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 4 ]
+"7
+[v ___lwmod@dividend dividend `ui  1 p 2 0 ]
+[v ___lwmod@divisor divisor `ui  1 p 2 2 ]
+"25
+} 0

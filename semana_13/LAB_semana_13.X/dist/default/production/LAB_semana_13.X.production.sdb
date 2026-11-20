@@ -1,0 +1,588 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F47Q10 ]
+[d frameptr 4065 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\nf_sprintf.c
+[v _sprintf sprintf `(i  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+[v _strlen strlen `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"10 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\i2c_lcd.c
+[v _I2C_Master_Init I2C_Master_Init `(v  1 s 1 I2C_Master_Init ]
+"28
+[v _I2C_Master_Start I2C_Master_Start `(v  1 s 1 I2C_Master_Start ]
+"33
+[v _I2C_Master_Stop I2C_Master_Stop `(v  1 s 1 I2C_Master_Stop ]
+"38
+[v _I2C_Master_Write I2C_Master_Write `(v  1 s 1 I2C_Master_Write ]
+"45
+[v _LCD_WriteI2C LCD_WriteI2C `(v  1 s 1 LCD_WriteI2C ]
+"53
+[v _LCD_PulseEnable LCD_PulseEnable `(v  1 s 1 LCD_PulseEnable ]
+"61
+[v _LCD_WriteNibble LCD_WriteNibble `(v  1 s 1 LCD_WriteNibble ]
+"68
+[v _LCD_SendCommand LCD_SendCommand `(v  1 e 1 0 ]
+"79
+[v _LCD_SendData LCD_SendData `(v  1 e 1 0 ]
+"86
+[v _LCD_Init LCD_Init `(v  1 e 1 0 ]
+"109
+[v _LCD_Clear LCD_Clear `(v  1 e 1 0 ]
+"115
+[v _LCD_SetCursor LCD_SetCursor `(v  1 e 1 0 ]
+"122
+[v _LCD_PrintChar LCD_PrintChar `(v  1 e 1 0 ]
+"127
+[v _LCD_PrintString LCD_PrintString `(v  1 e 1 0 ]
+"76 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\main.c
+[v _configuro configuro `(v  1 e 1 0 ]
+"115
+[v _Serial2_SendByte Serial2_SendByte `(v  1 e 1 0 ]
+"125
+[v _Serial2_SendString Serial2_SendString `(v  1 e 1 0 ]
+"131
+[v _Serial2_NewLine Serial2_NewLine `(v  1 e 1 0 ]
+"143
+[v _main main `(v  1 e 1 0 ]
+"9874 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
+[v _RX2PPS RX2PPS `VEuc  1 e 1 @3720 ]
+"11465
+[v _TX2REG TX2REG `VEuc  1 e 1 @3733 ]
+"11510
+[v _SP2BRGL SP2BRGL `VEuc  1 e 1 @3734 ]
+"11548
+[v _SP2BRGH SP2BRGH `VEuc  1 e 1 @3735 ]
+[s S148 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"11608
+[u S157 . 1 `S148 1 . 1 0 ]
+[v _RC2STAbits RC2STAbits `VES157  1 e 1 @3736 ]
+[s S104 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"11730
+[u S113 . 1 `S104 1 . 1 0 ]
+[v _TX2STAbits TX2STAbits `VES113  1 e 1 @3737 ]
+[s S125 . 1 `uc 1 ABDEN 1 0 :1:0 
+`uc 1 WUE 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 BRG16 1 0 :1:3 
+`uc 1 SCKP 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 RCIDL 1 0 :1:6 
+`uc 1 ABDOVF 1 0 :1:7 
+]
+"11856
+[u S134 . 1 `S125 1 . 1 0 ]
+[v _BAUD2CONbits BAUD2CONbits `VES134  1 e 1 @3738 ]
+"14152
+[v _SSP1CLKPPS SSP1CLKPPS `VEuc  1 e 1 @3762 ]
+"14362
+[v _SSP1DATPPS SSP1DATPPS `VEuc  1 e 1 @3763 ]
+"16611
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @3795 ]
+"16903
+[v _OSCEN OSCEN `VEuc  1 e 1 @3799 ]
+"17012
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @3801 ]
+"18365
+[v _RC3PPS RC3PPS `VEuc  1 e 1 @3829 ]
+"18409
+[v _RC4PPS RC4PPS `VEuc  1 e 1 @3830 ]
+"18585
+[v _RD0PPS RD0PPS `VEuc  1 e 1 @3834 ]
+[s S345 . 1 `uc 1 ANSELC0 1 0 :1:0 
+`uc 1 ANSELC1 1 0 :1:1 
+`uc 1 ANSELC2 1 0 :1:2 
+`uc 1 ANSELC3 1 0 :1:3 
+`uc 1 ANSELC4 1 0 :1:4 
+`uc 1 ANSELC5 1 0 :1:5 
+`uc 1 ANSELC6 1 0 :1:6 
+`uc 1 ANSELC7 1 0 :1:7 
+]
+"20512
+[u S354 . 1 `S345 1 . 1 0 ]
+[v _ANSELCbits ANSELCbits `VES354  1 e 1 @3868 ]
+[s S60 . 1 `uc 1 ANSELD0 1 0 :1:0 
+`uc 1 ANSELD1 1 0 :1:1 
+`uc 1 ANSELD2 1 0 :1:2 
+`uc 1 ANSELD3 1 0 :1:3 
+`uc 1 ANSELD4 1 0 :1:4 
+`uc 1 ANSELD5 1 0 :1:5 
+`uc 1 ANSELD6 1 0 :1:6 
+`uc 1 ANSELD7 1 0 :1:7 
+]
+"20822
+[u S69 . 1 `S60 1 . 1 0 ]
+[v _ANSELDbits ANSELDbits `VES69  1 e 1 @3873 ]
+[s S38 . 1 `uc 1 ANSELE0 1 0 :1:0 
+`uc 1 ANSELE1 1 0 :1:1 
+`uc 1 ANSELE2 1 0 :1:2 
+]
+"21082
+[u S42 . 1 `S38 1 . 1 0 ]
+[v _ANSELEbits ANSELEbits `VES42  1 e 1 @3881 ]
+"21254
+[v _FVRCON FVRCON `VEuc  1 e 1 @3884 ]
+"24426
+[v _ADREF ADREF `VEuc  1 e 1 @3923 ]
+"24846
+[v _ADPCH ADPCH `VEuc  1 e 1 @3930 ]
+"24904
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @3931 ]
+[s S189 . 1 `uc 1 ADGO 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 ADFM 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 ADCS 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 ADCONT 1 0 :1:6 
+`uc 1 ADON 1 0 :1:7 
+]
+"24939
+[s S198 . 1 `uc 1 GO 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 ADFM0 1 0 :1:2 
+]
+[s S202 . 1 `uc 1 DONE 1 0 :1:0 
+]
+[s S204 . 1 `uc 1 GO_NOT_DONE 1 0 :1:0 
+]
+[s S206 . 1 `uc 1 GO_nDONE 1 0 :1:0 
+]
+[s S208 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 ADCAL 1 0 :1:7 
+]
+[u S211 . 1 `S189 1 . 1 0 `S198 1 . 1 0 `S202 1 . 1 0 `S204 1 . 1 0 `S206 1 . 1 0 `S208 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES211  1 e 1 @3931 ]
+"25153
+[v _ADRESL ADRESL `VEuc  1 e 1 @3934 ]
+"25223
+[v _ADRESH ADRESH `VEuc  1 e 1 @3935 ]
+[s S49 . 1 `uc 1 LATE0 1 0 :1:0 
+`uc 1 LATE1 1 0 :1:1 
+`uc 1 LATE2 1 0 :1:2 
+]
+"27734
+[u S53 . 1 `S49 1 . 1 0 ]
+[v _LATEbits LATEbits `VES53  1 e 1 @3974 ]
+[s S324 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 TRISC3 1 0 :1:3 
+`uc 1 TRISC4 1 0 :1:4 
+`uc 1 TRISC5 1 0 :1:5 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"28020
+[u S333 . 1 `S324 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES333  1 e 1 @3977 ]
+[s S81 . 1 `uc 1 TRISD0 1 0 :1:0 
+`uc 1 TRISD1 1 0 :1:1 
+`uc 1 TRISD2 1 0 :1:2 
+`uc 1 TRISD3 1 0 :1:3 
+`uc 1 TRISD4 1 0 :1:4 
+`uc 1 TRISD5 1 0 :1:5 
+`uc 1 TRISD6 1 0 :1:6 
+`uc 1 TRISD7 1 0 :1:7 
+]
+"28142
+[u S90 . 1 `S81 1 . 1 0 ]
+[v _TRISDbits TRISDbits `VES90  1 e 1 @3978 ]
+[s S27 . 1 `uc 1 TRISE0 1 0 :1:0 
+`uc 1 TRISE1 1 0 :1:1 
+`uc 1 TRISE2 1 0 :1:2 
+]
+"28259
+[u S31 . 1 `S27 1 . 1 0 ]
+[v _TRISEbits TRISEbits `VES31  1 e 1 @3979 ]
+"28590
+[v _SSP1BUF SSP1BUF `VEuc  1 e 1 @3985 ]
+"28610
+[v _SSP1ADD SSP1ADD `VEuc  1 e 1 @3986 ]
+"28800
+[v _SSP1STAT SSP1STAT `VEuc  1 e 1 @3988 ]
+[s S452 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_NOT_W 1 0 :1:2 
+]
+"28949
+[s S455 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 D_NOT_A 1 0 :1:5 
+]
+[s S458 . 1 `uc 1 BF 1 0 :1:0 
+`uc 1 UA 1 0 :1:1 
+`uc 1 R_nW 1 0 :1:2 
+`uc 1 S 1 0 :1:3 
+`uc 1 P 1 0 :1:4 
+`uc 1 D_nA 1 0 :1:5 
+`uc 1 CKE 1 0 :1:6 
+`uc 1 SMP 1 0 :1:7 
+]
+[s S467 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_W 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 D_A 1 0 :1:5 
+]
+[s S472 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nW 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nA 1 0 :1:5 
+]
+[s S477 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 NOT_WRITE 1 0 :1:2 
+]
+[s S480 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 NOT_ADDRESS 1 0 :1:5 
+]
+[s S483 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nWRITE 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nADDRESS 1 0 :1:5 
+]
+[s S488 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 READ_WRITE 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 DATA_ADDRESS 1 0 :1:5 
+]
+[s S493 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 I2C_READ 1 0 :1:2 
+`uc 1 I2C_START 1 0 :1:3 
+`uc 1 I2C_STOP 1 0 :1:4 
+`uc 1 I2C_DAT 1 0 :1:5 
+]
+[s S499 . 1 `uc 1 BF1 1 0 :1:0 
+`uc 1 UA1 1 0 :1:1 
+`uc 1 R 1 0 :1:2 
+`uc 1 START 1 0 :1:3 
+`uc 1 STOP 1 0 :1:4 
+`uc 1 D 1 0 :1:5 
+`uc 1 CKE1 1 0 :1:6 
+`uc 1 SMP1 1 0 :1:7 
+]
+[s S508 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 RW 1 0 :1:2 
+`uc 1 START1 1 0 :1:3 
+`uc 1 STOP1 1 0 :1:4 
+`uc 1 DA 1 0 :1:5 
+]
+[s S514 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 RW1 1 0 :1:2 
+`uc 1 I2C_START1 1 0 :1:3 
+`uc 1 I2C_STOP2 1 0 :1:4 
+`uc 1 DA1 1 0 :1:5 
+]
+[s S520 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 I2C_READ1 1 0 :1:2 
+`uc 1 S2 1 0 :1:3 
+`uc 1 P2 1 0 :1:4 
+`uc 1 DATA_ADDRESS1 1 0 :1:5 
+]
+[s S526 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 READ_WRITE1 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 D_A1 1 0 :1:5 
+]
+[s S531 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 D_NOT_A1 1 0 :1:5 
+]
+[s S534 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_W1 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 D_nA1 1 0 :1:5 
+]
+[s S539 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_NOT_W1 1 0 :1:2 
+]
+[s S542 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_nW1 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 I2C_DAT1 1 0 :1:5 
+]
+[s S547 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 NOT_W2 1 0 :1:2 
+]
+[s S550 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 NOT_A2 1 0 :1:5 
+]
+[s S553 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nW2 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nA2 1 0 :1:5 
+]
+[s S558 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 NOT_WRITE1 1 0 :1:2 
+]
+[s S561 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 NOT_ADDRESS1 1 0 :1:5 
+]
+[s S564 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nWRITE1 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nADDRESS1 1 0 :1:5 
+]
+[u S569 . 1 `S452 1 . 1 0 `S455 1 . 1 0 `S458 1 . 1 0 `S467 1 . 1 0 `S472 1 . 1 0 `S477 1 . 1 0 `S480 1 . 1 0 `S483 1 . 1 0 `S488 1 . 1 0 `S493 1 . 1 0 `S499 1 . 1 0 `S508 1 . 1 0 `S514 1 . 1 0 `S520 1 . 1 0 `S526 1 . 1 0 `S531 1 . 1 0 `S534 1 . 1 0 `S539 1 . 1 0 `S542 1 . 1 0 `S547 1 . 1 0 `S550 1 . 1 0 `S553 1 . 1 0 `S558 1 . 1 0 `S561 1 . 1 0 `S564 1 . 1 0 ]
+[v _SSP1STATbits SSP1STATbits `VES569  1 e 1 @3988 ]
+"29254
+[v _SSP1CON1 SSP1CON1 `VEuc  1 e 1 @3989 ]
+"29374
+[v _SSP1CON2 SSP1CON2 `VEuc  1 e 1 @3990 ]
+[s S374 . 1 `uc 1 SEN 1 0 :1:0 
+`uc 1 RSEN 1 0 :1:1 
+`uc 1 PEN 1 0 :1:2 
+`uc 1 RCEN 1 0 :1:3 
+`uc 1 ACKEN 1 0 :1:4 
+`uc 1 ACKDT 1 0 :1:5 
+`uc 1 ACKSTAT 1 0 :1:6 
+`uc 1 GCEN 1 0 :1:7 
+]
+"29421
+[s S383 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 ADMSK 1 0 :5:1 
+]
+[s S386 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 ADMSK1 1 0 :1:1 
+`uc 1 ADMSK2 1 0 :1:2 
+`uc 1 ADMSK3 1 0 :1:3 
+`uc 1 ADMSK4 1 0 :1:4 
+`uc 1 ADMSK5 1 0 :1:5 
+]
+[s S393 . 1 `uc 1 SEN1 1 0 :1:0 
+`uc 1 ADMSK11 1 0 :1:1 
+`uc 1 ADMSK21 1 0 :1:2 
+`uc 1 ADMSK31 1 0 :1:3 
+`uc 1 ACKEN1 1 0 :1:4 
+`uc 1 ACKDT1 1 0 :1:5 
+`uc 1 ACKSTAT1 1 0 :1:6 
+`uc 1 GCEN1 1 0 :1:7 
+]
+[s S402 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 RSEN1 1 0 :1:1 
+`uc 1 PEN1 1 0 :1:2 
+`uc 1 RCEN1 1 0 :1:3 
+`uc 1 ADMSK41 1 0 :1:4 
+`uc 1 ADMSK51 1 0 :1:5 
+]
+[u S409 . 1 `S374 1 . 1 0 `S383 1 . 1 0 `S386 1 . 1 0 `S393 1 . 1 0 `S402 1 . 1 0 ]
+[v _SSP1CON2bits SSP1CON2bits `VES409  1 e 1 @3990 ]
+"7 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\i2c_lcd.c
+[v _backlight_state backlight_state `uc  1 s 1 backlight_state ]
+"143 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"160
+} 0
+"76
+[v _configuro configuro `(v  1 e 1 0 ]
+{
+"113
+} 0
+"86 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\i2c_lcd.c
+[v _LCD_Init LCD_Init `(v  1 e 1 0 ]
+{
+"106
+} 0
+"109
+[v _LCD_Clear LCD_Clear `(v  1 e 1 0 ]
+{
+"112
+} 0
+"10
+[v _I2C_Master_Init I2C_Master_Init `(v  1 s 1 I2C_Master_Init ]
+{
+"26
+} 0
+"125 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\main.c
+[v _Serial2_SendString Serial2_SendString `(v  1 e 1 0 ]
+{
+"126
+[v Serial2_SendString@x_var x_var `uc  1 a 1 6 ]
+"125
+[v Serial2_SendString@cadena cadena `*.31Cuc  1 p 1 3 ]
+"129
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\strlen.c
+[v _strlen strlen `(ui  1 e 2 0 ]
+{
+"7
+[v strlen@a a `*.31Cuc  1 a 1 2 ]
+"5
+[v strlen@s s `*.31Cuc  1 p 1 0 ]
+"12
+} 0
+"131 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\main.c
+[v _Serial2_NewLine Serial2_NewLine `(v  1 e 1 0 ]
+{
+"134
+} 0
+"115
+[v _Serial2_SendByte Serial2_SendByte `(v  1 e 1 0 ]
+{
+[v Serial2_SendByte@dato dato `uc  1 p 1 wreg ]
+[v Serial2_SendByte@dato dato `uc  1 p 1 wreg ]
+[v Serial2_SendByte@dato dato `uc  1 p 1 1 ]
+"123
+} 1
+"115 D:\CURSOS MECA\Ciclo_5\Microcontroladores\semana_13\LAB_semana_13.X\i2c_lcd.c
+[v _LCD_SetCursor LCD_SetCursor `(v  1 e 1 0 ]
+{
+[v LCD_SetCursor@row row `uc  1 p 1 wreg ]
+"116
+[v LCD_SetCursor@row_offsets row_offsets `[4]uc  1 a 4 9 ]
+"115
+[v LCD_SetCursor@row row `uc  1 p 1 wreg ]
+[v LCD_SetCursor@col col `uc  1 p 1 8 ]
+[v LCD_SetCursor@F13519 F13519 `[4]uc  1 s 4 F13519 ]
+[v LCD_SetCursor@row row `uc  1 p 1 13 ]
+"119
+} 1
+"68
+[v _LCD_SendCommand LCD_SendCommand `(v  1 e 1 0 ]
+{
+[v LCD_SendCommand@cmd cmd `uc  1 p 1 wreg ]
+[v LCD_SendCommand@cmd cmd `uc  1 p 1 wreg ]
+[v LCD_SendCommand@cmd cmd `uc  1 p 1 7 ]
+"76
+} 1
+"127
+[v _LCD_PrintString LCD_PrintString `(v  1 e 1 0 ]
+{
+[v LCD_PrintString@str str `*.35Cuc  1 p 2 8 ]
+"131
+} 0
+"122
+[v _LCD_PrintChar LCD_PrintChar `(v  1 e 1 0 ]
+{
+[v LCD_PrintChar@c c `uc  1 p 1 wreg ]
+[v LCD_PrintChar@c c `uc  1 p 1 wreg ]
+[v LCD_PrintChar@c c `uc  1 p 1 7 ]
+"124
+} 1
+"79
+[v _LCD_SendData LCD_SendData `(v  1 e 1 0 ]
+{
+[v LCD_SendData@data data `uc  1 p 1 wreg ]
+[v LCD_SendData@data data `uc  1 p 1 wreg ]
+[v LCD_SendData@data data `uc  1 p 1 6 ]
+"83
+} 1
+"61
+[v _LCD_WriteNibble LCD_WriteNibble `(v  1 s 1 LCD_WriteNibble ]
+{
+[v LCD_WriteNibble@nibble nibble `uc  1 p 1 wreg ]
+"62
+[v LCD_WriteNibble@data data `uc  1 a 1 5 ]
+"61
+[v LCD_WriteNibble@nibble nibble `uc  1 p 1 wreg ]
+[v LCD_WriteNibble@mode mode `uc  1 p 1 3 ]
+[v LCD_WriteNibble@nibble nibble `uc  1 p 1 4 ]
+"65
+} 1
+"53
+[v _LCD_PulseEnable LCD_PulseEnable `(v  1 s 1 LCD_PulseEnable ]
+{
+[v LCD_PulseEnable@data data `uc  1 p 1 wreg ]
+[v LCD_PulseEnable@data data `uc  1 p 1 wreg ]
+[v LCD_PulseEnable@data data `uc  1 p 1 2 ]
+"58
+} 1
+"45
+[v _LCD_WriteI2C LCD_WriteI2C `(v  1 s 1 LCD_WriteI2C ]
+{
+[v LCD_WriteI2C@data data `uc  1 p 1 wreg ]
+[v LCD_WriteI2C@data data `uc  1 p 1 wreg ]
+[v LCD_WriteI2C@data data `uc  1 p 1 1 ]
+"50
+} 1
+"38
+[v _I2C_Master_Write I2C_Master_Write `(v  1 s 1 I2C_Master_Write ]
+{
+[v I2C_Master_Write@data data `uc  1 p 1 wreg ]
+[v I2C_Master_Write@data data `uc  1 p 1 wreg ]
+[v I2C_Master_Write@data data `uc  1 p 1 0 ]
+"42
+} 1
+"33
+[v _I2C_Master_Stop I2C_Master_Stop `(v  1 s 1 I2C_Master_Stop ]
+{
+"36
+} 0
+"28
+[v _I2C_Master_Start I2C_Master_Start `(v  1 s 1 I2C_Master_Start ]
+{
+"31
+} 0
