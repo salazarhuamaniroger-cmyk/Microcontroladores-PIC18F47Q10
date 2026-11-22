@@ -1,8 +1,9 @@
 //codigo hecho por Bito
 //archivo uart.c
 #include <xc.h>
+#include <stdbool.h>
 #include "cabecera.h"
- 
+
 void UART2_Init(void) {
     // 1. RD0 como salida digital y EUSART2 (TX/CK) = 0x0B por PPS
     ANSELDbits.ANSELD0 = 0;

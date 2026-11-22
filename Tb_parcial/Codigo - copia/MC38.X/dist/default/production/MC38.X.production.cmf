@@ -1,0 +1,816 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta> <reloc>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+init CODE 0 1FFFC 1FFFC 4 1 2
+reset_vec CODE 0 0 0 4 1 2
+config CONFIG 4 300000 300000 C 1 1
+$dist/default/production\MC38.X.production.o
+cinit CODE 0 10894 10894 2A 1 2
+text0 CODE 0 10560 10560 64 1 2
+text1 CODE 0 102DC 102DC A2 1 2
+text2 CODE 0 10830 10830 32 1 2
+text3 CODE 0 10000 10000 D4 1 2
+text4 CODE 0 10862 10862 32 1 2
+text5 CODE 0 107F8 107F8 38 1 2
+text6 CODE 0 10238 10238 A4 1 2
+text7 CODE 0 100D4 100D4 B6 1 2
+text8 CODE 0 1037E 1037E 98 1 2
+text9 CODE 0 10942 10942 1C 1 2
+text10 CODE 0 1018A 1018A AE 1 2
+text11 CODE 0 108E4 108E4 20 1 2
+text12 CODE 0 10680 10680 54 1 2
+text13 CODE 0 10924 10924 1E 1 2
+text14 CODE 0 10628 10628 58 1 2
+text15 CODE 0 10772 10772 46 1 2
+text16 CODE 0 10724 10724 4E 1 2
+text17 CODE 0 108BE 108BE 26 1 2
+text18 CODE 0 107B8 107B8 40 1 2
+text19 CODE 0 106D4 106D4 50 1 2
+text20 CODE 0 10416 10416 7A 1 2
+text21 CODE 0 104FA 104FA 66 1 2
+text22 CODE 0 105C4 105C4 64 1 2
+text23 CODE 0 10904 10904 20 1 2
+text24 CODE 0 10490 10490 6A 1 2
+cstackCOMRAM COMRAM 1 1 1 16 1 1
+bssBIGRAM BIGRAM 1 900 900 400 1 1
+bssCOMRAM COMRAM 1 17 17 9 1 1
+mediumconst MEDIUMCONST 0 FE96 FE96 16A 1 2
+config CONFIG 4 300000 300000 C 1 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM 60-8FF 1
+RAM E00-E1E 1
+SFR D00-DFF 1
+SFR E1F-FFF 1
+BANK0 60-FF 1
+BANK1 100-1FF 1
+BANK2 200-2FF 1
+BANK3 300-3FF 1
+BANK4 400-4FF 1
+BANK5 500-5FF 1
+BANK6 600-6FF 1
+BANK7 700-7FF 1
+BANK8 800-8FF 1
+CONST 4-FE95 1
+CONST 1095E-1FFFB 1
+IDLOC 200000-2000FF 1
+SMALLCONST 1000-FE95 1
+SMALLCONST 11000-1FFFB 1
+CODE 4-FE95 1
+CODE 1095E-1FFFB 1
+BANK14 E00-E1E 1
+BIGRAM 20-8FF 1
+BIGRAM E00-E1E 1
+BIGSFR D00-DFF 1
+BIGSFR E1F-FFF 1
+COMRAM 20-5F 1
+EEDATA 310000-3103FF 1
+MEDIUMCONST 1000-FE95 1
+MEDIUMCONST 11000-1FFFB 1
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$dist/default/production\MC38.X.production.o
+10490 text24 CODE >88:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10490 text24 CODE >92:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10492 text24 CODE >93:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10494 text24 CODE >94:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10496 text24 CODE >95:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10498 text24 CODE >96:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104A0 text24 CODE >98:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104A6 text24 CODE >100:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104B0 text24 CODE >101:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104BA text24 CODE >98:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104DA text24 CODE >104:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104E4 text24 CODE >105:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104EE text24 CODE >106:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104F8 text24 CODE >107:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10904 text23 CODE >109:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10904 text23 CODE >111:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10906 text23 CODE >112:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1090A text23 CODE >113:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1090C text23 CODE >114:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1090E text23 CODE >115:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10910 text23 CODE >117:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10914 text23 CODE >118:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10916 text23 CODE >119:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10918 text23 CODE >120:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10920 text23 CODE >121:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10922 text23 CODE >122:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+105C4 text22 CODE >171:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+105C4 text22 CODE >173:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+105CC text22 CODE >175:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+105D0 text22 CODE >177:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+105F6 text22 CODE >179:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+105FA text22 CODE >180:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10600 text22 CODE >175:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10600 text22 CODE >182:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10610 text22 CODE >183:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10612 text22 CODE >185:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10624 text22 CODE >190:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10626 text22 CODE >191:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104FA text21 CODE >124:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+104FA text21 CODE >126:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10502 text21 CODE >128:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10506 text21 CODE >130:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1052E text21 CODE >132:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10532 text21 CODE >133:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10538 text21 CODE >128:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10538 text21 CODE >135:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1055C text21 CODE >136:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1055E text21 CODE >137:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10416 text20 CODE >214:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10416 text20 CODE >216:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1042E text20 CODE >217:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1044A text20 CODE >219:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1044C text20 CODE >220:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10450 text20 CODE >221:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10462 text20 CODE >222:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1047A text20 CODE >223:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1048C text20 CODE >224:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1048E text20 CODE >225:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+106D4 text19 CODE >204:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+106D4 text19 CODE >206:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+106E8 text19 CODE >208:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10704 text19 CODE >209:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10708 text19 CODE >210:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1070A text19 CODE >211:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10722 text19 CODE >212:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107B8 text18 CODE >193:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107B8 text18 CODE >195:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107BA text18 CODE >196:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107D6 text18 CODE >198:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107DA text18 CODE >199:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107DC text18 CODE >200:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107DE text18 CODE >201:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107F6 text18 CODE >202:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108BE text17 CODE >227:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108BE text17 CODE >231:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108C2 text17 CODE >232:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108CA text17 CODE >233:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108CE text17 CODE >234:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108E2 text17 CODE >235:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10724 text16 CODE >139:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10724 text16 CODE >141:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10726 text16 CODE >142:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1072A text16 CODE >143:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1072C text16 CODE >145:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10730 text16 CODE >147:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10732 text16 CODE >148:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10734 text16 CODE >150:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1073A text16 CODE >151:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1073E text16 CODE >152:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10740 text16 CODE >153:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10744 text16 CODE >154:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10748 text16 CODE >155:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1074C text16 CODE >156:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10750 text16 CODE >157:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10754 text16 CODE >158:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10758 text16 CODE >159:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1075A text16 CODE >161:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1075E text16 CODE >162:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10760 text16 CODE >163:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10764 text16 CODE >164:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10768 text16 CODE >165:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1076C text16 CODE >167:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1076E text16 CODE >168:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10770 text16 CODE >169:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10772 text15 CODE >270:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10772 text15 CODE >274:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10776 text15 CODE >276:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1077A text15 CODE >277:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10780 text15 CODE >278:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10786 text15 CODE >279:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1078C text15 CODE >280:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10790 text15 CODE >281:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107A4 text15 CODE >274:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107B6 text15 CODE >283:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10628 text14 CODE >238:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10628 text14 CODE >240:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1063E text14 CODE >241:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10652 text14 CODE >243:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10660 text14 CODE >244:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1066E text14 CODE >245:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1067E text14 CODE >246:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10924 text13 CODE >248:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10924 text13 CODE >250:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1092A text13 CODE >251:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10930 text13 CODE >252:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1093A text13 CODE >253:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10940 text13 CODE >254:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10680 text12 CODE >256:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10680 text12 CODE >260:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10684 text12 CODE >262:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1068E text12 CODE >263:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10690 text12 CODE >264:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10696 text12 CODE >263:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+106A8 text12 CODE >265:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+106AC text12 CODE >266:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+106C0 text12 CODE >260:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+106D2 text12 CODE >268:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108E4 text11 CODE >299:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108E4 text11 CODE >303:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108E6 text11 CODE >304:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+108F0 text11 CODE >303:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10902 text11 CODE >305:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1018A text10 CODE >339:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1018A text10 CODE >341:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1018E text10 CODE >342:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1019C text10 CODE >343:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101A2 text10 CODE >344:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101AE text10 CODE >345:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101BA text10 CODE >346:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101C6 text10 CODE >347:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101CC text10 CODE >348:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101D8 text10 CODE >349:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101E4 text10 CODE >350:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101EA text10 CODE >351:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101F0 text10 CODE >352:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+101FC text10 CODE >353:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10208 text10 CODE >354:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10214 text10 CODE >355:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10220 text10 CODE >356:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10226 text10 CODE >357:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1022C text10 CODE >358:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10232 text10 CODE >359:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10236 text10 CODE >360:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10942 text9 CODE >49:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10942 text9 CODE >52:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10948 text9 CODE >53:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1094C text9 CODE >54:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10950 text9 CODE >57:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10952 text9 CODE >58:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10956 text9 CODE >59:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10958 text9 CODE >62:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1095C text9 CODE >63:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1037E text8 CODE >435:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1037E text8 CODE >437:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10384 text8 CODE >439:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10394 text8 CODE >440:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1039A text8 CODE >442:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+103BA text8 CODE >443:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+103C0 text8 CODE >445:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+103E4 text8 CODE >448:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10414 text8 CODE >449:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+100D4 text7 CODE >457:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+100D4 text7 CODE >461:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+100FA text7 CODE >464:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10102 text7 CODE >465:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10122 text7 CODE >467:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10132 text7 CODE >468:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10156 text7 CODE >470:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1017C text7 CODE >472:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10188 text7 CODE >473:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10238 text6 CODE >475:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1023A text6 CODE >479:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1023E text6 CODE >481:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10240 text6 CODE >483:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10256 text6 CODE >484:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10258 text6 CODE >486:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1027E text6 CODE >487:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10290 text6 CODE >484:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+102A2 text6 CODE >481:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+102B4 text6 CODE >479:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+102DA text6 CODE >491:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+107F8 text5 CODE >3:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\memset.c
+107F8 text5 CODE >5:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\memset.c
+10800 text5 CODE >6:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\memset.c
+10804 text5 CODE >7:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\memset.c
+10814 text5 CODE >6:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\memset.c
+1082E text5 CODE >10:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\memset.c
+10862 text4 CODE >451:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10862 text4 CODE >453:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1087C text4 CODE >454:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10892 text4 CODE >455:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10000 text3 CODE >493:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10000 text3 CODE >497:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10002 text3 CODE >499:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1001E text3 CODE >500:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1001E text3 CODE >502:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10020 text3 CODE >504:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10024 text3 CODE >505:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1002A text3 CODE >506:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10038 text3 CODE >507:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10044 text3 CODE >508:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10050 text3 CODE >509:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10056 text3 CODE >510:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10058 text3 CODE >511:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1007A text3 CODE >510:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+1008C text3 CODE >512:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10090 text3 CODE >514:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+100A4 text3 CODE >502:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+100B6 text3 CODE >518:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+100C0 text3 CODE >497:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+100D2 text3 CODE >520:C:\Users\USUARIO\MPLABXProjects\MC38.X\oled.c
+10830 text2 CODE >10:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10830 text2 CODE >15:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10832 text2 CODE >17:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10840 text2 CODE >18:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1084E text2 CODE >15:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10860 text2 CODE >20:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+102DC text1 CODE >22:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+102DC text1 CODE >24:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+102E2 text1 CODE >25:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+102E6 text1 CODE >27:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+102F8 text1 CODE >30:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+102FC text1 CODE >32:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1030A text1 CODE >30:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1031C text1 CODE >35:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1032C text1 CODE >37:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1033E text1 CODE >38:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10350 text1 CODE >39:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10354 text1 CODE >42:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10366 text1 CODE >43:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10378 text1 CODE >46:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1037C text1 CODE >47:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10560 text0 CODE >65:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10560 text0 CODE >67:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10562 text0 CODE >69:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10566 text0 CODE >73:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1057A text0 CODE >75:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+1058C text0 CODE >77:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+105A0 text0 CODE >79:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+105A4 text0 CODE >82:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+105AA text0 CODE >83:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+105AE text0 CODE >86:C:\Users\USUARIO\MPLABXProjects\MC38.X\maincode.c
+10894 cinit CODE >2922:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+10894 cinit CODE >2924:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+10894 cinit CODE >2927:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+10894 cinit CODE >2945:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+10898 cinit CODE >2946:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+1089C cinit CODE >2947:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+1089C cinit CODE >2948:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+1089E cinit CODE >2949:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108A0 cinit CODE >2950:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108A2 cinit CODE >2951:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108A4 cinit CODE >2952:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108A6 cinit CODE >2953:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108A8 cinit CODE >2956:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108AC cinit CODE >2957:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108AE cinit CODE >2958:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108AE cinit CODE >2959:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108B0 cinit CODE >2960:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108B2 cinit CODE >2961:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108B4 cinit CODE >2967:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108B4 cinit CODE >2970:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108B6 cinit CODE >2971:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108B8 cinit CODE >2972:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+108BA cinit CODE >2973:C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_1.s
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+__Lmediumconst FE96 0 MEDIUMCONST 0 mediumconst dist/default/production\MC38.X.production.o
+__Hspace_0 20000 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Hspace_1 D00 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Hspace_2 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Hspace_4 60000C 0 ABS 0 - dist/default/production\MC38.X.production.o
+_SSP1STATbits F94 0 ABS 0 - dist/default/production\MC38.X.production.o
+_I2C_Recuperar 10904 0 CODE 0 text23 dist/default/production\MC38.X.production.o
+__Hibigdata 0 0 CODE 0 ibigdata dist/default/production\MC38.X.production.o
+__mediumconst FE96 0 MEDIUMCONST 0 mediumconst dist/default/production\MC38.X.production.o
+__Heeprom_data 0 0 EEDATA 0 eeprom_data dist/default/production\MC38.X.production.o
+_fb 900 0 BIGRAM 1 bssBIGRAM dist/default/production\MC38.X.production.o
+__L__absolute__ 0 0 ABS 0 __absolute__ dist/default/production\MC38.X.production.o
+I2C_Escribir@dato 5 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Lsmallconst 0 0 SMALLCONST 0 smallconst dist/default/production\MC38.X.production.o
+___sp 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+_main 10560 0 CODE 0 text0 dist/default/production\MC38.X.production.o
+___stack_hi 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+___stack_lo 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+__HbssBIGRAM 0 0 ABS 0 bssBIGRAM dist/default/production\MC38.X.production.o
+start 1FFFC 0 CODE 0 init C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+__HbssCOMRAM 0 0 ABS 0 bssCOMRAM dist/default/production\MC38.X.production.o
+mostrar_estado_puerta@x 13 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hpowerup 0 0 CODE 0 powerup dist/default/production\MC38.X.production.o
+OLED_Glifo@c 6 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+_OLED_Limpiar 108E4 0 CODE 0 text11 dist/default/production\MC38.X.production.o
+__LbssBIGRAM 0 0 ABS 0 bssBIGRAM dist/default/production\MC38.X.production.o
+__accesstop 60 0 ABS 0 - C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+intlevel0 0 0 CODE 0 text C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+intlevel1 0 0 CODE 0 text C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+intlevel2 0 0 CODE 0 text C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+intlevel3 0 0 CODE 0 text C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+__LbssCOMRAM 0 0 ABS 0 bssCOMRAM dist/default/production\MC38.X.production.o
+__LnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/production\MC38.X.production.o
+OLED_PosicionEnTx@pagina 6 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hifardata 0 0 CODE 0 ifardata dist/default/production\MC38.X.production.o
+mostrar_estado_puerta@cerrada 12 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hclrtext 0 0 ABS 0 clrtext dist/default/production\MC38.X.production.o
+main@estado_previo 15 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_RellenarPagina@c D 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+I2C_EsperarIdle@cuenta 3 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_AbrirDatos@columna 9 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+___inthi_sp 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+___intlo_sp 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+main@cerrada 16 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hintcode_body 0 0 ABS 0 intcode_body dist/default/production\MC38.X.production.o
+__end_of_I2C_Fin 10724 0 CODE 0 text19 dist/default/production\MC38.X.production.o
+__end_of_dibujar_marco 10862 0 CODE 0 text2 dist/default/production\MC38.X.production.o
+OLED_Pixel@on 2 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__end_of_configuracion 1095E 0 CODE 0 text9 dist/default/production\MC38.X.production.o
+__Lintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/production\MC38.X.production.o
+__Hmediumconst 10000 0 MEDIUMCONST 0 mediumconst dist/default/production\MC38.X.production.o
+I2C_LiberarBus@i 1 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hintcodelo 18 0 CODE 0 intcodelo dist/default/production\MC38.X.production.o
+_OLED_Glifo 1037E 0 CODE 0 text8 dist/default/production\MC38.X.production.o
+_OLED_Pixel 100D4 0 CODE 0 text7 dist/default/production\MC38.X.production.o
+OLED_PosicionEnTx@columna 7 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+_OLED_Iniciar 1018A 0 CODE 0 text10 dist/default/production\MC38.X.production.o
+__end_of_OLED_Limpiar 10904 0 CODE 0 text11 dist/default/production\MC38.X.production.o
+__end_of_fuente FFBE 0 MEDIUMCONST 0 mediumconst dist/default/production\MC38.X.production.o
+_i2c_fallo 17 0 COMRAM 1 bssCOMRAM dist/default/production\MC38.X.production.o
+__end_of_I2C_Recuperar 10924 0 CODE 0 text23 dist/default/production\MC38.X.production.o
+__Lintcodelo 18 0 CODE 0 intcodelo dist/default/production\MC38.X.production.o
+_WPUDbits F20 0 ABS 0 - dist/default/production\MC38.X.production.o
+start_initialization 10894 0 CODE 0 cinit dist/default/production\MC38.X.production.o
+_I2C_Esperar 105C4 0 CODE 0 text22 dist/default/production\MC38.X.production.o
+_OSCFRQ ED9 0 ABS 0 - dist/default/production\MC38.X.production.o
+OLED_Limpiar@p E 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__HnvFARRAM 0 0 FARRAM 0 nvFARRAM dist/default/production\MC38.X.production.o
+_TRISCbits F89 0 ABS 0 - dist/default/production\MC38.X.production.o
+_TRISDbits F8A 0 ABS 0 - dist/default/production\MC38.X.production.o
+OLED_RellenarPagina@intento C 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+___rparam_used 1 0 ABS 0 - dist/default/production\MC38.X.production.o
+_RC3PPS EF5 0 ABS 0 - dist/default/production\MC38.X.production.o
+_RC4PPS EF6 0 ABS 0 - dist/default/production\MC38.X.production.o
+__end_of_memset 10830 0 CODE 0 text5 dist/default/production\MC38.X.production.o
+__end_of_I2C_EsperarIdle 10560 0 CODE 0 text21 dist/default/production\MC38.X.production.o
+OLED_Refrescar@intento 8 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+_I2C_Escribir 10416 0 CODE 0 text20 dist/default/production\MC38.X.production.o
+__end_of_OLED_PosicionEnTx 10680 0 CODE 0 text14 dist/default/production\MC38.X.production.o
+__end_of_OLED_Glifo 10416 0 CODE 0 text8 dist/default/production\MC38.X.production.o
+isa$xinst 0 0 ABS 0 - C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+__end_of_OLED_Pixel 1018A 0 CODE 0 text7 dist/default/production\MC38.X.production.o
+__Hbank0 0 0 ABS 0 bank0 dist/default/production\MC38.X.production.o
+__Hbank1 0 0 ABS 0 bank1 dist/default/production\MC38.X.production.o
+__Hbank2 0 0 ABS 0 bank2 dist/default/production\MC38.X.production.o
+__Hbank3 0 0 ABS 0 bank3 dist/default/production\MC38.X.production.o
+__Hbank4 0 0 ABS 0 bank4 dist/default/production\MC38.X.production.o
+__Hbank5 0 0 ABS 0 bank5 dist/default/production\MC38.X.production.o
+__Hbank6 0 0 ABS 0 bank6 dist/default/production\MC38.X.production.o
+__Hbank7 0 0 ABS 0 bank7 dist/default/production\MC38.X.production.o
+__Hbank8 0 0 ABS 0 bank8 dist/default/production\MC38.X.production.o
+__Hbank9 0 0 ABS 0 bank9 dist/default/production\MC38.X.production.o
+__Hcinit 0 0 ABS 0 cinit dist/default/production\MC38.X.production.o
+__Hconst 0 0 CONST 0 const dist/default/production\MC38.X.production.o
+_I2C_Inicio 107B8 0 CODE 0 text18 dist/default/production\MC38.X.production.o
+__Hidata 0 0 CODE 0 idata dist/default/production\MC38.X.production.o
+__Hidloc 0 0 ABS 0 idloc dist/default/production\MC38.X.production.o
+__Hnvbit 0 0 COMRAM 1 nvbit dist/default/production\MC38.X.production.o
+__Hparam 0 0 COMRAM 1 rparam dist/default/production\MC38.X.production.o
+__Hrdata 0 0 COMRAM 1 rdata dist/default/production\MC38.X.production.o
+__Hstack 0 0 STACK 2 stack dist/default/production\MC38.X.production.o
+__Htext0 0 0 ABS 0 text0 dist/default/production\MC38.X.production.o
+__Htext1 0 0 ABS 0 text1 dist/default/production\MC38.X.production.o
+__Htext2 0 0 ABS 0 text2 dist/default/production\MC38.X.production.o
+__Htext3 0 0 ABS 0 text3 dist/default/production\MC38.X.production.o
+__Htext4 0 0 ABS 0 text4 dist/default/production\MC38.X.production.o
+__Htext5 0 0 ABS 0 text5 dist/default/production\MC38.X.production.o
+__Htext6 0 0 ABS 0 text6 dist/default/production\MC38.X.production.o
+__Htext7 0 0 ABS 0 text7 dist/default/production\MC38.X.production.o
+__Htext8 0 0 ABS 0 text8 dist/default/production\MC38.X.production.o
+__Htext9 0 0 ABS 0 text9 dist/default/production\MC38.X.production.o
+_OLED_Refrescar 10000 0 CODE 0 text3 dist/default/production\MC38.X.production.o
+__Hbank10 0 0 ABS 0 bank10 dist/default/production\MC38.X.production.o
+__Hbank11 0 0 ABS 0 bank11 dist/default/production\MC38.X.production.o
+__Hbank12 0 0 ABS 0 bank12 dist/default/production\MC38.X.production.o
+__Hbank14 0 0 ABS 0 bank14 dist/default/production\MC38.X.production.o
+__Hbigbss 0 0 BIGRAM 1 bigbss dist/default/production\MC38.X.production.o
+__Hbigram 0 0 ABS 0 bigram dist/default/production\MC38.X.production.o
+__Hbigsfr 0 0 ABS 0 bigsfr dist/default/production\MC38.X.production.o
+__smallconst FE96 0 MEDIUMCONST 0 mediumconst dist/default/production\MC38.X.production.o
+__end_of_OLED_Iniciar 10238 0 CODE 0 text10 dist/default/production\MC38.X.production.o
+dibujar_marco@x 9 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hcomram 0 0 ABS 0 comram dist/default/production\MC38.X.production.o
+__Hconfig 30000C 0 CONFIG 4 config dist/default/production\MC38.X.production.o
+__Lbank0 0 0 ABS 0 bank0 dist/default/production\MC38.X.production.o
+__Lbank1 0 0 ABS 0 bank1 dist/default/production\MC38.X.production.o
+__Lbank2 0 0 ABS 0 bank2 dist/default/production\MC38.X.production.o
+__Lbank3 0 0 ABS 0 bank3 dist/default/production\MC38.X.production.o
+__Lbank4 0 0 ABS 0 bank4 dist/default/production\MC38.X.production.o
+__Lbank5 0 0 ABS 0 bank5 dist/default/production\MC38.X.production.o
+__Lbank6 0 0 ABS 0 bank6 dist/default/production\MC38.X.production.o
+__Lbank7 0 0 ABS 0 bank7 dist/default/production\MC38.X.production.o
+__Lbank8 0 0 ABS 0 bank8 dist/default/production\MC38.X.production.o
+__Lbank9 0 0 ABS 0 bank9 dist/default/production\MC38.X.production.o
+__Lcinit 0 0 ABS 0 cinit dist/default/production\MC38.X.production.o
+__Lconst 0 0 CONST 0 const dist/default/production\MC38.X.production.o
+__Lidata 0 0 CODE 0 idata dist/default/production\MC38.X.production.o
+__Lidloc 0 0 ABS 0 idloc dist/default/production\MC38.X.production.o
+__Lnvbit 0 0 COMRAM 1 nvbit dist/default/production\MC38.X.production.o
+__Lparam 0 0 COMRAM 1 rparam dist/default/production\MC38.X.production.o
+__Lrdata 0 0 COMRAM 1 rdata dist/default/production\MC38.X.production.o
+__Lstack 0 0 STACK 2 stack dist/default/production\MC38.X.production.o
+__Ltext0 0 0 ABS 0 text0 dist/default/production\MC38.X.production.o
+__Ltext1 0 0 ABS 0 text1 dist/default/production\MC38.X.production.o
+__Ltext2 0 0 ABS 0 text2 dist/default/production\MC38.X.production.o
+__Ltext3 0 0 ABS 0 text3 dist/default/production\MC38.X.production.o
+__Ltext4 0 0 ABS 0 text4 dist/default/production\MC38.X.production.o
+__Ltext5 0 0 ABS 0 text5 dist/default/production\MC38.X.production.o
+__Ltext6 0 0 ABS 0 text6 dist/default/production\MC38.X.production.o
+__Ltext7 0 0 ABS 0 text7 dist/default/production\MC38.X.production.o
+__Ltext8 0 0 ABS 0 text8 dist/default/production\MC38.X.production.o
+__Ltext9 0 0 ABS 0 text9 dist/default/production\MC38.X.production.o
+__Hfarbss 0 0 FARRAM 0 farbss dist/default/production\MC38.X.production.o
+__Lintcode_body 0 0 ABS 0 intcode_body dist/default/production\MC38.X.production.o
+_PORTCbits F8E 0 ABS 0 - dist/default/production\MC38.X.production.o
+_PORTDbits F8F 0 ABS 0 - dist/default/production\MC38.X.production.o
+_OLED_LimpiarFB 10862 0 CODE 0 text4 dist/default/production\MC38.X.production.o
+__Habs1 0 0 ABS 0 abs1 dist/default/production\MC38.X.production.o
+__Hdata 0 0 ABS 0 data dist/default/production\MC38.X.production.o
+__Hheap 0 0 HEAP 7 heap dist/default/production\MC38.X.production.o
+__Hinit 20000 0 CODE 0 init dist/default/production\MC38.X.production.o
+__Hrbit 0 0 COMRAM 1 rbit dist/default/production\MC38.X.production.o
+__Hrbss 0 0 COMRAM 1 rbss dist/default/production\MC38.X.production.o
+__Htemp 0 0 COMRAM 1 temp dist/default/production\MC38.X.production.o
+__Htext 0 0 ABS 0 text dist/default/production\MC38.X.production.o
+__Labs1 0 0 ABS 0 abs1 dist/default/production\MC38.X.production.o
+__Ldata 0 0 ABS 0 data dist/default/production\MC38.X.production.o
+__Lheap 0 0 HEAP 7 heap dist/default/production\MC38.X.production.o
+__Linit 1FFFC 0 CODE 0 init dist/default/production\MC38.X.production.o
+__Lrbit 0 0 COMRAM 1 rbit dist/default/production\MC38.X.production.o
+__Lrbss 0 0 COMRAM 1 rbss dist/default/production\MC38.X.production.o
+__Ltemp 0 0 COMRAM 1 temp dist/default/production\MC38.X.production.o
+__Ltext 0 0 ABS 0 text dist/default/production\MC38.X.production.o
+_OLED_Comando 10772 0 CODE 0 text15 dist/default/production\MC38.X.production.o
+memset@dest 1 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+_I2C_EsperarIdle 104FA 0 CODE 0 text21 dist/default/production\MC38.X.production.o
+_SSP1CON1 F95 0 ABS 0 - dist/default/production\MC38.X.production.o
+_SSP1CON2 F96 0 ABS 0 - dist/default/production\MC38.X.production.o
+_SSP1CON3 F97 0 ABS 0 - dist/default/production\MC38.X.production.o
+_SSP1STAT F94 0 ABS 0 - dist/default/production\MC38.X.production.o
+_I2C_Iniciar 10724 0 CODE 0 text16 dist/default/production\MC38.X.production.o
+memset@c 3 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+memset@n 5 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+memset@p 7 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__end_of_OLED_AbrirDatos 10942 0 CODE 0 text13 dist/default/production\MC38.X.production.o
+__HcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_FB_Texto@b E 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_FB_Texto@c 10 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_FB_Texto@r 11 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_FB_Texto@s A 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_FB_Texto@x F 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_FB_Texto@y 9 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hintret 0 0 ABS 0 intret dist/default/production\MC38.X.production.o
+__Hirdata 0 0 CODE 0 irdata dist/default/production\MC38.X.production.o
+__S0 20000 0 ABS 0 - dist/default/production\MC38.X.production.o
+__S1 D00 0 ABS 0 - dist/default/production\MC38.X.production.o
+__S4 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+__S5 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+_OLED_RellenarPagina 10680 0 CODE 0 text12 dist/default/production\MC38.X.production.o
+_OLED_Detectar 108BE 0 CODE 0 text17 dist/default/production\MC38.X.production.o
+__end_of_I2C_Escribir 10490 0 CODE 0 text20 dist/default/production\MC38.X.production.o
+OLED_Glifo@col 1 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_Glifo@idx 7 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Lbigdata 0 0 BIGRAM 1 bigdata dist/default/production\MC38.X.production.o
+__Hnvrram 0 0 COMRAM 1 nvrram dist/default/production\MC38.X.production.o
+__end_of_OLED_Refrescar 100D4 0 CODE 0 text3 dist/default/production\MC38.X.production.o
+__end_of_I2C_Inicio 107F8 0 CODE 0 text18 dist/default/production\MC38.X.production.o
+_fuente FE97 0 MEDIUMCONST 0 mediumconst dist/default/production\MC38.X.production.o
+__Lintentry 0 0 ABS 0 intentry dist/default/production\MC38.X.production.o
+_OLED_PosicionEnTx 10628 0 CODE 0 text14 dist/default/production\MC38.X.production.o
+__Hramtop 1000 0 RAM 0 ramtop dist/default/production\MC38.X.production.o
+__Hrparam 0 0 COMRAM 1 rparam dist/default/production\MC38.X.production.o
+__activetblptr 2 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Hstruct 0 0 COMRAM 1 struct dist/default/production\MC38.X.production.o
+OLED_Refrescar@c 9 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_Refrescar@p A 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+_I2C_Fin 106D4 0 CODE 0 text19 dist/default/production\MC38.X.production.o
+__Htext10 0 0 ABS 0 text10 dist/default/production\MC38.X.production.o
+__Htext11 0 0 ABS 0 text11 dist/default/production\MC38.X.production.o
+__Htext12 0 0 ABS 0 text12 dist/default/production\MC38.X.production.o
+__Htext13 0 0 ABS 0 text13 dist/default/production\MC38.X.production.o
+__Htext14 0 0 ABS 0 text14 dist/default/production\MC38.X.production.o
+__Htext15 0 0 ABS 0 text15 dist/default/production\MC38.X.production.o
+__Htext16 0 0 ABS 0 text16 dist/default/production\MC38.X.production.o
+__Htext17 0 0 ABS 0 text17 dist/default/production\MC38.X.production.o
+__Htext18 0 0 ABS 0 text18 dist/default/production\MC38.X.production.o
+__Htext19 0 0 ABS 0 text19 dist/default/production\MC38.X.production.o
+__Htext20 0 0 ABS 0 text20 dist/default/production\MC38.X.production.o
+__Htext21 0 0 ABS 0 text21 dist/default/production\MC38.X.production.o
+__Htext22 0 0 ABS 0 text22 dist/default/production\MC38.X.production.o
+__Htext23 0 0 ABS 0 text23 dist/default/production\MC38.X.production.o
+__Htext24 0 0 ABS 0 text24 dist/default/production\MC38.X.production.o
+__end_of_OLED_LimpiarFB 10894 0 CODE 0 text4 dist/default/production\MC38.X.production.o
+_OLED_AbrirDatos 10924 0 CODE 0 text13 dist/default/production\MC38.X.production.o
+_memset 107F8 0 CODE 0 text5 dist/default/production\MC38.X.production.o
+__ptext10 1018A 0 CODE 0 text10 dist/default/production\MC38.X.production.o
+__ptext11 108E4 0 CODE 0 text11 dist/default/production\MC38.X.production.o
+__ptext12 10680 0 CODE 0 text12 dist/default/production\MC38.X.production.o
+__ptext13 10924 0 CODE 0 text13 dist/default/production\MC38.X.production.o
+__ptext14 10628 0 CODE 0 text14 dist/default/production\MC38.X.production.o
+__ptext15 10772 0 CODE 0 text15 dist/default/production\MC38.X.production.o
+__ptext16 10724 0 CODE 0 text16 dist/default/production\MC38.X.production.o
+__ptext17 108BE 0 CODE 0 text17 dist/default/production\MC38.X.production.o
+__ptext18 107B8 0 CODE 0 text18 dist/default/production\MC38.X.production.o
+__ptext19 106D4 0 CODE 0 text19 dist/default/production\MC38.X.production.o
+__ptext20 10416 0 CODE 0 text20 dist/default/production\MC38.X.production.o
+__ptext21 104FA 0 CODE 0 text21 dist/default/production\MC38.X.production.o
+__ptext22 105C4 0 CODE 0 text22 dist/default/production\MC38.X.production.o
+__ptext23 10904 0 CODE 0 text23 dist/default/production\MC38.X.production.o
+__ptext24 10490 0 CODE 0 text24 dist/default/production\MC38.X.production.o
+__Lbank10 0 0 ABS 0 bank10 dist/default/production\MC38.X.production.o
+__Lbank11 0 0 ABS 0 bank11 dist/default/production\MC38.X.production.o
+__Lbank12 0 0 ABS 0 bank12 dist/default/production\MC38.X.production.o
+__Lbank14 0 0 ABS 0 bank14 dist/default/production\MC38.X.production.o
+__Lbigbss 0 0 BIGRAM 1 bigbss dist/default/production\MC38.X.production.o
+__Lbigram 0 0 ABS 0 bigram dist/default/production\MC38.X.production.o
+__Lbigsfr 0 0 ABS 0 bigsfr dist/default/production\MC38.X.production.o
+__end_of_OLED_Comando 107B8 0 CODE 0 text15 dist/default/production\MC38.X.production.o
+__Lcomram 0 0 ABS 0 comram dist/default/production\MC38.X.production.o
+__Lconfig 0 0 CONFIG 4 config dist/default/production\MC38.X.production.o
+_LATCbits F84 0 ABS 0 - dist/default/production\MC38.X.production.o
+_OLED_FB_Texto 10238 0 CODE 0 text6 dist/default/production\MC38.X.production.o
+__Lsivt_hi 0 0 CODE 0 sivt_hi dist/default/production\MC38.X.production.o
+__Lsivt_lo 18 0 CODE 0 sivt_lo dist/default/production\MC38.X.production.o
+__Lfarbss 0 0 FARRAM 0 farbss dist/default/production\MC38.X.production.o
+___inthi_stack_hi 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+___inthi_stack_lo 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+__Lfardata 0 0 FARRAM 0 fardata dist/default/production\MC38.X.production.o
+isa$std 1 0 ABS 0 - C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+OLED_RellenarPagina@valor A 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+stackhi 0 0 ABS 0 - C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+stacklo 0 0 ABS 0 - C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+_SSP1CLKPPS EB2 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Lintcode 8 0 CODE 0 intcode dist/default/production\MC38.X.production.o
+_OSCCON1 ED3 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Lintret 0 0 ABS 0 intret dist/default/production\MC38.X.production.o
+__Lirdata 0 0 CODE 0 irdata dist/default/production\MC38.X.production.o
+__end_of_OLED_RellenarPagina 106D4 0 CODE 0 text12 dist/default/production\MC38.X.production.o
+_SSP1DATPPS EB3 0 ABS 0 - dist/default/production\MC38.X.production.o
+OLED_Comando@intento 7 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__pbssBIGRAM 900 0 BIGRAM 1 bssBIGRAM dist/default/production\MC38.X.production.o
+__Lspace_0 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Lspace_1 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Lspace_2 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Lspace_4 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+__pbssCOMRAM 17 0 COMRAM 1 bssCOMRAM dist/default/production\MC38.X.production.o
+I2C_Esperar@cuenta 2 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__end_of_mostrar_estado_puerta 1037E 0 CODE 0 text1 dist/default/production\MC38.X.production.o
+_PIR3bits EC8 0 ABS 0 - dist/default/production\MC38.X.production.o
+__end_of_I2C_Esperar 10628 0 CODE 0 text22 dist/default/production\MC38.X.production.o
+__LcstackCOMRAM 0 0 ABS 0 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_AbrirDatos@pagina 8 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+end_of_initialization 108B4 0 CODE 0 cinit dist/default/production\MC38.X.production.o
+__Lnvrram 0 0 COMRAM 1 nvrram dist/default/production\MC38.X.production.o
+__Hintentry 0 0 ABS 0 intentry dist/default/production\MC38.X.production.o
+_PPSLOCKbits E9B 0 ABS 0 - dist/default/production\MC38.X.production.o
+_I2C_LiberarBus 10490 0 CODE 0 text24 dist/default/production\MC38.X.production.o
+__Hreset_vec 4 0 CODE 0 reset_vec dist/default/production\MC38.X.production.o
+__Lramtop 1000 0 RAM 0 ramtop dist/default/production\MC38.X.production.o
+_mostrar_estado_puerta 102DC 0 CODE 0 text1 dist/default/production\MC38.X.production.o
+__Lrparam 0 0 COMRAM 1 rparam dist/default/production\MC38.X.production.o
+__pcinit 10894 0 CODE 0 cinit dist/default/production\MC38.X.production.o
+__ptext0 10560 0 CODE 0 text0 dist/default/production\MC38.X.production.o
+__ptext1 102DC 0 CODE 0 text1 dist/default/production\MC38.X.production.o
+__ptext2 10830 0 CODE 0 text2 dist/default/production\MC38.X.production.o
+__ptext3 10000 0 CODE 0 text3 dist/default/production\MC38.X.production.o
+__ptext4 10862 0 CODE 0 text4 dist/default/production\MC38.X.production.o
+__ptext5 107F8 0 CODE 0 text5 dist/default/production\MC38.X.production.o
+__ptext6 10238 0 CODE 0 text6 dist/default/production\MC38.X.production.o
+__ptext7 100D4 0 CODE 0 text7 dist/default/production\MC38.X.production.o
+__ptext8 1037E 0 CODE 0 text8 dist/default/production\MC38.X.production.o
+__ptext9 10942 0 CODE 0 text9 dist/default/production\MC38.X.production.o
+__Lstruct 0 0 COMRAM 1 struct dist/default/production\MC38.X.production.o
+__Ltext10 0 0 ABS 0 text10 dist/default/production\MC38.X.production.o
+__Ltext11 0 0 ABS 0 text11 dist/default/production\MC38.X.production.o
+__Ltext12 0 0 ABS 0 text12 dist/default/production\MC38.X.production.o
+__Ltext13 0 0 ABS 0 text13 dist/default/production\MC38.X.production.o
+__Ltext14 0 0 ABS 0 text14 dist/default/production\MC38.X.production.o
+__Ltext15 0 0 ABS 0 text15 dist/default/production\MC38.X.production.o
+__Ltext16 0 0 ABS 0 text16 dist/default/production\MC38.X.production.o
+__Ltext17 0 0 ABS 0 text17 dist/default/production\MC38.X.production.o
+__Ltext18 0 0 ABS 0 text18 dist/default/production\MC38.X.production.o
+__Ltext19 0 0 ABS 0 text19 dist/default/production\MC38.X.production.o
+__Ltext20 0 0 ABS 0 text20 dist/default/production\MC38.X.production.o
+__Ltext21 0 0 ABS 0 text21 dist/default/production\MC38.X.production.o
+__Ltext22 0 0 ABS 0 text22 dist/default/production\MC38.X.production.o
+__Ltext23 0 0 ABS 0 text23 dist/default/production\MC38.X.production.o
+__Ltext24 0 0 ABS 0 text24 dist/default/production\MC38.X.production.o
+__ramtop 1000 0 RAM 0 ramtop C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+OLED_Pixel@m 6 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_Pixel@p 8 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_Pixel@x 7 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+OLED_Pixel@y 1 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__end_of_OLED_Detectar 108E4 0 CODE 0 text17 dist/default/production\MC38.X.production.o
+__Lpowerup 0 0 CODE 0 powerup dist/default/production\MC38.X.production.o
+__Leeprom_data 0 0 EEDATA 0 eeprom_data dist/default/production\MC38.X.production.o
+__H__absolute__ 0 0 ABS 0 __absolute__ dist/default/production\MC38.X.production.o
+__Lreset_vec 0 0 CODE 0 reset_vec dist/default/production\MC38.X.production.o
+___heap_hi 0 0 ABS 0 - C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+___heap_lo 0 0 ABS 0 - C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+OLED_Detectar@nack 6 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+___param_bank 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+___intlo_stack_hi 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+___intlo_stack_lo 0 0 STACK 2 stack C:\Users\USUARIO\AppData\Local\Temp\xcAs99o.0\driver_tmp_7.o
+__Hbigdata 0 0 BIGRAM 1 bigdata dist/default/production\MC38.X.production.o
+__end_of__initialization 108B4 0 CODE 0 cinit dist/default/production\MC38.X.production.o
+__Libigdata 0 0 CODE 0 ibigdata dist/default/production\MC38.X.production.o
+__Lclrtext 0 0 ABS 0 clrtext dist/default/production\MC38.X.production.o
+_SSP1CON1bits F95 0 ABS 0 - dist/default/production\MC38.X.production.o
+_SSP1CON2bits F96 0 ABS 0 - dist/default/production\MC38.X.production.o
+__end_of_I2C_LiberarBus 104FA 0 CODE 0 text24 dist/default/production\MC38.X.production.o
+__end_of_I2C_Iniciar 10772 0 CODE 0 text16 dist/default/production\MC38.X.production.o
+__pcstackCOMRAM 1 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__pmediumconst FE96 0 MEDIUMCONST 0 mediumconst dist/default/production\MC38.X.production.o
+_SSP1ADD F92 0 ABS 0 - dist/default/production\MC38.X.production.o
+_SSP1BUF F91 0 ABS 0 - dist/default/production\MC38.X.production.o
+__end_of_main 105C4 0 CODE 0 text0 dist/default/production\MC38.X.production.o
+_OSCEN ED7 0 ABS 0 - dist/default/production\MC38.X.production.o
+__end_of_OLED_FB_Texto 102DC 0 CODE 0 text6 dist/default/production\MC38.X.production.o
+__HRAM 0 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Hbss 0 0 RAM 1 bss dist/default/production\MC38.X.production.o
+__Hram 0 0 ABS 0 ram dist/default/production\MC38.X.production.o
+__Hsfr 0 0 ABS 0 sfr dist/default/production\MC38.X.production.o
+__LRAM 1 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Lbss 0 0 RAM 1 bss dist/default/production\MC38.X.production.o
+__Lram 0 0 ABS 0 ram dist/default/production\MC38.X.production.o
+__Lsfr 0 0 ABS 0 sfr dist/default/production\MC38.X.production.o
+_sucia 18 0 COMRAM 1 bssCOMRAM dist/default/production\MC38.X.production.o
+_dibujar_marco 10830 0 CODE 0 text2 dist/default/production\MC38.X.production.o
+_configuracion 10942 0 CODE 0 text9 dist/default/production\MC38.X.production.o
+__Hsivt_hi 0 0 CODE 0 sivt_hi dist/default/production\MC38.X.production.o
+__Hsivt_lo 18 0 CODE 0 sivt_lo dist/default/production\MC38.X.production.o
+__initialization 10894 0 CODE 0 cinit dist/default/production\MC38.X.production.o
+_PPSLOCK E9B 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Hfardata 0 0 FARRAM 0 fardata dist/default/production\MC38.X.production.o
+__Hsmallconst 0 0 SMALLCONST 0 smallconst dist/default/production\MC38.X.production.o
+OLED_RellenarPagina@pagina B 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Lifardata 0 0 CODE 0 ifardata dist/default/production\MC38.X.production.o
+_ANSELCbits F1C 0 ABS 0 - dist/default/production\MC38.X.production.o
+_ANSELDbits F21 0 ABS 0 - dist/default/production\MC38.X.production.o
+__Hintsave_regs 0 0 BIGRAM 1 intsave_regs dist/default/production\MC38.X.production.o
+OLED_Comando@cmd 6 0 COMRAM 1 cstackCOMRAM dist/default/production\MC38.X.production.o
+__Hintcode 8 0 CODE 0 intcode dist/default/production\MC38.X.production.o
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+text3 0 10000 10000 95E 1
+cstackCOMRAM 1 1 1 1F 1
+init 0 1FFFC 1FFFC 4 1
+reset_vec 0 0 0 4 1
+bssBIGRAM 1 900 900 400 1
+mediumconst 0 FE96 FE96 16A 1
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES

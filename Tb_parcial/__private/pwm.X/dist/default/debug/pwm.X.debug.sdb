@@ -1,0 +1,12 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F47Q10 ]
+[d frameptr 4065 ]
+"31 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\Codigo\pwm.X\main.c
+[e E13180 . `uc
+M_DI 0
+M_DD 1
+M_TI 2
+M_TD 3
+]

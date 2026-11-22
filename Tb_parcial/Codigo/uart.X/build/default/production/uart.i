@@ -22112,6 +22112,8 @@ unsigned char __t1rd16on(void);
 unsigned char __t3rd16on(void);
 # 34 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
 # 4 "uart.c" 2
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
+# 5 "uart.c" 2
 # 1 "./cabecera.h" 1
 
 
@@ -22182,7 +22184,7 @@ unsigned char __t3rd16on(void);
 
 
 #pragma config EBTRB = OFF
-# 5 "uart.c" 2
+# 6 "uart.c" 2
 
 void UART2_Init(void) {
 
@@ -22225,7 +22227,7 @@ void UART2_WriteString(const char *str) {
     }
 }
 
-bool UART2_ReadByte(uint8_t *outByte) {
+_Bool UART2_ReadByte(uint8_t *outByte) {
 
     if (RC2STAbits.OERR) {
         RC2STAbits.CREN = 0;
@@ -22234,7 +22236,7 @@ bool UART2_ReadByte(uint8_t *outByte) {
 
     if (PIR3bits.RC2IF) {
         *outByte = RC2REG;
-        return true;
+        return 1;
     }
-    return false;
+    return 0;
 }

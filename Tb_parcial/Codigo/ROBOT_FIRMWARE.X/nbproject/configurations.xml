@@ -5,7 +5,19 @@
                    displayName="Header Files"
                    projectFiles="true">
       <itemPath>cabecera.h</itemPath>
-      <itemPath>LCD.h</itemPath>
+      <itemPath>hall.h</itemPath>
+      <itemPath>hcsr04.h</itemPath>
+      <itemPath>i2c1.h</itemPath>
+      <itemPath>ldr.h</itemPath>
+      <itemPath>lm35.h</itemPath>
+      <itemPath>mc38.h</itemPath>
+      <itemPath>oled.h</itemPath>
+      <itemPath>pir.h</itemPath>
+      <itemPath>pwm.h</itemPath>
+      <itemPath>uart.h</itemPath>
+      <itemPath>vl53l0x.h</itemPath>
+      <itemPath>voltimetro.h</itemPath>
+      <itemPath>time.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
@@ -19,8 +31,20 @@
     <logicalFolder name="SourceFiles"
                    displayName="Source Files"
                    projectFiles="true">
-      <itemPath>main.c</itemPath>
-      <itemPath>LCD.c</itemPath>
+      <itemPath>maincode.c</itemPath>
+      <itemPath>hall.c</itemPath>
+      <itemPath>hcsr04.c</itemPath>
+      <itemPath>i2c1.c</itemPath>
+      <itemPath>ldr.c</itemPath>
+      <itemPath>lm35.c</itemPath>
+      <itemPath>mc38.c</itemPath>
+      <itemPath>oled.c</itemPath>
+      <itemPath>pir.c</itemPath>
+      <itemPath>pwm.c</itemPath>
+      <itemPath>uart.c</itemPath>
+      <itemPath>vl53l0x.c</itemPath>
+      <itemPath>voltimetro.c</itemPath>
+      <itemPath>time.c</itemPath>
     </logicalFolder>
   </logicalFolder>
   <projectmakefile>Makefile</projectmakefile>
