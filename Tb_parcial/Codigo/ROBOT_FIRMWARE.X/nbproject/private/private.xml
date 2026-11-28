@@ -2,34 +2,6 @@
 <project-private xmlns="http://www.netbeans.org/ns/project-private/1">
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
-        <group>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/hall.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/hcsr04.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/i2c1.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/ldr.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/lm35.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/mc38.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/oled.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/pir.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/pwm.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/uart.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/vl53l0x.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/voltimetro.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/maincode.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/hall.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/hcsr04.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/i2c1.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/ldr.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/lm35.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/mc38.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/oled.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/pir.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/pwm.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/uart.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/vl53l0x.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/voltimetro.c</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/tiempo.h</file>
-            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/Codigo/ROBOT_FIRMWARE.X/tiempo.c</file>
-        </group>
+        <group/>
     </open-files>
 </project-private>
