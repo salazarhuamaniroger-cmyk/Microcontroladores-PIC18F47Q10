@@ -108,7 +108,7 @@ bool UART2C_ReadByte(uint8_t *data)
 /* Transmitir un byte */
 void UART2C_WriteByte(uint8_t data)
 {
-    while (!TX2STAbits.TRMT);
+    while (!PIR3bits.TX2IF);
 
     TX2REG = data;
 
@@ -126,12 +126,12 @@ void UART2C_WriteBuffer(
 
     for (uint16_t i = 0; i < length; i++)
     {
-        while (!TX2STAbits.TRMT);
+        while (!PIR3bits.TX2IF);
 
         TX2REG = data[i];
     }
 
-    /* Esperar a que salga el ultimo byte */
+    /* Esperar a que termine la transmisión física */
     while (!TX2STAbits.TRMT);
 }
 

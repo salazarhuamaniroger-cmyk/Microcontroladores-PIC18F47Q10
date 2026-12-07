@@ -3,7 +3,7 @@
 [d edition pro ]
 [d chip 18F47Q10 ]
 [d frameptr 4065 ]
-"338 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+"338 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
 [e E13237 . `uc
 EST_DETENIDO 0
 EST_AVANZANDO 1
@@ -19,7 +19,7 @@ TOPICO_NINGUNO 0
 TOPICO_1_IZQ 1
 TOPICO_2_DER 2
 ]
-"245 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
+"245 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
 [e E13181 . `uc
 M_DI 0
 M_DD 1
@@ -94,7 +94,7 @@ M_TD 3
 [v ___omul __omul `(uo  1 e 8 0 ]
 "10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\xxtofl.c
 [v ___xxtofl __xxtofl `(d  1 e 4 0 ]
-"38 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+"38 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
 [v _LINK_IsValidCommand LINK_IsValidCommand `(a  1 s 1 LINK_IsValidCommand ]
 "52
 [v _LINK_SendFrame LINK_SendFrame `(a  1 s 1 LINK_SendFrame ]
@@ -108,7 +108,7 @@ M_TD 3
 [v _LINK_SendStatus LINK_SendStatus `(v  1 e 1 0 ]
 "234
 [v _LINK_SendHeartbeat LINK_SendHeartbeat `(v  1 e 1 0 ]
-"11 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+"11 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
 [v _Hall_LeerADC Hall_LeerADC `(us  1 s 2 Hall_LeerADC ]
 "25
 [v _Hall_MedirGauss Hall_MedirGauss `(s  1 s 2 Hall_MedirGauss ]
@@ -122,13 +122,13 @@ M_TD 3
 [v _Hall_ImanPresente Hall_ImanPresente `(a  1 e 1 0 ]
 "85
 [v _Hall_ResetEstado Hall_ResetEstado `(v  1 e 1 0 ]
-"287 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+"287 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
 [v _init_clock init_clock `(v  1 s 1 init_clock ]
 "299
 [v _sensores_alta_impedancia sensores_alta_impedancia `(v  1 s 1 sensores_alta_impedancia ]
 "332
 [v _main main `(v  1 e 1 0 ]
-"11 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+"11 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
 [v _PROTO_CRC16 PROTO_CRC16 `(us  1 e 2 0 ]
 "32
 [v _COBS_Encode COBS_Encode `(a  1 s 1 COBS_Encode ]
@@ -142,7 +142,7 @@ M_TD 3
 [v _PROTO_ValidateRaw PROTO_ValidateRaw `(a  1 s 1 PROTO_ValidateRaw ]
 "257
 [v _PROTO_PushByte PROTO_PushByte `(a  1 e 1 0 ]
-"245 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
+"245 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
 [v _Motor_SetDuty Motor_SetDuty `(v  1 s 1 Motor_SetDuty ]
 "314
 [v _Motor_Init Motor_Init `(v  1 e 1 0 ]
@@ -162,7 +162,7 @@ M_TD 3
 [v _Mecanum_LateralDerecha Mecanum_LateralDerecha `(v  1 e 1 0 ]
 "521
 [v _Mecanum_LateralIzquierda Mecanum_LateralIzquierda `(v  1 e 1 0 ]
-"15 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+"15 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
 [v _UART2C_Recover UART2C_Recover `(v  1 e 1 0 ]
 "25
 [v _UART2C_Init UART2C_Init `(v  1 e 1 0 ]
@@ -516,7 +516,7 @@ M_TD 3
 "38228
 "38228
 [v _INTCONbits INTCONbits `VES467  1 e 1 @4082 ]
-"25 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+"25 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
 [v _tx_sequence tx_sequence `us  1 s 2 tx_sequence ]
 "26
 [v _last_rx_sequence last_rx_sequence `us  1 s 2 last_rx_sequence ]
@@ -529,11 +529,11 @@ M_TD 3
 [v _rx_frame rx_frame `S785  1 s 69 rx_frame ]
 "32
 [v _tx_frame tx_frame `S785  1 s 69 tx_frame ]
-"8 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+"8 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
 [v _g_ultimo_gauss g_ultimo_gauss `s  1 s 2 g_ultimo_gauss ]
 "9
 [v _g_iman_presente g_iman_presente `a  1 s 1 g_iman_presente ]
-"4 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+"4 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
 [v _rx_buffer rx_buffer `[72]uc  1 s 72 rx_buffer ]
 "5
 [v _rx_length rx_length `us  1 s 2 rx_length ]
@@ -542,7 +542,7 @@ M_TD 3
 [s S773 . 8 `us 1 frames_ok 2 0 `us 1 crc_errors 2 2 `us 1 format_errors 2 4 `us 1 overflow_errors 2 6 ]
 "8
 [v _proto_stats proto_stats `S773  1 s 8 proto_stats ]
-"332 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+"332 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
 [v _main main `(v  1 e 1 0 ]
 {
 "407
@@ -595,14 +595,14 @@ M_TD 3
 {
 "293
 } 0
-"25 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+"25 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
 [v _UART2C_Init UART2C_Init `(v  1 e 1 0 ]
 {
 "39
 [v UART2C_Init@gie_estado gie_estado `uc  1 a 1 2 ]
 "81
 } 0
-"314 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
+"314 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
 [v _Motor_Init Motor_Init `(v  1 e 1 0 ]
 {
 "410
@@ -789,7 +789,7 @@ M_TD 3
 [v ___fladd@a a `d  1 p 4 68 ]
 "237
 } 0
-"191 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+"191 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
 [v _LINK_SendStatus LINK_SendStatus `(v  1 e 1 0 ]
 {
 "192
@@ -832,7 +832,7 @@ M_TD 3
 [v LINK_ReadCommand@command command `*.30uc  1 p 1 81 ]
 "173
 } 0
-"84 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+"84 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
 [v _UART2C_ReadByte UART2C_ReadByte `(a  1 e 1 0 ]
 {
 "97
@@ -841,7 +841,7 @@ M_TD 3
 [v UART2C_ReadByte@data data `*.30uc  1 p 1 0 ]
 "106
 } 0
-"257 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+"257 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
 [v _PROTO_PushByte PROTO_PushByte `(a  1 e 1 0 ]
 {
 [v PROTO_PushByte@data data `uc  1 p 1 wreg ]
@@ -904,7 +904,7 @@ M_TD 3
 [v COBS_Decode@output_length output_length `*.30us  1 p 1 7 ]
 "128
 } 0
-"79 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+"79 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
 [v _LINK_SendResponse LINK_SendResponse `(v  1 s 1 LINK_SendResponse ]
 {
 "80
@@ -923,7 +923,7 @@ M_TD 3
 [v LINK_SendFrame@frame frame `*.39S785  1 p 2 76 ]
 "68
 } 0
-"119 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+"119 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
 [v _UART2C_WriteBuffer UART2C_WriteBuffer `(v  1 e 1 0 ]
 {
 "127
@@ -934,7 +934,7 @@ M_TD 3
 [v UART2C_WriteBuffer@length length `us  1 p 2 2 ]
 "136
 } 0
-"141 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+"141 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
 [v _PROTO_EncodeFrame PROTO_EncodeFrame `(a  1 e 1 0 ]
 {
 "167
@@ -993,7 +993,7 @@ M_TD 3
 [v COBS_Encode@output_length output_length `*.30us  1 p 1 7 ]
 "84
 } 0
-"38 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+"38 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
 [v _LINK_IsValidCommand LINK_IsValidCommand `(a  1 s 1 LINK_IsValidCommand ]
 {
 [v LINK_IsValidCommand@command command `uc  1 p 1 wreg ]
@@ -1007,7 +1007,7 @@ M_TD 3
 {
 "114
 } 0
-"139 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+"139 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
 [v _UART2C_FlushRx UART2C_FlushRx `(v  1 e 1 0 ]
 {
 "152
@@ -1021,7 +1021,7 @@ M_TD 3
 {
 "22
 } 0
-"131 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+"131 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
 [v _PROTO_Init PROTO_Init `(v  1 e 1 0 ]
 {
 "138
@@ -1037,7 +1037,7 @@ M_TD 3
 [v memset@n n `ui  1 p 2 4 ]
 "10
 } 0
-"77 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+"77 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
 [v _Hall_UltimoGauss Hall_UltimoGauss `(s  1 e 2 0 ]
 {
 "79
@@ -1098,7 +1098,7 @@ M_TD 3
 [v ___aldiv@divisor divisor `l  1 p 4 16 ]
 "41
 } 0
-"11 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+"11 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
 [v _Hall_LeerADC Hall_LeerADC `(us  1 s 2 Hall_LeerADC ]
 {
 "23

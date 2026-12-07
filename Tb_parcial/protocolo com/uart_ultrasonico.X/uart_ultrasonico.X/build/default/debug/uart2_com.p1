@@ -2035,11 +2035,11 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;uart2_com.c: 110: {
 [f ]
 "111
-[; ;uart2_com.c: 111:     while (!TX2STAbits.TRMT);
+[; ;uart2_com.c: 111:     while (!PIR3bits.TX2IF);
 [e $U 1804  ]
 [e :U 1805 ]
 [e :U 1804 ]
-[e $ ! != -> . . _TX2STAbits 0 1 `i -> 0 `i 1805  ]
+[e $ ! != -> . . _PIR3bits 0 6 `i -> 0 `i 1805  ]
 [e :U 1806 ]
 "113
 [; ;uart2_com.c: 113:     TX2REG = data;
@@ -2089,11 +2089,11 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;uart2_com.c: 128:     {
 {
 "129
-[; ;uart2_com.c: 129:         while (!TX2STAbits.TRMT);
+[; ;uart2_com.c: 129:         while (!PIR3bits.TX2IF);
 [e $U 1816  ]
 [e :U 1817 ]
 [e :U 1816 ]
-[e $ ! != -> . . _TX2STAbits 0 1 `i -> 0 `i 1817  ]
+[e $ ! != -> . . _PIR3bits 0 6 `i -> 0 `i 1817  ]
 [e :U 1818 ]
 "131
 [; ;uart2_com.c: 131:         TX2REG = data[i];

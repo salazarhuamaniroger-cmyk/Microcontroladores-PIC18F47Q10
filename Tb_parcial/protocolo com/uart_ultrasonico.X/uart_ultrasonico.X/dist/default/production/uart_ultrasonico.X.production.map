@@ -6,10 +6,10 @@ Linker command line:
   --edf=C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\dat\20260311214434_en.msgs \
   -cn -h+dist/default/production\uart_ultrasonico.X.production.sym \
   --cmf=dist/default/production\uart_ultrasonico.X.production.cmf -z \
-  -Q18F47Q10 -oC:\Users\Lenovo\AppData\Local\Temp\xcAsiow.0\driver_tmp_3.o \
+  -Q18F47Q10 -oC:\Users\Lenovo\AppData\Local\Temp\xcAsmdo.0\driver_tmp_3.o \
   --defsym=__MPLAB_BUILD=1 --fixupoverflow=error \
   -Mdist/default/production/uart_ultrasonico.X.production.map \
-  --md=C:\Users\Lenovo\AppData\Local\Temp\xcAsiow.0\driver_tmp_0.dat -E1 \
+  --md=C:\Users\Lenovo\AppData\Local\Temp\xcAsmdo.0\driver_tmp_0.dat -E1 \
   -ver=XC8 Compiler -ACODE=00h-01FFFFh -ACONST=00h-01FFFFh \
   -ASMALLCONST=01000h-010FFhx240,011000h-0110FFhx240 \
   -AMEDIUMCONST=01000h-0FFFFh,011000h-01FFFFh -ACOMRAM=01h-05Fh \
@@ -30,7 +30,7 @@ Linker command line:
   -pfarbss=FARRAM,fardata=FARRAM,nvFARRAM=FARRAM \
   -pintsave_regs=BIGRAM,bigbss=BIGRAM,bigdata=BIGRAM -pbss=RAM \
   -pidata=CODE,irdata=CODE,ibigdata=CODE,ifardata=CODE -prparam=COMRAM \
-  C:\Users\Lenovo\AppData\Local\Temp\xcAsiow.0\driver_tmp_9.o \
+  C:\Users\Lenovo\AppData\Local\Temp\xcAsmdo.0\driver_tmp_9.o \
   dist/default/production\uart_ultrasonico.X.production.o 
 
 Object code version is 3.11
@@ -40,7 +40,7 @@ Machine type is 18F47Q10
 
 
                 Name                               Link     Load   Length Selector   Space Scale
-C:\Users\Lenovo\AppData\Local\Temp\xcAsiow.0\driver_tmp_9.o
+C:\Users\Lenovo\AppData\Local\Temp\xcAsmdo.0\driver_tmp_9.o
                 config                           300000   300000        C        0       4
                 init                              1FFFC    1FFFC        4     FFFE       0
                 reset_vec                             0        0        4        0       0

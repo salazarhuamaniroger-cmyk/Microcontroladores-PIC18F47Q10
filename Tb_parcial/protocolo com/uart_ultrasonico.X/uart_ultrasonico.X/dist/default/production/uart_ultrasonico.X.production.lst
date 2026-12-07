@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                               Mon Dec  7 10:42:57 2026
+                                                                                               Mon Dec  7 11:58:38 2026
 
 Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1 
      1                           	processor	18F47Q10
@@ -11175,7 +11175,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  10968   0036B6  EF6F  F01B         	goto	l4946
  10969   0036BA                     l475:
  10970   0036BA  010E               	movlb	14	; () banked
- 10971   0036BC  A399               	btfss	153,1,b	;volatile
+ 10971   0036BC  ADC8               	btfss	200,6,b	;volatile
  10972   0036BE  EF63  F01B         	goto	u5301
  10973   0036C2  EF65  F01B         	goto	u5300
  10974   0036C6                     u5301:
@@ -14044,7 +14044,7 @@ DATA                 0      0     525      0.0%
 
 
 Microchip Technology PIC18 Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                   Mon Dec  7 10:42:57 2026
+Symbol Table                                                                                   Mon Dec  7 11:58:38 2026
 
             __end_of_UART2C_Recover 3CFA                        ___fldiv@aexp 0040  
                       ___fldiv@bexp 003F                        ___fldiv@sign 0038  

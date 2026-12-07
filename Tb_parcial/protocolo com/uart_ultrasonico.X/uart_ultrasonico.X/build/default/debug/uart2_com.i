@@ -22227,7 +22227,7 @@ _Bool UART2C_ReadByte(uint8_t *data)
 
 void UART2C_WriteByte(uint8_t data)
 {
-    while (!TX2STAbits.TRMT);
+    while (!PIR3bits.TX2IF);
 
     TX2REG = data;
 
@@ -22245,7 +22245,7 @@ void UART2C_WriteBuffer(
 
     for (uint16_t i = 0; i < length; i++)
     {
-        while (!TX2STAbits.TRMT);
+        while (!PIR3bits.TX2IF);
 
         TX2REG = data[i];
     }
