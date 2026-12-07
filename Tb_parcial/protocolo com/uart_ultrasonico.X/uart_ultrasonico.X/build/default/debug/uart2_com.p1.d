@@ -1,0 +1,3 @@
+build/default/debug/uart2_com.p1:  \
+uart2_com.c  \
+uart2_com.h 

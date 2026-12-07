@@ -1,0 +1,1105 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F47Q10 ]
+[d frameptr 4065 ]
+"338 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+[e E13237 . `uc
+EST_DETENIDO 0
+EST_AVANZANDO 1
+EST_PAUSA_DESVIO 2
+EST_DESVIO_IZQ 3
+EST_DESVIO_DER 4
+EST_META_ALCANZADA 5
+EST_EMERGENCIA 6
+]
+"339
+[e E13246 . `uc
+TOPICO_NINGUNO 0
+TOPICO_1_IZQ 1
+TOPICO_2_DER 2
+]
+"245 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
+[e E13181 . `uc
+M_DI 0
+M_DD 1
+M_TI 2
+M_TD 3
+]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\flge.c
+[v ___flge __flge `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"43 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"3 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\memset.c
+[v _memset memset `(*.39v  1 e 3 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"38 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+[v _LINK_IsValidCommand LINK_IsValidCommand `(a  1 s 1 LINK_IsValidCommand ]
+"52
+[v _LINK_SendFrame LINK_SendFrame `(a  1 s 1 LINK_SendFrame ]
+"79
+[v _LINK_SendResponse LINK_SendResponse `(v  1 s 1 LINK_SendResponse ]
+"105
+[v _LINK_Init LINK_Init `(v  1 e 1 0 ]
+"127
+[v _LINK_ReadCommand LINK_ReadCommand `(a  1 e 1 0 ]
+"191
+[v _LINK_SendStatus LINK_SendStatus `(v  1 e 1 0 ]
+"234
+[v _LINK_SendHeartbeat LINK_SendHeartbeat `(v  1 e 1 0 ]
+"11 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+[v _Hall_LeerADC Hall_LeerADC `(us  1 s 2 Hall_LeerADC ]
+"25
+[v _Hall_MedirGauss Hall_MedirGauss `(s  1 s 2 Hall_MedirGauss ]
+"39
+[v _Hall_Init Hall_Init `(v  1 e 1 0 ]
+"60
+[v _Hall_Actualizar Hall_Actualizar `(a  1 e 1 0 ]
+"77
+[v _Hall_UltimoGauss Hall_UltimoGauss `(s  1 e 2 0 ]
+"81
+[v _Hall_ImanPresente Hall_ImanPresente `(a  1 e 1 0 ]
+"85
+[v _Hall_ResetEstado Hall_ResetEstado `(v  1 e 1 0 ]
+"287 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+[v _init_clock init_clock `(v  1 s 1 init_clock ]
+"299
+[v _sensores_alta_impedancia sensores_alta_impedancia `(v  1 s 1 sensores_alta_impedancia ]
+"332
+[v _main main `(v  1 e 1 0 ]
+"11 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+[v _PROTO_CRC16 PROTO_CRC16 `(us  1 e 2 0 ]
+"32
+[v _COBS_Encode COBS_Encode `(a  1 s 1 COBS_Encode ]
+"87
+[v _COBS_Decode COBS_Decode `(a  1 s 1 COBS_Decode ]
+"131
+[v _PROTO_Init PROTO_Init `(v  1 e 1 0 ]
+"141
+[v _PROTO_EncodeFrame PROTO_EncodeFrame `(a  1 e 1 0 ]
+"192
+[v _PROTO_ValidateRaw PROTO_ValidateRaw `(a  1 s 1 PROTO_ValidateRaw ]
+"257
+[v _PROTO_PushByte PROTO_PushByte `(a  1 e 1 0 ]
+"245 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
+[v _Motor_SetDuty Motor_SetDuty `(v  1 s 1 Motor_SetDuty ]
+"314
+[v _Motor_Init Motor_Init `(v  1 e 1 0 ]
+"413
+[v _Motor_Delantero_Izquierda Motor_Delantero_Izquierda `(v  1 e 1 0 ]
+"432
+[v _Motor_Delantero_Derecha Motor_Delantero_Derecha `(v  1 e 1 0 ]
+"451
+[v _Motor_Trasero_Izquierda Motor_Trasero_Izquierda `(v  1 e 1 0 ]
+"470
+[v _Motor_Trasero_Derecha Motor_Trasero_Derecha `(v  1 e 1 0 ]
+"489
+[v _Motor_Stop_All Motor_Stop_All `(v  1 e 1 0 ]
+"497
+[v _Mecanum_Avanzar Mecanum_Avanzar `(v  1 e 1 0 ]
+"513
+[v _Mecanum_LateralDerecha Mecanum_LateralDerecha `(v  1 e 1 0 ]
+"521
+[v _Mecanum_LateralIzquierda Mecanum_LateralIzquierda `(v  1 e 1 0 ]
+"15 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+[v _UART2C_Recover UART2C_Recover `(v  1 e 1 0 ]
+"25
+[v _UART2C_Init UART2C_Init `(v  1 e 1 0 ]
+"84
+[v _UART2C_ReadByte UART2C_ReadByte `(a  1 e 1 0 ]
+"119
+[v _UART2C_WriteBuffer UART2C_WriteBuffer `(v  1 e 1 0 ]
+"139
+[v _UART2C_FlushRx UART2C_FlushRx `(v  1 e 1 0 ]
+"9874 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
+[v _RX2PPS RX2PPS `VEuc  1 e 1 @3720 ]
+"11427
+[v _RC2REG RC2REG `VEuc  1 e 1 @3732 ]
+"11465
+[v _TX2REG TX2REG `VEuc  1 e 1 @3733 ]
+"11510
+[v _SP2BRGL SP2BRGL `VEuc  1 e 1 @3734 ]
+"11548
+[v _SP2BRGH SP2BRGH `VEuc  1 e 1 @3735 ]
+[s S871 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"11608
+[u S880 . 1 `S871 1 . 1 0 ]
+[v _RC2STAbits RC2STAbits `VES880  1 e 1 @3736 ]
+[s S987 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"11730
+[u S996 . 1 `S987 1 . 1 0 ]
+[v _TX2STAbits TX2STAbits `VES996  1 e 1 @3737 ]
+[s S966 . 1 `uc 1 ABDEN 1 0 :1:0 
+`uc 1 WUE 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 BRG16 1 0 :1:3 
+`uc 1 SCKP 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 RCIDL 1 0 :1:6 
+`uc 1 ABDOVF 1 0 :1:7 
+]
+"11856
+[u S975 . 1 `S966 1 . 1 0 ]
+[v _BAUD2CONbits BAUD2CONbits `VES975  1 e 1 @3738 ]
+"11980
+[v _PPSLOCK PPSLOCK `VEuc  1 e 1 @3739 ]
+[s S489 . 1 `uc 1 PPSLOCKED 1 0 :1:0 
+]
+"11990
+[u S491 . 1 `S489 1 . 1 0 ]
+[v _PPSLOCKbits PPSLOCKbits `VES491  1 e 1 @3739 ]
+[s S1014 . 1 `uc 1 SSPIF 1 0 :1:0 
+`uc 1 BCLIF 1 0 :1:1 
+`uc 1 SSP2IF 1 0 :1:2 
+`uc 1 BCL2IF 1 0 :1:3 
+`uc 1 TXIF 1 0 :1:4 
+`uc 1 RCIF 1 0 :1:5 
+`uc 1 TX2IF 1 0 :1:6 
+`uc 1 RC2IF 1 0 :1:7 
+]
+"15763
+[s S1023 . 1 `uc 1 SSP1IF 1 0 :1:0 
+`uc 1 BCL1IF 1 0 :1:1 
+`uc 1 . 1 0 :2:2 
+`uc 1 TX1IF 1 0 :1:4 
+`uc 1 RC1IF 1 0 :1:5 
+]
+[u S1029 . 1 `S1014 1 . 1 0 `S1023 1 . 1 0 ]
+[v _PIR3bits PIR3bits `VES1029  1 e 1 @3784 ]
+[s S507 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 TMR3IF 1 0 :1:2 
+`uc 1 TMR4IF 1 0 :1:3 
+`uc 1 TMR5IF 1 0 :1:4 
+`uc 1 TMR6IF 1 0 :1:5 
+]
+"15843
+[u S514 . 1 `S507 1 . 1 0 ]
+[v _PIR4bits PIR4bits `VES514  1 e 1 @3785 ]
+"16611
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @3795 ]
+[s S26 . 1 `uc 1 PLLR 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 ADOR 1 0 :1:2 
+`uc 1 SOR 1 0 :1:3 
+`uc 1 LFOR 1 0 :1:4 
+`uc 1 MFOR 1 0 :1:5 
+`uc 1 HFOR 1 0 :1:6 
+`uc 1 EXTOR 1 0 :1:7 
+]
+"16813
+[u S35 . 1 `S26 1 . 1 0 ]
+[v _OSCSTATbits OSCSTATbits `VES35  1 e 1 @3798 ]
+"17012
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @3801 ]
+"17925
+[v _RB1PPS RB1PPS `VEuc  1 e 1 @3819 ]
+"18057
+[v _RB4PPS RB4PPS `VEuc  1 e 1 @3822 ]
+"18277
+[v _RC1PPS RC1PPS `VEuc  1 e 1 @3827 ]
+"18585
+[v _RD0PPS RD0PPS `VEuc  1 e 1 @3834 ]
+"18673
+[v _RD2PPS RD2PPS `VEuc  1 e 1 @3836 ]
+[s S317 . 1 `uc 1 ANSELA0 1 0 :1:0 
+`uc 1 ANSELA1 1 0 :1:1 
+`uc 1 ANSELA2 1 0 :1:2 
+`uc 1 ANSELA3 1 0 :1:3 
+`uc 1 ANSELA4 1 0 :1:4 
+`uc 1 ANSELA5 1 0 :1:5 
+`uc 1 ANSELA6 1 0 :1:6 
+`uc 1 ANSELA7 1 0 :1:7 
+]
+"19520
+[u S326 . 1 `S317 1 . 1 0 ]
+[v _ANSELAbits ANSELAbits `VES326  1 e 1 @3852 ]
+[s S338 . 1 `uc 1 ANSELB0 1 0 :1:0 
+`uc 1 ANSELB1 1 0 :1:1 
+`uc 1 ANSELB2 1 0 :1:2 
+`uc 1 ANSELB3 1 0 :1:3 
+`uc 1 ANSELB4 1 0 :1:4 
+`uc 1 ANSELB5 1 0 :1:5 
+`uc 1 ANSELB6 1 0 :1:6 
+`uc 1 ANSELB7 1 0 :1:7 
+]
+"20016
+[u S347 . 1 `S338 1 . 1 0 ]
+[v _ANSELBbits ANSELBbits `VES347  1 e 1 @3860 ]
+[s S385 . 1 `uc 1 ANSELC0 1 0 :1:0 
+`uc 1 ANSELC1 1 0 :1:1 
+`uc 1 ANSELC2 1 0 :1:2 
+`uc 1 ANSELC3 1 0 :1:3 
+`uc 1 ANSELC4 1 0 :1:4 
+`uc 1 ANSELC5 1 0 :1:5 
+`uc 1 ANSELC6 1 0 :1:6 
+`uc 1 ANSELC7 1 0 :1:7 
+]
+"20512
+[u S394 . 1 `S385 1 . 1 0 ]
+[v _ANSELCbits ANSELCbits `VES394  1 e 1 @3868 ]
+[s S904 . 1 `uc 1 INLVLD0 1 0 :1:0 
+`uc 1 INLVLD1 1 0 :1:1 
+`uc 1 INLVLD2 1 0 :1:2 
+`uc 1 INLVLD3 1 0 :1:3 
+`uc 1 INLVLD4 1 0 :1:4 
+`uc 1 INLVLD5 1 0 :1:5 
+`uc 1 INLVLD6 1 0 :1:6 
+`uc 1 INLVLD7 1 0 :1:7 
+]
+"20574
+[u S913 . 1 `S904 1 . 1 0 ]
+[v _INLVLDbits INLVLDbits `VES913  1 e 1 @3869 ]
+[s S406 . 1 `uc 1 ANSELD0 1 0 :1:0 
+`uc 1 ANSELD1 1 0 :1:1 
+`uc 1 ANSELD2 1 0 :1:2 
+`uc 1 ANSELD3 1 0 :1:3 
+`uc 1 ANSELD4 1 0 :1:4 
+`uc 1 ANSELD5 1 0 :1:5 
+`uc 1 ANSELD6 1 0 :1:6 
+`uc 1 ANSELD7 1 0 :1:7 
+]
+"20822
+[u S415 . 1 `S406 1 . 1 0 ]
+[v _ANSELDbits ANSELDbits `VES415  1 e 1 @3873 ]
+"24426
+[v _ADREF ADREF `VEuc  1 e 1 @3923 ]
+"24467
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @3924 ]
+"24506
+[v _ADCON2 ADCON2 `VEuc  1 e 1 @3925 ]
+"24583
+[v _ADCON3 ADCON3 `VEuc  1 e 1 @3926 ]
+"24654
+[v _ADACQ ADACQ `VEuc  1 e 1 @3927 ]
+"24846
+[v _ADPCH ADPCH `VEuc  1 e 1 @3930 ]
+"24904
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @3931 ]
+[s S666 . 1 `uc 1 ADGO 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 ADFM 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 ADCS 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 ADCONT 1 0 :1:6 
+`uc 1 ADON 1 0 :1:7 
+]
+"24939
+[s S675 . 1 `uc 1 GO 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 ADFM0 1 0 :1:2 
+]
+[s S679 . 1 `uc 1 DONE 1 0 :1:0 
+]
+[s S681 . 1 `uc 1 GO_NOT_DONE 1 0 :1:0 
+]
+[s S683 . 1 `uc 1 GO_nDONE 1 0 :1:0 
+]
+[s S685 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 ADCAL 1 0 :1:7 
+]
+[u S688 . 1 `S666 1 . 1 0 `S675 1 . 1 0 `S679 1 . 1 0 `S681 1 . 1 0 `S683 1 . 1 0 `S685 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES688  1 e 1 @3931 ]
+"25153
+[v _ADRESL ADRESL `VEuc  1 e 1 @3934 ]
+"25223
+[v _ADRESH ADRESH `VEuc  1 e 1 @3935 ]
+"27474
+[v _LATA LATA `VEuc  1 e 1 @3970 ]
+[s S526 . 1 `uc 1 LATA0 1 0 :1:0 
+`uc 1 LATA1 1 0 :1:1 
+`uc 1 LATA2 1 0 :1:2 
+`uc 1 LATA3 1 0 :1:3 
+`uc 1 LATA4 1 0 :1:4 
+`uc 1 LATA5 1 0 :1:5 
+`uc 1 LATA6 1 0 :1:6 
+`uc 1 LATA7 1 0 :1:7 
+]
+"27491
+[u S535 . 1 `S526 1 . 1 0 ]
+[v _LATAbits LATAbits `VES535  1 e 1 @3970 ]
+"27536
+[v _LATB LATB `VEuc  1 e 1 @3971 ]
+[s S547 . 1 `uc 1 LATB0 1 0 :1:0 
+`uc 1 LATB1 1 0 :1:1 
+`uc 1 LATB2 1 0 :1:2 
+`uc 1 LATB3 1 0 :1:3 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"27553
+[u S556 . 1 `S547 1 . 1 0 ]
+[v _LATBbits LATBbits `VES556  1 e 1 @3971 ]
+[s S47 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 TRISA3 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+`uc 1 TRISA6 1 0 :1:6 
+`uc 1 TRISA7 1 0 :1:7 
+]
+"27776
+[u S56 . 1 `S47 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES56  1 e 1 @3975 ]
+[s S68 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"27898
+[u S77 . 1 `S68 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES77  1 e 1 @3976 ]
+[s S89 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 TRISC3 1 0 :1:3 
+`uc 1 TRISC4 1 0 :1:4 
+`uc 1 TRISC5 1 0 :1:5 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"28020
+[u S98 . 1 `S89 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES98  1 e 1 @3977 ]
+[s S110 . 1 `uc 1 TRISD0 1 0 :1:0 
+`uc 1 TRISD1 1 0 :1:1 
+`uc 1 TRISD2 1 0 :1:2 
+`uc 1 TRISD3 1 0 :1:3 
+`uc 1 TRISD4 1 0 :1:4 
+`uc 1 TRISD5 1 0 :1:5 
+`uc 1 TRISD6 1 0 :1:6 
+`uc 1 TRISD7 1 0 :1:7 
+]
+"28142
+[u S119 . 1 `S110 1 . 1 0 ]
+[v _TRISDbits TRISDbits `VES119  1 e 1 @3978 ]
+[s S131 . 1 `uc 1 TRISE0 1 0 :1:0 
+`uc 1 TRISE1 1 0 :1:1 
+`uc 1 TRISE2 1 0 :1:2 
+]
+"28259
+[u S135 . 1 `S131 1 . 1 0 ]
+[v _TRISEbits TRISEbits `VES135  1 e 1 @3979 ]
+"30464
+[v _PWM4DCL PWM4DCL `VEuc  1 e 1 @3999 ]
+"30530
+[v _PWM4DCH PWM4DCH `VEuc  1 e 1 @4000 ]
+"30700
+[v _PWM4CON PWM4CON `VEuc  1 e 1 @4001 ]
+"30763
+[v _PWM3DCL PWM3DCL `VEuc  1 e 1 @4002 ]
+"30829
+[v _PWM3DCH PWM3DCH `VEuc  1 e 1 @4003 ]
+"30999
+[v _PWM3CON PWM3CON `VEuc  1 e 1 @4004 ]
+"31055
+[v _CCPR2 CCPR2 `VEus  1 e 2 @4005 ]
+"31102
+[v _CCP2CON CCP2CON `VEuc  1 e 1 @4007 ]
+"31276
+[v _CCPR1 CCPR1 `VEus  1 e 2 @4009 ]
+"31323
+[v _CCP1CON CCP1CON `VEuc  1 e 1 @4011 ]
+"31497
+[v _CCPTMRS CCPTMRS `VEuc  1 e 1 @4013 ]
+"32823
+[v _T2PR T2PR `VEuc  1 e 1 @4027 ]
+"32861
+[v _T2CON T2CON `VEuc  1 e 1 @4028 ]
+"33135
+[v _T2CLKCON T2CLKCON `VEuc  1 e 1 @4030 ]
+[s S451 . 1 `uc 1 INT0EDG 1 0 :1:0 
+`uc 1 INT1EDG 1 0 :1:1 
+`uc 1 INT2EDG 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 IPEN 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"38228
+[s S459 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"38228
+[s S463 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+"38228
+[u S467 . 1 `S451 1 . 1 0 `S459 1 . 1 0 `S463 1 . 1 0 ]
+"38228
+"38228
+[v _INTCONbits INTCONbits `VES467  1 e 1 @4082 ]
+"25 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+[v _tx_sequence tx_sequence `us  1 s 2 tx_sequence ]
+"26
+[v _last_rx_sequence last_rx_sequence `us  1 s 2 last_rx_sequence ]
+"27
+[v _have_last_rx_sequence have_last_rx_sequence `a  1 s 1 have_last_rx_sequence ]
+"29
+[v _tx_buffer tx_buffer `[73]uc  1 s 73 tx_buffer ]
+[s S785 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+"31
+[v _rx_frame rx_frame `S785  1 s 69 rx_frame ]
+"32
+[v _tx_frame tx_frame `S785  1 s 69 tx_frame ]
+"8 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+[v _g_ultimo_gauss g_ultimo_gauss `s  1 s 2 g_ultimo_gauss ]
+"9
+[v _g_iman_presente g_iman_presente `a  1 s 1 g_iman_presente ]
+"4 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+[v _rx_buffer rx_buffer `[72]uc  1 s 72 rx_buffer ]
+"5
+[v _rx_length rx_length `us  1 s 2 rx_length ]
+"6
+[v _rx_discard rx_discard `a  1 s 1 rx_discard ]
+[s S773 . 8 `us 1 frames_ok 2 0 `us 1 crc_errors 2 2 `us 1 format_errors 2 4 `us 1 overflow_errors 2 6 ]
+"8
+[v _proto_stats proto_stats `S773  1 s 8 proto_stats ]
+"332 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"407
+[v main@cmd_normal cmd_normal `uc  1 a 1 122 ]
+"401
+[v main@enviar_ya enviar_ya `a  1 a 1 118 ]
+"409
+[v main@comando_nuevo comando_nuevo `a  1 a 1 116 ]
+"411
+[v main@estop_recibido estop_recibido `a  1 a 1 114 ]
+"586
+[v main@en_movimiento en_movimiento `a  1 a 1 106 ]
+"584
+[v main@nuevo_iman nuevo_iman `a  1 a 1 105 ]
+"352
+[v main@tiempo_ms tiempo_ms `ul  1 a 4 124 ]
+"354
+[v main@t_iman t_iman `ul  1 a 4 109 ]
+"359
+[v main@t_heartbeat t_heartbeat `ul  1 a 4 101 ]
+"358
+[v main@t_tel t_tel `ul  1 a 4 97 ]
+"356
+[v main@t_cmd t_cmd `ul  1 a 4 93 ]
+"355
+[v main@t_pausa t_pausa `ul  1 a 4 89 ]
+"338
+[v main@estado estado `E13237  1 a 1 128 ]
+"341
+[v main@nodos nodos `uc  1 a 1 123 ]
+"339
+[v main@topico topico `E13246  1 a 1 121 ]
+"342
+[v main@nodo_mapa nodo_mapa `uc  1 a 1 120 ]
+"343
+[v main@cmd_ok cmd_ok `uc  1 a 1 119 ]
+"345
+[v main@deb_activo deb_activo `a  1 a 1 117 ]
+"346
+[v main@cmd_lock cmd_lock `a  1 a 1 113 ]
+"698
+} 0
+"299
+[v _sensores_alta_impedancia sensores_alta_impedancia `(v  1 s 1 sensores_alta_impedancia ]
+{
+"326
+} 0
+"287
+[v _init_clock init_clock `(v  1 s 1 init_clock ]
+{
+"293
+} 0
+"25 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+[v _UART2C_Init UART2C_Init `(v  1 e 1 0 ]
+{
+"39
+[v UART2C_Init@gie_estado gie_estado `uc  1 a 1 2 ]
+"81
+} 0
+"314 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\pwm.c
+[v _Motor_Init Motor_Init `(v  1 e 1 0 ]
+{
+"410
+} 0
+"489
+[v _Motor_Stop_All Motor_Stop_All `(v  1 e 1 0 ]
+{
+"495
+} 0
+"521
+[v _Mecanum_LateralIzquierda Mecanum_LateralIzquierda `(v  1 e 1 0 ]
+{
+[v Mecanum_LateralIzquierda@v v `uc  1 p 1 wreg ]
+[v Mecanum_LateralIzquierda@v v `uc  1 p 1 wreg ]
+"523
+[v Mecanum_LateralIzquierda@v v `uc  1 p 1 11 ]
+"527
+} 1
+"513
+[v _Mecanum_LateralDerecha Mecanum_LateralDerecha `(v  1 e 1 0 ]
+{
+[v Mecanum_LateralDerecha@v v `uc  1 p 1 wreg ]
+[v Mecanum_LateralDerecha@v v `uc  1 p 1 wreg ]
+"515
+[v Mecanum_LateralDerecha@v v `uc  1 p 1 11 ]
+"519
+} 1
+"497
+[v _Mecanum_Avanzar Mecanum_Avanzar `(v  1 e 1 0 ]
+{
+[v Mecanum_Avanzar@v v `uc  1 p 1 wreg ]
+[v Mecanum_Avanzar@v v `uc  1 p 1 wreg ]
+"499
+[v Mecanum_Avanzar@v v `uc  1 p 1 11 ]
+"503
+} 1
+"451
+[v _Motor_Trasero_Izquierda Motor_Trasero_Izquierda `(v  1 e 1 0 ]
+{
+[v Motor_Trasero_Izquierda@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Trasero_Izquierda@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Trasero_Izquierda@direccion direccion `uc  1 p 1 93 ]
+"453
+[v Motor_Trasero_Izquierda@velocidad velocidad `uc  1 p 1 94 ]
+"468
+} 1
+"470
+[v _Motor_Trasero_Derecha Motor_Trasero_Derecha `(v  1 e 1 0 ]
+{
+[v Motor_Trasero_Derecha@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Trasero_Derecha@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Trasero_Derecha@direccion direccion `uc  1 p 1 93 ]
+"472
+[v Motor_Trasero_Derecha@velocidad velocidad `uc  1 p 1 94 ]
+"487
+} 1
+"413
+[v _Motor_Delantero_Izquierda Motor_Delantero_Izquierda `(v  1 e 1 0 ]
+{
+[v Motor_Delantero_Izquierda@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Delantero_Izquierda@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Delantero_Izquierda@direccion direccion `uc  1 p 1 93 ]
+"415
+[v Motor_Delantero_Izquierda@velocidad velocidad `uc  1 p 1 94 ]
+"430
+} 1
+"432
+[v _Motor_Delantero_Derecha Motor_Delantero_Derecha `(v  1 e 1 0 ]
+{
+[v Motor_Delantero_Derecha@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Delantero_Derecha@velocidad velocidad `uc  1 p 1 wreg ]
+[v Motor_Delantero_Derecha@direccion direccion `uc  1 p 1 93 ]
+"434
+[v Motor_Delantero_Derecha@velocidad velocidad `uc  1 p 1 94 ]
+"449
+} 1
+"245
+[v _Motor_SetDuty Motor_SetDuty `(v  1 s 1 Motor_SetDuty ]
+{
+[v Motor_SetDuty@m m `E13181  1 p 1 wreg ]
+"274
+[v Motor_SetDuty@vel_ajustada vel_ajustada `f  1 a 4 4 ]
+"267
+[v Motor_SetDuty@cal cal `f  1 a 4 0 ]
+"282
+[v Motor_SetDuty@d d `us  1 a 2 9 ]
+"245
+[v Motor_SetDuty@m m `E13181  1 p 1 wreg ]
+[v Motor_SetDuty@velocidad velocidad `uc  1 p 1 90 ]
+"247
+[v Motor_SetDuty@m m `E13181  1 p 1 8 ]
+"311
+} 1
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 p 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 10 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 9 ]
+"10
+[v ___xxtofl@sign sign `uc  1 p 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 0 ]
+"15
+[v ___xxtofl@sign sign `uc  1 p 1 8 ]
+"44
+} 1
+"43 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 89 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 88 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 80 ]
+"70
+} 0
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S1620 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S1625 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S1628 . 4 `l 1 i 4 0 `d 1 f 4 0 `S1620 1 fAsBytes 4 0 `S1625 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S1628  1 a 4 33 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 27 ]
+[s S1696 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S1699 . 2 `s 1 i 2 0 `us 1 n 2 0 `S1696 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S1699  1 a 2 37 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 32 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 31 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 26 ]
+"8
+[v ___flmul@b b `d  1 p 4 14 ]
+[v ___flmul@a a `d  1 p 4 18 ]
+"205
+} 0
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\flge.c
+[v ___flge __flge `(b  1 e 0 0 ]
+{
+[v ___flge@ff1 ff1 `d  1 p 4 0 ]
+[v ___flge@ff2 ff2 `d  1 p 4 4 ]
+"19
+} 0
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+{
+"21
+[v ___fldiv@grs grs `ul  1 a 4 58 ]
+"22
+[v ___fldiv@rem rem `ul  1 a 4 51 ]
+"20
+[v ___fldiv@new_exp new_exp `s  1 a 2 56 ]
+"19
+[v ___fldiv@aexp aexp `uc  1 a 1 63 ]
+"18
+[v ___fldiv@bexp bexp `uc  1 a 1 62 ]
+"16
+[v ___fldiv@sign sign `uc  1 a 1 55 ]
+"11
+[v ___fldiv@b b `d  1 p 4 39 ]
+[v ___fldiv@a a `d  1 p 4 43 ]
+"185
+} 0
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+{
+"17
+[v ___fladd@grs grs `uc  1 a 1 79 ]
+"15
+[v ___fladd@bexp bexp `uc  1 a 1 78 ]
+"16
+[v ___fladd@aexp aexp `uc  1 a 1 77 ]
+"13
+[v ___fladd@signs signs `uc  1 a 1 76 ]
+"10
+[v ___fladd@b b `d  1 p 4 64 ]
+[v ___fladd@a a `d  1 p 4 68 ]
+"237
+} 0
+"191 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+[v _LINK_SendStatus LINK_SendStatus `(v  1 e 1 0 ]
+{
+"192
+[v LINK_SendStatus@estado estado `uc  1 p 1 wreg ]
+"201
+[v LINK_SendStatus@gauss_unsigned gauss_unsigned `us  1 a 2 28 ]
+"192
+[v LINK_SendStatus@estado estado `uc  1 p 1 wreg ]
+"193
+[v LINK_SendStatus@nodos nodos `uc  1 p 1 78 ]
+"194
+[v LINK_SendStatus@nodo_mapa nodo_mapa `uc  1 p 1 79 ]
+"195
+[v LINK_SendStatus@topico topico `uc  1 p 1 80 ]
+"196
+[v LINK_SendStatus@gauss gauss `s  1 p 2 81 ]
+"197
+[v LINK_SendStatus@iman_on iman_on `uc  1 p 1 83 ]
+"198
+[v LINK_SendStatus@cmd_ok cmd_ok `uc  1 p 1 84 ]
+"201
+[v LINK_SendStatus@estado estado `uc  1 p 1 27 ]
+"223
+} 1
+"234
+[v _LINK_SendHeartbeat LINK_SendHeartbeat `(v  1 e 1 0 ]
+{
+"235
+[v LINK_SendHeartbeat@uptime_ms uptime_ms `ul  1 p 4 78 ]
+"236
+[v LINK_SendHeartbeat@link_state link_state `uc  1 p 1 82 ]
+"265
+} 0
+"127
+[v _LINK_ReadCommand LINK_ReadCommand `(a  1 e 1 0 ]
+{
+"129
+[v LINK_ReadCommand@received_byte received_byte `uc  1 a 1 29 ]
+"127
+[v LINK_ReadCommand@command command `*.30uc  1 p 1 81 ]
+"173
+} 0
+"84 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+[v _UART2C_ReadByte UART2C_ReadByte `(a  1 e 1 0 ]
+{
+"97
+[v UART2C_ReadByte@basura basura `VEuc  1 a 1 1 ]
+"84
+[v UART2C_ReadByte@data data `*.30uc  1 p 1 0 ]
+"106
+} 0
+"257 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+[v _PROTO_PushByte PROTO_PushByte `(a  1 e 1 0 ]
+{
+[v PROTO_PushByte@data data `uc  1 p 1 wreg ]
+"277
+[v PROTO_PushByte@valid valid `a  1 a 1 71 ]
+"259
+[v PROTO_PushByte@decoded decoded `[71]uc  1 a 71 0 ]
+"260
+[v PROTO_PushByte@decoded_length decoded_length `us  1 a 2 73 ]
+"257
+[v PROTO_PushByte@data data `uc  1 p 1 wreg ]
+[s S785 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+[v PROTO_PushByte@received_frame received_frame `*.39S785  1 p 2 26 ]
+"260
+[v PROTO_PushByte@data data `uc  1 p 1 72 ]
+"314
+} 1
+"192
+[v _PROTO_ValidateRaw PROTO_ValidateRaw `(a  1 s 1 PROTO_ValidateRaw ]
+{
+"248
+[v PROTO_ValidateRaw@i i `uc  1 a 1 25 ]
+"199
+[v PROTO_ValidateRaw@calculated_crc calculated_crc `us  1 a 2 23 ]
+"198
+[v PROTO_ValidateRaw@received_crc received_crc `us  1 a 2 21 ]
+"197
+[v PROTO_ValidateRaw@expected_length expected_length `us  1 a 2 19 ]
+"193
+[v PROTO_ValidateRaw@raw raw `*.30Cuc  1 p 1 11 ]
+"194
+[v PROTO_ValidateRaw@raw_length raw_length `us  1 p 2 12 ]
+[s S785 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+"195
+[v PROTO_ValidateRaw@frame frame `*.39S785  1 p 2 14 ]
+"254
+} 0
+"87
+[v _COBS_Decode COBS_Decode `(a  1 s 1 COBS_Decode ]
+{
+"112
+[v COBS_Decode@i i `us  1 a 2 10 ]
+"104
+[v COBS_Decode@copy_length copy_length `us  1 a 2 12 ]
+"99
+[v COBS_Decode@code code `uc  1 a 1 14 ]
+"95
+[v COBS_Decode@write_index write_index `us  1 a 2 17 ]
+"94
+[v COBS_Decode@read_index read_index `us  1 a 2 15 ]
+"88
+[v COBS_Decode@input input `*.39Cuc  1 p 2 0 ]
+"89
+[v COBS_Decode@input_length input_length `us  1 p 2 2 ]
+"90
+[v COBS_Decode@output output `*.30uc  1 p 1 4 ]
+"91
+[v COBS_Decode@output_capacity output_capacity `us  1 p 2 5 ]
+"92
+[v COBS_Decode@output_length output_length `*.30us  1 p 1 7 ]
+"128
+} 0
+"79 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+[v _LINK_SendResponse LINK_SendResponse `(v  1 s 1 LINK_SendResponse ]
+{
+"80
+[v LINK_SendResponse@received_sequence received_sequence `us  1 p 2 78 ]
+"81
+[v LINK_SendResponse@accepted accepted `a  1 p 1 80 ]
+"99
+} 0
+"52
+[v _LINK_SendFrame LINK_SendFrame `(a  1 s 1 LINK_SendFrame ]
+{
+"54
+[v LINK_SendFrame@encoded_length encoded_length `us  1 a 2 25 ]
+[s S785 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+"52
+[v LINK_SendFrame@frame frame `*.39S785  1 p 2 76 ]
+"68
+} 0
+"119 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+[v _UART2C_WriteBuffer UART2C_WriteBuffer `(v  1 e 1 0 ]
+{
+"127
+[v UART2C_WriteBuffer@i i `us  1 a 2 4 ]
+"120
+[v UART2C_WriteBuffer@data data `*.39Cuc  1 p 2 0 ]
+"121
+[v UART2C_WriteBuffer@length length `us  1 p 2 2 ]
+"136
+} 0
+"141 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+[v _PROTO_EncodeFrame PROTO_EncodeFrame `(a  1 e 1 0 ]
+{
+"167
+[v PROTO_EncodeFrame@i i `uc  1 a 1 73 ]
+"147
+[v PROTO_EncodeFrame@raw raw `[71]uc  1 a 71 0 ]
+"148
+[v PROTO_EncodeFrame@raw_length raw_length `us  1 a 2 74 ]
+"149
+[v PROTO_EncodeFrame@crc crc `us  1 a 2 71 ]
+[s S785 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+"142
+[v PROTO_EncodeFrame@frame frame `*.39CS785  1 p 2 15 ]
+"143
+[v PROTO_EncodeFrame@output output `*.39uc  1 p 2 17 ]
+"144
+[v PROTO_EncodeFrame@output_capacity output_capacity `us  1 p 2 19 ]
+"145
+[v PROTO_EncodeFrame@output_length output_length `*.30us  1 p 1 21 ]
+"189
+} 0
+"11
+[v _PROTO_CRC16 PROTO_CRC16 `(us  1 e 2 0 ]
+{
+"19
+[v PROTO_CRC16@j j `uc  1 a 1 8 ]
+"15
+[v PROTO_CRC16@i i `us  1 a 2 6 ]
+"13
+[v PROTO_CRC16@crc crc `us  1 a 2 9 ]
+"11
+[v PROTO_CRC16@data data `*.30Cuc  1 p 1 0 ]
+[v PROTO_CRC16@length length `us  1 p 2 1 ]
+"29
+} 0
+"32
+[v _COBS_Encode COBS_Encode `(a  1 s 1 COBS_Encode ]
+{
+"40
+[v COBS_Encode@write_index write_index `us  1 a 2 13 ]
+"41
+[v COBS_Encode@code_index code_index `us  1 a 2 10 ]
+"39
+[v COBS_Encode@read_index read_index `us  1 a 2 8 ]
+"42
+[v COBS_Encode@code code `uc  1 a 1 12 ]
+"33
+[v COBS_Encode@input input `*.30Cuc  1 p 1 0 ]
+"34
+[v COBS_Encode@input_length input_length `us  1 p 2 1 ]
+"35
+[v COBS_Encode@output output `*.39uc  1 p 2 3 ]
+"36
+[v COBS_Encode@output_capacity output_capacity `us  1 p 2 5 ]
+"37
+[v COBS_Encode@output_length output_length `*.30us  1 p 1 7 ]
+"84
+} 0
+"38 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
+[v _LINK_IsValidCommand LINK_IsValidCommand `(a  1 s 1 LINK_IsValidCommand ]
+{
+[v LINK_IsValidCommand@command command `uc  1 p 1 wreg ]
+[v LINK_IsValidCommand@command command `uc  1 p 1 wreg ]
+"40
+[v LINK_IsValidCommand@command command `uc  1 p 1 1 ]
+"46
+} 1
+"105
+[v _LINK_Init LINK_Init `(v  1 e 1 0 ]
+{
+"114
+} 0
+"139 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
+[v _UART2C_FlushRx UART2C_FlushRx `(v  1 e 1 0 ]
+{
+"152
+[v UART2C_FlushRx@basura_1105 basura `VEuc  1 a 1 1 ]
+"147
+[v UART2C_FlushRx@basura basura `VEuc  1 a 1 0 ]
+"158
+} 0
+"15
+[v _UART2C_Recover UART2C_Recover `(v  1 e 1 0 ]
+{
+"22
+} 0
+"131 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
+[v _PROTO_Init PROTO_Init `(v  1 e 1 0 ]
+{
+"138
+} 0
+"3 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\memset.c
+[v _memset memset `(*.39v  1 e 3 0 ]
+{
+"5
+[v memset@p p `*.39uc  1 a 2 6 ]
+"3
+[v memset@dest dest `*.39v  1 p 2 0 ]
+[v memset@c c `i  1 p 2 2 ]
+[v memset@n n `ui  1 p 2 4 ]
+"10
+} 0
+"77 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+[v _Hall_UltimoGauss Hall_UltimoGauss `(s  1 e 2 0 ]
+{
+"79
+} 0
+"85
+[v _Hall_ResetEstado Hall_ResetEstado `(v  1 e 1 0 ]
+{
+"88
+} 0
+"39
+[v _Hall_Init Hall_Init `(v  1 e 1 0 ]
+{
+"58
+} 0
+"81
+[v _Hall_ImanPresente Hall_ImanPresente `(a  1 e 1 0 ]
+{
+"83
+} 0
+"60
+[v _Hall_Actualizar Hall_Actualizar `(a  1 e 1 0 ]
+{
+"75
+} 0
+"25
+[v _Hall_MedirGauss Hall_MedirGauss `(s  1 s 2 Hall_MedirGauss ]
+{
+"28
+[v Hall_MedirGauss@i i `uc  1 a 1 42 ]
+"26
+[v Hall_MedirGauss@suma suma `ul  1 a 4 38 ]
+"33
+[v Hall_MedirGauss@mv mv `l  1 a 4 32 ]
+"32
+[v Hall_MedirGauss@adc_prom adc_prom `us  1 a 2 36 ]
+"37
+} 0
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+{
+"17
+[v ___lmul@product product `ul  1 a 4 8 ]
+"15
+[v ___lmul@multiplier multiplier `ul  1 p 4 0 ]
+[v ___lmul@multiplicand multiplicand `ul  1 p 4 4 ]
+"129
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+{
+"10
+[v ___aldiv@quotient quotient `l  1 a 4 22 ]
+"11
+[v ___aldiv@sign sign `uc  1 a 1 21 ]
+[v ___aldiv@counter counter `uc  1 a 1 20 ]
+"7
+[v ___aldiv@dividend dividend `l  1 p 4 12 ]
+[v ___aldiv@divisor divisor `l  1 p 4 16 ]
+"41
+} 0
+"11 C:\Users\Lenovo\Downloads\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
+[v _Hall_LeerADC Hall_LeerADC `(us  1 s 2 Hall_LeerADC ]
+{
+"23
+} 0

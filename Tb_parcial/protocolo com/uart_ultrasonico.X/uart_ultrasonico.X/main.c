@@ -1,0 +1,698 @@
+/*#include "cabecera.h"
+#include <xc.h>
+#include <stdint.h>
+#include <stdbool.h>
+#include "pwm.h"
+#include "hall.h"
+
+// =========================================================================
+// PARAMETROS DE LA PRUEBA
+// =========================================================================
+#define VEL_AVANCE              45U     // Velocidad en recto (30 %)
+#define NODOS_OBJETIVO          3U      // Frena automaticamente en el 3er nodo
+#define DEBOUNCE_IMAN_MS        500UL   // Antirrebote entre nodos
+#define PERIODO_TELEMETRIA_MS   200UL   // Envio periodico hacia el ESP32
+
+// Comandos desde Forti (ESP32)
+#define CMD_INICIAR             'F'
+#define CMD_DETENER             'S'
+#define CMD_REINICIAR           'Z'
+
+typedef enum {
+    EST_DETENIDO     = 0U,
+    EST_AVANZANDO    = 1U,
+    EST_META_3_NODOS = 2U
+} estado_robot_t;
+
+static void init_clock(void) {
+    OSCCON1 = 0x60;                     // NOSC = HFINTOSC, NDIV = 1:1
+    OSCFRQ  = 0x02;                     // 4 MHz exactos
+    while (!OSCSTATbits.HFOR);
+}
+
+static void init_uart2(void) {
+    // RD0 = TX2 (Pin 19), RD1 = RX2 (Pin 20)
+    ANSELDbits.ANSELD0 = 0;
+    ANSELDbits.ANSELD1 = 0;
+    INLVLDbits.INLVLD1 = 0;             // Nivel TTL en RX2 (3.3 V del ESP32)
+
+    TRISDbits.TRISD0 = 0;               // Salida TX2
+    TRISDbits.TRISD1 = 1;               // Entrada RX2
+
+    // Se ejecuta ANTES de Motor_Init() para mapear PPS sin quedar bloqueado
+    PPSLOCK = 0x55;
+    PPSLOCK = 0xAA;
+    PPSLOCKbits.PPSLOCKED = 0;
+
+    RD0PPS = 0x0B;                      // EUSART2 TX -> RD0
+    RX2PPS = 0x19;                      // RD1 -> EUSART2 RX
+
+    // 9600 bps @ 4 MHz (BRG16 = 0, BRGH = 1, SP2BRGL = 25)
+    BAUD2CONbits.BRG16 = 0;
+    TX2STAbits.BRGH    = 1;
+    TX2STAbits.SYNC    = 0;
+    SP2BRGH = 0;
+    SP2BRGL = 25;
+
+    RC2STAbits.SPEN = 1;
+    TX2STAbits.TXEN = 1;
+    RC2STAbits.CREN = 1;
+}
+
+static void sensores_alta_impedancia(void) {
+    // Conserva pines de motores, UART2 (RD0/RD1) y Hall (RC0)
+    TRISAbits.TRISA0 = 1; TRISAbits.TRISA3 = 1; TRISAbits.TRISA7 = 1;
+    TRISBbits.TRISB0 = 1; TRISBbits.TRISB6 = 1; TRISBbits.TRISB7 = 1;
+    TRISCbits.TRISC0 = 1; TRISCbits.TRISC2 = 1; TRISCbits.TRISC3 = 1;
+    TRISCbits.TRISC4 = 1; TRISCbits.TRISC5 = 1; TRISCbits.TRISC6 = 1;
+    TRISCbits.TRISC7 = 1;
+    TRISDbits.TRISD3 = 1; TRISDbits.TRISD4 = 1; TRISDbits.TRISD5 = 1;
+    TRISDbits.TRISD6 = 1; TRISDbits.TRISD7 = 1;
+    TRISEbits.TRISE0 = 1; TRISEbits.TRISE1 = 1; TRISEbits.TRISE2 = 1;
+}
+
+// Envio seguro byte a byte con TRMT (mismo metodo verificado en tu prueba UART)
+static void uart2_write(char c) {
+    while (!TX2STAbits.TRMT);
+    TX2REG = c;
+    NOP();
+    while (!TX2STAbits.TRMT);
+}
+
+static void uart2_write_str(const char *s) {
+    while (*s) {
+        uart2_write(*s++);
+    }
+}
+
+static void uart2_write_uint(uint16_t val) {
+    char buf[6];
+    uint8_t idx = 0;
+
+    if (val == 0U) {
+        uart2_write('0');
+        return;
+    }
+    while ((val > 0U) && (idx < 5U)) {
+        buf[idx++] = (char)('0' + (val % 10U));
+        val /= 10U;
+    }
+    while (idx > 0U) {
+        uart2_write(buf[--idx]);
+    }
+}
+
+static void uart2_write_int(int16_t val) {
+    uint16_t mag;
+    if (val < 0) {
+        uart2_write('-');
+        mag = (uint16_t)(-(int32_t)val);
+    } else {
+        mag = (uint16_t)val;
+    }
+    uart2_write_uint(mag);
+}
+
+static void enviar_estado(estado_robot_t est, uint8_t nodos) {
+    // Trama: HALL:estado,nodos,gauss,iman_on\n
+    uart2_write_str("HALL:");
+    uart2_write_uint((uint16_t)est);
+    uart2_write(',');
+    uart2_write_uint(nodos);
+    uart2_write(',');
+    uart2_write_int(Hall_UltimoGauss());
+    uart2_write(',');
+    uart2_write(Hall_ImanPresente() ? '1' : '0');
+    uart2_write('\n');
+}
+
+void main(void) {
+    estado_robot_t estado     = EST_DETENIDO;
+    uint8_t        nodos      = 0U;
+    bool           deb_activo = false;
+    uint32_t       tiempo_ms  = 0UL;
+    uint32_t       t_iman     = 0UL;
+    uint32_t       t_tel      = 0UL;
+
+    init_clock();
+    init_uart2();               // 1) Mapear TX2/RX2 ANTES de que Motor_Init bloquee PPS
+    Motor_Init();               // 2) Mapear PWM de motores y bloquear PPS una sola vez
+    Motor_Stop_All();
+    sensores_alta_impedancia();
+    Hall_Init();
+
+    enviar_estado(estado, nodos);
+
+    while (1) {
+        // 1. Recuperacion ante error de desbordamiento UART2
+        if (RC2STAbits.OERR) {
+            RC2STAbits.CREN = 0;
+            RC2STAbits.CREN = 1;
+        }
+
+        // 2. Comandos desde la web Forti (ESP32 -> PIC)
+        if (PIR3bits.RC2IF) {
+            if (RC2STAbits.FERR) {
+                volatile char basura = RC2REG;
+                (void)basura;
+            } else {
+                char cmd = RC2REG;
+
+                if (cmd == CMD_INICIAR) {
+                    if (nodos >= NODOS_OBJETIVO) {
+                        nodos = 0U;
+                    }
+                    deb_activo = false;
+                    estado     = EST_AVANZANDO;
+                    Mecanum_Avanzar(VEL_AVANCE);
+                    enviar_estado(estado, nodos);
+                    t_tel = tiempo_ms;
+                } else if (cmd == CMD_DETENER) {
+                    Motor_Stop_All();
+                    estado = EST_DETENIDO;
+                    enviar_estado(estado, nodos);
+                    t_tel = tiempo_ms;
+                } else if (cmd == CMD_REINICIAR) {
+                    nodos      = 0U;
+                    deb_activo = false;
+                    if (estado == EST_META_3_NODOS) {
+                        estado = EST_DETENIDO;
+                    }
+                    enviar_estado(estado, nodos);
+                    t_tel = tiempo_ms;
+                }
+            }
+        }
+
+        // 3. Sensor Hall SS49E (RC0): cuenta nodos y detiene en el 3er iman
+        if (Hall_Actualizar()) {
+            if (!deb_activo || ((tiempo_ms - t_iman) >= DEBOUNCE_IMAN_MS)) {
+                deb_activo = true;
+                t_iman     = tiempo_ms;
+
+                if (nodos < 99U) {
+                    nodos++;
+                }
+
+                if ((estado == EST_AVANZANDO) && (nodos >= NODOS_OBJETIVO)) {
+                    Motor_Stop_All();
+                    estado = EST_META_3_NODOS;
+                }
+
+                // Avisa inmediatamente a Forti apenas cuenta cada iman
+                enviar_estado(estado, nodos);
+                t_tel = tiempo_ms;
+            }
+        }
+
+        // 4. Telemetria periodica hacia Forti
+        if ((tiempo_ms - t_tel) >= PERIODO_TELEMETRIA_MS) {
+            t_tel = tiempo_ms;
+            enviar_estado(estado, nodos);
+        }
+
+        __delay_ms(5);
+        tiempo_ms += 5UL;
+    }
+}*/
+
+#include "cabecera.h"
+#include <xc.h>
+#include <stdint.h>
+#include <stdbool.h>
+
+#include "pwm.h"
+#include "hall.h"
+#include "uart2_com.h"
+#include "protocolo_com.h"
+#include "enlace_pic.h"
+
+// =========================================================================
+// PARAMETROS DE NAVEGACION Y SEGURIDAD
+// =========================================================================
+
+#define VEL_AVANCE              45U
+#define VEL_LATERAL             50U
+
+#define NODO_DESVIO             3U
+#define NODOS_EN_RAMA_LATERAL   1U
+#define NODOS_OBJETIVO_VIAJE    (NODO_DESVIO + NODOS_EN_RAMA_LATERAL)
+
+#define PAUSA_DESVIO_MS         150UL
+#define DEBOUNCE_IMAN_MS        550UL
+#define CMD_COOLDOWN_MS         150UL
+
+#define PERIODO_TELEMETRIA_MS   250UL
+#define PERIODO_HEARTBEAT_MS    100UL
+
+// =========================================================================
+// COMANDOS
+// =========================================================================
+
+#define CMD_ESTOP               'E'
+#define CMD_TOPICO_1            '1'
+#define CMD_TOPICO_2            '2'
+#define CMD_INICIAR             'F'
+#define CMD_DETENER             'S'
+#define CMD_REINICIAR           'Z'
+
+// =========================================================================
+// ESTADOS DEL ROBOT
+// =========================================================================
+
+typedef enum {
+    EST_DETENIDO       = 0U,
+    EST_AVANZANDO      = 1U,
+    EST_PAUSA_DESVIO   = 2U,
+    EST_DESVIO_IZQ     = 3U,
+    EST_DESVIO_DER     = 4U,
+    EST_META_ALCANZADA = 5U,
+    EST_EMERGENCIA     = 6U
+} estado_robot_t;
+
+// =========================================================================
+// TOPICOS
+// =========================================================================
+
+typedef enum {
+    TOPICO_NINGUNO = 0U,
+    TOPICO_1_IZQ   = 1U,
+    TOPICO_2_DER   = 2U
+} topico_t;
+
+// =========================================================================
+// RELOJ INTERNO: HFINTOSC 4 MHz
+// =========================================================================
+
+static void init_clock(void)
+{
+    OSCCON1 = 0x60;
+    OSCFRQ  = 0x02;
+
+    while (!OSCSTATbits.HFOR);
+}
+
+// =========================================================================
+// CONFIGURACION DE PINES NO UTILIZADOS
+// =========================================================================
+
+static void sensores_alta_impedancia(void)
+{
+    TRISAbits.TRISA0 = 1;
+    TRISAbits.TRISA3 = 1;
+    TRISAbits.TRISA7 = 1;
+
+    TRISBbits.TRISB0 = 1;
+    TRISBbits.TRISB6 = 1;
+    TRISBbits.TRISB7 = 1;
+
+    TRISCbits.TRISC0 = 1;
+    TRISCbits.TRISC2 = 1;
+    TRISCbits.TRISC3 = 1;
+    TRISCbits.TRISC4 = 1;
+    TRISCbits.TRISC5 = 1;
+    TRISCbits.TRISC6 = 1;
+    TRISCbits.TRISC7 = 1;
+
+    TRISDbits.TRISD3 = 1;
+    TRISDbits.TRISD4 = 1;
+    TRISDbits.TRISD5 = 1;
+    TRISDbits.TRISD6 = 1;
+    TRISDbits.TRISD7 = 1;
+
+    TRISEbits.TRISE0 = 1;
+    TRISEbits.TRISE1 = 1;
+    TRISEbits.TRISE2 = 1;
+}
+
+// =========================================================================
+// PROGRAMA PRINCIPAL
+// =========================================================================
+
+void main(void)
+{
+    // ---------------------------------------------------------------------
+    // VARIABLES DE NAVEGACION
+    // ---------------------------------------------------------------------
+
+    estado_robot_t estado = EST_DETENIDO;
+    topico_t topico = TOPICO_NINGUNO;
+
+    uint8_t nodos = 0U;
+    uint8_t nodo_mapa = 0U;
+    uint8_t cmd_ok = 0U;
+
+    bool deb_activo = false;
+    bool cmd_lock = false;
+
+    // ---------------------------------------------------------------------
+    // VARIABLES DE TIEMPO
+    // ---------------------------------------------------------------------
+
+    uint32_t tiempo_ms = 0UL;
+
+    uint32_t t_iman = 0UL;
+    uint32_t t_pausa = 0UL;
+    uint32_t t_cmd = 0UL;
+
+    uint32_t t_tel = 0UL;
+    uint32_t t_heartbeat = 0UL;
+
+    // ---------------------------------------------------------------------
+    // INICIALIZACION
+    // ---------------------------------------------------------------------
+
+    init_clock();
+
+    // UART2: RD0 = TX2, RD1 = RX2.
+    UART2C_Init();
+
+    // Inicializar protocolo binario.
+    LINK_Init();
+
+    // Inicializar motores.
+    Motor_Init();
+
+    Motor_Stop_All();
+
+    // Configurar entradas no utilizadas.
+    sensores_alta_impedancia();
+
+    // Inicializar sensor Hall.
+    Hall_Init();
+
+    // Enviar estado inicial al ESP32.
+    LINK_SendStatus(
+        (uint8_t)estado,
+        nodos,
+        nodo_mapa,
+        (uint8_t)topico,
+        Hall_UltimoGauss(),
+        Hall_ImanPresente() ? 1U : 0U,
+        cmd_ok
+    );
+
+    // ---------------------------------------------------------------------
+    // BUCLE PRINCIPAL
+    // ---------------------------------------------------------------------
+
+    while (1)
+    {
+        bool enviar_ya = false;
+
+        // ================================================================
+        // 1. RECEPCION DE COMANDOS BINARIOS
+        // ================================================================
+
+        char cmd_normal = 0;
+
+        bool comando_nuevo = LINK_ReadCommand(&cmd_normal);
+
+        bool estop_recibido = false;
+
+        if (comando_nuevo)
+        {
+            if (cmd_normal == CMD_ESTOP)
+            {
+                Motor_Stop_All();
+
+                estop_recibido = true;
+            }
+        }
+
+        // ================================================================
+        // 2. PROCESAMIENTO DE COMANDOS
+        // ================================================================
+
+        if (estop_recibido)
+        {
+            Motor_Stop_All();
+
+            estado = EST_EMERGENCIA;
+
+            cmd_ok++;
+
+            enviar_ya = true;
+        }
+        else if (comando_nuevo)
+        {
+            if (!cmd_lock ||
+                ((tiempo_ms - t_cmd) >= CMD_COOLDOWN_MS))
+            {
+                cmd_lock = true;
+                t_cmd = tiempo_ms;
+
+                cmd_ok++;
+
+                // --------------------------------------------------------
+                // REINICIAR
+                // --------------------------------------------------------
+
+                if (cmd_normal == CMD_REINICIAR)
+                {
+                    Motor_Stop_All();
+
+                    estado = EST_DETENIDO;
+                    topico = TOPICO_NINGUNO;
+
+                    nodos = 0U;
+                    nodo_mapa = 0U;
+
+                    deb_activo = false;
+
+                    Hall_ResetEstado();
+                }
+
+                // --------------------------------------------------------
+                // RESTO DE COMANDOS
+                // --------------------------------------------------------
+
+                else if (estado != EST_EMERGENCIA)
+                {
+                    // DETENER
+                    if (cmd_normal == CMD_DETENER)
+                    {
+                        if (estado != EST_META_ALCANZADA)
+                        {
+                            Motor_Stop_All();
+
+                            estado = EST_DETENIDO;
+                        }
+                    }
+
+                    // SELECCIONAR TOPICO 1
+                    else if (
+                        (cmd_normal == CMD_TOPICO_1) &&
+                        (estado == EST_DETENIDO) &&
+                        (nodos == 0U)
+                    )
+                    {
+                        topico = TOPICO_1_IZQ;
+                    }
+
+                    // SELECCIONAR TOPICO 2
+                    else if (
+                        (cmd_normal == CMD_TOPICO_2) &&
+                        (estado == EST_DETENIDO) &&
+                        (nodos == 0U)
+                    )
+                    {
+                        topico = TOPICO_2_DER;
+                    }
+
+                    // INICIAR
+                    else if (cmd_normal == CMD_INICIAR)
+                    {
+                        if ((estado == EST_DETENIDO) &&
+                            (topico != TOPICO_NINGUNO))
+                        {
+                            if (nodos == 0U)
+                            {
+                                deb_activo = false;
+
+                                Hall_ResetEstado();
+
+                                estado = EST_AVANZANDO;
+
+                                Mecanum_Avanzar(VEL_AVANCE);
+                            }
+                            else if (nodos < NODO_DESVIO)
+                            {
+                                estado = EST_AVANZANDO;
+
+                                Mecanum_Avanzar(VEL_AVANCE);
+                            }
+                            else if (nodos < NODOS_OBJETIVO_VIAJE)
+                            {
+                                if (topico == TOPICO_1_IZQ)
+                                {
+                                    estado = EST_DESVIO_IZQ;
+
+                                    Mecanum_LateralIzquierda(
+                                        VEL_LATERAL
+                                    );
+                                }
+                                else
+                                {
+                                    estado = EST_DESVIO_DER;
+
+                                    Mecanum_LateralDerecha(
+                                        VEL_LATERAL
+                                    );
+                                }
+                            }
+                        }
+                    }
+                }
+
+                enviar_ya = true;
+            }
+        }
+
+        // ================================================================
+        // 3. TRANSICION EN NODO DE DESVIO
+        // ================================================================
+
+        if (estado == EST_PAUSA_DESVIO)
+        {
+            if ((tiempo_ms - t_pausa) >= PAUSA_DESVIO_MS)
+            {
+                if (topico == TOPICO_1_IZQ)
+                {
+                    estado = EST_DESVIO_IZQ;
+
+                    Mecanum_LateralIzquierda(VEL_LATERAL);
+                }
+                else
+                {
+                    estado = EST_DESVIO_DER;
+
+                    Mecanum_LateralDerecha(VEL_LATERAL);
+                }
+
+                deb_activo = true;
+                t_iman = tiempo_ms;
+
+                enviar_ya = true;
+            }
+        }
+
+        // ================================================================
+        // 4. SENSOR HALL SS49E
+        // ================================================================
+
+        bool nuevo_iman = Hall_Actualizar();
+
+        bool en_movimiento =
+            (estado == EST_AVANZANDO) ||
+            (estado == EST_DESVIO_IZQ) ||
+            (estado == EST_DESVIO_DER);
+
+        if (nuevo_iman && en_movimiento)
+        {
+            if (!deb_activo ||
+                ((tiempo_ms - t_iman) >= DEBOUNCE_IMAN_MS))
+            {
+                deb_activo = true;
+
+                t_iman = tiempo_ms;
+
+                // --------------------------------------------------------
+                // AVANCE PRINCIPAL
+                // --------------------------------------------------------
+
+                if (estado == EST_AVANZANDO)
+                {
+                    nodos++;
+
+                    nodo_mapa = nodos;
+
+                    if (nodos >= NODO_DESVIO)
+                    {
+                        Motor_Stop_All();
+
+                        estado = EST_PAUSA_DESVIO;
+
+                        t_pausa = tiempo_ms;
+                    }
+
+                    enviar_ya = true;
+                }
+
+                // --------------------------------------------------------
+                // DESPLAZAMIENTO LATERAL
+                // --------------------------------------------------------
+
+                else
+                {
+                    nodos++;
+
+                    if (nodos >= NODOS_OBJETIVO_VIAJE)
+                    {
+                        Motor_Stop_All();
+
+                        nodo_mapa =
+                            (topico == TOPICO_1_IZQ) ? 4U : 5U;
+
+                        estado = EST_META_ALCANZADA;
+                    }
+
+                    enviar_ya = true;
+                }
+            }
+        }
+
+        // ================================================================
+        // 5. SEGURIDAD: ESTADOS DE PARADA
+        // ================================================================
+
+        if ((estado == EST_EMERGENCIA) ||
+            (estado == EST_DETENIDO) ||
+            (estado == EST_META_ALCANZADA))
+        {
+            Motor_Stop_All();
+        }
+
+        // ================================================================
+        // 6. TRANSMISION DE ESTADO BINARIO
+        // ================================================================
+
+        if (enviar_ya ||
+            ((tiempo_ms - t_tel) >= PERIODO_TELEMETRIA_MS))
+        {
+            t_tel = tiempo_ms;
+
+            LINK_SendStatus(
+                (uint8_t)estado,
+                nodos,
+                nodo_mapa,
+                (uint8_t)topico,
+                Hall_UltimoGauss(),
+                Hall_ImanPresente() ? 1U : 0U,
+                cmd_ok
+            );
+        }
+
+        // ================================================================
+        // 7. HEARTBEAT CADA 100 ms
+        // ================================================================
+
+        if ((tiempo_ms - t_heartbeat) >= PERIODO_HEARTBEAT_MS)
+        {
+            t_heartbeat = tiempo_ms;
+
+            LINK_SendHeartbeat(
+                tiempo_ms,
+                1U
+            );
+        }
+
+        // ================================================================
+        // 8. RETARDO DEL BUCLE
+        // ================================================================
+
+        __delay_ms(5);
+
+        tiempo_ms += 5UL;
+    }
+}
