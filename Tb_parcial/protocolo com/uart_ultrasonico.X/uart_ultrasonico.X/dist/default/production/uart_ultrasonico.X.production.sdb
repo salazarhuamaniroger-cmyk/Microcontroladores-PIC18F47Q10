@@ -3,8 +3,8 @@
 [d edition pro ]
 [d chip 18F47Q10 ]
 [d frameptr 4065 ]
-"339 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
-[e E13252 . `uc
+"340 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+[e E13256 . `uc
 EST_DETENIDO 0
 EST_AVANZANDO 1
 EST_PAUSA_DESVIO 2
@@ -13,8 +13,8 @@ EST_DESVIO_DER 4
 EST_META_ALCANZADA 5
 EST_EMERGENCIA 6
 ]
-"340
-[e E13261 . `uc
+"341
+[e E13265 . `uc
 TOPICO_NINGUNO 0
 TOPICO_1_IZQ 1
 TOPICO_2_DER 2
@@ -25,6 +25,12 @@ M_DI 0
 M_DD 1
 M_TI 2
 M_TD 3
+]
+"81 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hcsr04.c
+[e E13158 . `uc
+SENSOR_DERECHO 0
+SENSOR_DELANTERO 1
+SENSOR_IZQUIERDO 2
 ]
 "7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
 [v ___lldiv __lldiv `(ul  1 e 4 0 ]
@@ -122,11 +128,19 @@ M_TD 3
 [v _Hall_ImanPresente Hall_ImanPresente `(a  1 e 1 0 ]
 "85
 [v _Hall_ResetEstado Hall_ResetEstado `(v  1 e 1 0 ]
-"288 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+"23 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hcsr04.c
+[v _HCSR04_Init HCSR04_Init `(v  1 e 1 0 ]
+"81
+[v _HCSR04_LeerEcho HCSR04_LeerEcho `(uc  1 s 1 HCSR04_LeerEcho ]
+"103
+[v _HCSR04_Disparar HCSR04_Disparar `(v  1 s 1 HCSR04_Disparar ]
+"149
+[v _HCSR04_MedirDistancia HCSR04_MedirDistancia `(us  1 s 2 HCSR04_MedirDistancia ]
+"289 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
 [v _init_clock init_clock `(v  1 s 1 init_clock ]
-"300
+"301
 [v _sensores_alta_impedancia sensores_alta_impedancia `(v  1 s 1 sensores_alta_impedancia ]
-"333
+"334
 [v _main main `(v  1 e 1 0 ]
 "11 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\protocolo_com.c
 [v _PROTO_CRC16 PROTO_CRC16 `(us  1 e 2 0 ]
@@ -192,7 +206,7 @@ M_TD 3
 [v _SP2BRGL SP2BRGL `VEuc  1 e 1 @3734 ]
 "11548
 [v _SP2BRGH SP2BRGH `VEuc  1 e 1 @3735 ]
-[s S883 . 1 `uc 1 RX9D 1 0 :1:0 
+[s S887 . 1 `uc 1 RX9D 1 0 :1:0 
 `uc 1 OERR 1 0 :1:1 
 `uc 1 FERR 1 0 :1:2 
 `uc 1 ADDEN 1 0 :1:3 
@@ -202,9 +216,9 @@ M_TD 3
 `uc 1 SPEN 1 0 :1:7 
 ]
 "11608
-[u S892 . 1 `S883 1 . 1 0 ]
-[v _RC2STAbits RC2STAbits `VES892  1 e 1 @3736 ]
-[s S1106 . 1 `uc 1 TX9D 1 0 :1:0 
+[u S896 . 1 `S887 1 . 1 0 ]
+[v _RC2STAbits RC2STAbits `VES896  1 e 1 @3736 ]
+[s S1110 . 1 `uc 1 TX9D 1 0 :1:0 
 `uc 1 TRMT 1 0 :1:1 
 `uc 1 BRGH 1 0 :1:2 
 `uc 1 SENDB 1 0 :1:3 
@@ -214,9 +228,9 @@ M_TD 3
 `uc 1 CSRC 1 0 :1:7 
 ]
 "11730
-[u S1115 . 1 `S1106 1 . 1 0 ]
-[v _TX2STAbits TX2STAbits `VES1115  1 e 1 @3737 ]
-[s S1085 . 1 `uc 1 ABDEN 1 0 :1:0 
+[u S1119 . 1 `S1110 1 . 1 0 ]
+[v _TX2STAbits TX2STAbits `VES1119  1 e 1 @3737 ]
+[s S1089 . 1 `uc 1 ABDEN 1 0 :1:0 
 `uc 1 WUE 1 0 :1:1 
 `uc 1 . 1 0 :1:2 
 `uc 1 BRG16 1 0 :1:3 
@@ -226,16 +240,16 @@ M_TD 3
 `uc 1 ABDOVF 1 0 :1:7 
 ]
 "11856
-[u S1094 . 1 `S1085 1 . 1 0 ]
-[v _BAUD2CONbits BAUD2CONbits `VES1094  1 e 1 @3738 ]
+[u S1098 . 1 `S1089 1 . 1 0 ]
+[v _BAUD2CONbits BAUD2CONbits `VES1098  1 e 1 @3738 ]
 "11980
 [v _PPSLOCK PPSLOCK `VEuc  1 e 1 @3739 ]
-[s S501 . 1 `uc 1 PPSLOCKED 1 0 :1:0 
+[s S505 . 1 `uc 1 PPSLOCKED 1 0 :1:0 
 ]
 "11990
-[u S503 . 1 `S501 1 . 1 0 ]
-[v _PPSLOCKbits PPSLOCKbits `VES503  1 e 1 @3739 ]
-[s S973 . 1 `uc 1 INT0IE 1 0 :1:0 
+[u S507 . 1 `S505 1 . 1 0 ]
+[v _PPSLOCKbits PPSLOCKbits `VES507  1 e 1 @3739 ]
+[s S977 . 1 `uc 1 INT0IE 1 0 :1:0 
 `uc 1 INT1IE 1 0 :1:1 
 `uc 1 INT2IE 1 0 :1:2 
 `uc 1 . 1 0 :1:3 
@@ -243,9 +257,9 @@ M_TD 3
 `uc 1 TMR0IE 1 0 :1:5 
 ]
 "15214
-[u S980 . 1 `S973 1 . 1 0 ]
-[v _PIE0bits PIE0bits `VES980  1 e 1 @3773 ]
-[s S904 . 1 `uc 1 SSPIE 1 0 :1:0 
+[u S984 . 1 `S977 1 . 1 0 ]
+[v _PIE0bits PIE0bits `VES984  1 e 1 @3773 ]
+[s S908 . 1 `uc 1 SSPIE 1 0 :1:0 
 `uc 1 BCLIE 1 0 :1:1 
 `uc 1 SSP2IE 1 0 :1:2 
 `uc 1 BCL2IE 1 0 :1:3 
@@ -255,15 +269,15 @@ M_TD 3
 `uc 1 RC2IE 1 0 :1:7 
 ]
 "15346
-[s S913 . 1 `uc 1 SSP1IE 1 0 :1:0 
+[s S917 . 1 `uc 1 SSP1IE 1 0 :1:0 
 `uc 1 BCL1IE 1 0 :1:1 
 `uc 1 . 1 0 :2:2 
 `uc 1 TX1IE 1 0 :1:4 
 `uc 1 RC1IE 1 0 :1:5 
 ]
-[u S919 . 1 `S904 1 . 1 0 `S913 1 . 1 0 ]
-[v _PIE3bits PIE3bits `VES919  1 e 1 @3776 ]
-[s S990 . 1 `uc 1 INT0IF 1 0 :1:0 
+[u S923 . 1 `S908 1 . 1 0 `S917 1 . 1 0 ]
+[v _PIE3bits PIE3bits `VES923  1 e 1 @3776 ]
+[s S994 . 1 `uc 1 INT0IF 1 0 :1:0 
 `uc 1 INT1IF 1 0 :1:1 
 `uc 1 INT2IF 1 0 :1:2 
 `uc 1 . 1 0 :1:3 
@@ -271,9 +285,9 @@ M_TD 3
 `uc 1 TMR0IF 1 0 :1:5 
 ]
 "15631
-[u S997 . 1 `S990 1 . 1 0 ]
-[v _PIR0bits PIR0bits `VES997  1 e 1 @3781 ]
-[s S938 . 1 `uc 1 SSPIF 1 0 :1:0 
+[u S1001 . 1 `S994 1 . 1 0 ]
+[v _PIR0bits PIR0bits `VES1001  1 e 1 @3781 ]
+[s S942 . 1 `uc 1 SSPIF 1 0 :1:0 
 `uc 1 BCLIF 1 0 :1:1 
 `uc 1 SSP2IF 1 0 :1:2 
 `uc 1 BCL2IF 1 0 :1:3 
@@ -283,15 +297,15 @@ M_TD 3
 `uc 1 RC2IF 1 0 :1:7 
 ]
 "15763
-[s S947 . 1 `uc 1 SSP1IF 1 0 :1:0 
+[s S951 . 1 `uc 1 SSP1IF 1 0 :1:0 
 `uc 1 BCL1IF 1 0 :1:1 
 `uc 1 . 1 0 :2:2 
 `uc 1 TX1IF 1 0 :1:4 
 `uc 1 RC1IF 1 0 :1:5 
 ]
-[u S953 . 1 `S938 1 . 1 0 `S947 1 . 1 0 ]
-[v _PIR3bits PIR3bits `VES953  1 e 1 @3784 ]
-[s S519 . 1 `uc 1 TMR1IF 1 0 :1:0 
+[u S957 . 1 `S942 1 . 1 0 `S951 1 . 1 0 ]
+[v _PIR3bits PIR3bits `VES957  1 e 1 @3784 ]
+[s S523 . 1 `uc 1 TMR1IF 1 0 :1:0 
 `uc 1 TMR2IF 1 0 :1:1 
 `uc 1 TMR3IF 1 0 :1:2 
 `uc 1 TMR4IF 1 0 :1:3 
@@ -299,8 +313,8 @@ M_TD 3
 `uc 1 TMR6IF 1 0 :1:5 
 ]
 "15843
-[u S526 . 1 `S519 1 . 1 0 ]
-[v _PIR4bits PIR4bits `VES526  1 e 1 @3785 ]
+[u S530 . 1 `S523 1 . 1 0 ]
+[v _PIR4bits PIR4bits `VES530  1 e 1 @3785 ]
 "16611
 [v _OSCCON1 OSCCON1 `VEuc  1 e 1 @3795 ]
 [s S26 . 1 `uc 1 PLLR 1 0 :1:0 
@@ -327,7 +341,7 @@ M_TD 3
 [v _RD0PPS RD0PPS `VEuc  1 e 1 @3834 ]
 "18673
 [v _RD2PPS RD2PPS `VEuc  1 e 1 @3836 ]
-[s S329 . 1 `uc 1 ANSELA0 1 0 :1:0 
+[s S333 . 1 `uc 1 ANSELA0 1 0 :1:0 
 `uc 1 ANSELA1 1 0 :1:1 
 `uc 1 ANSELA2 1 0 :1:2 
 `uc 1 ANSELA3 1 0 :1:3 
@@ -337,9 +351,9 @@ M_TD 3
 `uc 1 ANSELA7 1 0 :1:7 
 ]
 "19520
-[u S338 . 1 `S329 1 . 1 0 ]
-[v _ANSELAbits ANSELAbits `VES338  1 e 1 @3852 ]
-[s S350 . 1 `uc 1 ANSELB0 1 0 :1:0 
+[u S342 . 1 `S333 1 . 1 0 ]
+[v _ANSELAbits ANSELAbits `VES342  1 e 1 @3852 ]
+[s S354 . 1 `uc 1 ANSELB0 1 0 :1:0 
 `uc 1 ANSELB1 1 0 :1:1 
 `uc 1 ANSELB2 1 0 :1:2 
 `uc 1 ANSELB3 1 0 :1:3 
@@ -349,9 +363,9 @@ M_TD 3
 `uc 1 ANSELB7 1 0 :1:7 
 ]
 "20016
-[u S359 . 1 `S350 1 . 1 0 ]
-[v _ANSELBbits ANSELBbits `VES359  1 e 1 @3860 ]
-[s S397 . 1 `uc 1 ANSELC0 1 0 :1:0 
+[u S363 . 1 `S354 1 . 1 0 ]
+[v _ANSELBbits ANSELBbits `VES363  1 e 1 @3860 ]
+[s S401 . 1 `uc 1 ANSELC0 1 0 :1:0 
 `uc 1 ANSELC1 1 0 :1:1 
 `uc 1 ANSELC2 1 0 :1:2 
 `uc 1 ANSELC3 1 0 :1:3 
@@ -361,9 +375,9 @@ M_TD 3
 `uc 1 ANSELC7 1 0 :1:7 
 ]
 "20512
-[u S406 . 1 `S397 1 . 1 0 ]
-[v _ANSELCbits ANSELCbits `VES406  1 e 1 @3868 ]
-[s S1023 . 1 `uc 1 INLVLD0 1 0 :1:0 
+[u S410 . 1 `S401 1 . 1 0 ]
+[v _ANSELCbits ANSELCbits `VES410  1 e 1 @3868 ]
+[s S1027 . 1 `uc 1 INLVLD0 1 0 :1:0 
 `uc 1 INLVLD1 1 0 :1:1 
 `uc 1 INLVLD2 1 0 :1:2 
 `uc 1 INLVLD3 1 0 :1:3 
@@ -373,9 +387,9 @@ M_TD 3
 `uc 1 INLVLD7 1 0 :1:7 
 ]
 "20574
-[u S1032 . 1 `S1023 1 . 1 0 ]
-[v _INLVLDbits INLVLDbits `VES1032  1 e 1 @3869 ]
-[s S418 . 1 `uc 1 ANSELD0 1 0 :1:0 
+[u S1036 . 1 `S1027 1 . 1 0 ]
+[v _INLVLDbits INLVLDbits `VES1036  1 e 1 @3869 ]
+[s S422 . 1 `uc 1 ANSELD0 1 0 :1:0 
 `uc 1 ANSELD1 1 0 :1:1 
 `uc 1 ANSELD2 1 0 :1:2 
 `uc 1 ANSELD3 1 0 :1:3 
@@ -385,8 +399,15 @@ M_TD 3
 `uc 1 ANSELD7 1 0 :1:7 
 ]
 "20822
-[u S427 . 1 `S418 1 . 1 0 ]
-[v _ANSELDbits ANSELDbits `VES427  1 e 1 @3873 ]
+[u S431 . 1 `S422 1 . 1 0 ]
+[v _ANSELDbits ANSELDbits `VES431  1 e 1 @3873 ]
+[s S1430 . 1 `uc 1 ANSELE0 1 0 :1:0 
+`uc 1 ANSELE1 1 0 :1:1 
+`uc 1 ANSELE2 1 0 :1:2 
+]
+"21082
+[u S1434 . 1 `S1430 1 . 1 0 ]
+[v _ANSELEbits ANSELEbits `VES1434  1 e 1 @3881 ]
 "24426
 [v _ADREF ADREF `VEuc  1 e 1 @3923 ]
 "24467
@@ -401,7 +422,7 @@ M_TD 3
 [v _ADPCH ADPCH `VEuc  1 e 1 @3930 ]
 "24904
 [v _ADCON0 ADCON0 `VEuc  1 e 1 @3931 ]
-[s S678 . 1 `uc 1 ADGO 1 0 :1:0 
+[s S682 . 1 `uc 1 ADGO 1 0 :1:0 
 `uc 1 . 1 0 :1:1 
 `uc 1 ADFM 1 0 :1:2 
 `uc 1 . 1 0 :1:3 
@@ -411,28 +432,28 @@ M_TD 3
 `uc 1 ADON 1 0 :1:7 
 ]
 "24939
-[s S687 . 1 `uc 1 GO 1 0 :1:0 
+[s S691 . 1 `uc 1 GO 1 0 :1:0 
 `uc 1 . 1 0 :1:1 
 `uc 1 ADFM0 1 0 :1:2 
 ]
-[s S691 . 1 `uc 1 DONE 1 0 :1:0 
+[s S695 . 1 `uc 1 DONE 1 0 :1:0 
 ]
-[s S693 . 1 `uc 1 GO_NOT_DONE 1 0 :1:0 
+[s S697 . 1 `uc 1 GO_NOT_DONE 1 0 :1:0 
 ]
-[s S695 . 1 `uc 1 GO_nDONE 1 0 :1:0 
+[s S699 . 1 `uc 1 GO_nDONE 1 0 :1:0 
 ]
-[s S697 . 1 `uc 1 . 1 0 :7:0 
+[s S701 . 1 `uc 1 . 1 0 :7:0 
 `uc 1 ADCAL 1 0 :1:7 
 ]
-[u S700 . 1 `S678 1 . 1 0 `S687 1 . 1 0 `S691 1 . 1 0 `S693 1 . 1 0 `S695 1 . 1 0 `S697 1 . 1 0 ]
-[v _ADCON0bits ADCON0bits `VES700  1 e 1 @3931 ]
+[u S704 . 1 `S682 1 . 1 0 `S691 1 . 1 0 `S695 1 . 1 0 `S697 1 . 1 0 `S699 1 . 1 0 `S701 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES704  1 e 1 @3931 ]
 "25153
 [v _ADRESL ADRESL `VEuc  1 e 1 @3934 ]
 "25223
 [v _ADRESH ADRESH `VEuc  1 e 1 @3935 ]
 "27474
 [v _LATA LATA `VEuc  1 e 1 @3970 ]
-[s S538 . 1 `uc 1 LATA0 1 0 :1:0 
+[s S542 . 1 `uc 1 LATA0 1 0 :1:0 
 `uc 1 LATA1 1 0 :1:1 
 `uc 1 LATA2 1 0 :1:2 
 `uc 1 LATA3 1 0 :1:3 
@@ -442,11 +463,11 @@ M_TD 3
 `uc 1 LATA7 1 0 :1:7 
 ]
 "27491
-[u S547 . 1 `S538 1 . 1 0 ]
-[v _LATAbits LATAbits `VES547  1 e 1 @3970 ]
+[u S551 . 1 `S542 1 . 1 0 ]
+[v _LATAbits LATAbits `VES551  1 e 1 @3970 ]
 "27536
 [v _LATB LATB `VEuc  1 e 1 @3971 ]
-[s S559 . 1 `uc 1 LATB0 1 0 :1:0 
+[s S563 . 1 `uc 1 LATB0 1 0 :1:0 
 `uc 1 LATB1 1 0 :1:1 
 `uc 1 LATB2 1 0 :1:2 
 `uc 1 LATB3 1 0 :1:3 
@@ -456,8 +477,27 @@ M_TD 3
 `uc 1 LATB7 1 0 :1:7 
 ]
 "27553
-[u S568 . 1 `S559 1 . 1 0 ]
-[v _LATBbits LATBbits `VES568  1 e 1 @3971 ]
+[u S572 . 1 `S563 1 . 1 0 ]
+[v _LATBbits LATBbits `VES572  1 e 1 @3971 ]
+[s S1500 . 1 `uc 1 LATD0 1 0 :1:0 
+`uc 1 LATD1 1 0 :1:1 
+`uc 1 LATD2 1 0 :1:2 
+`uc 1 LATD3 1 0 :1:3 
+`uc 1 LATD4 1 0 :1:4 
+`uc 1 LATD5 1 0 :1:5 
+`uc 1 LATD6 1 0 :1:6 
+`uc 1 LATD7 1 0 :1:7 
+]
+"27677
+[u S1509 . 1 `S1500 1 . 1 0 ]
+[v _LATDbits LATDbits `VES1509  1 e 1 @3973 ]
+[s S1441 . 1 `uc 1 LATE0 1 0 :1:0 
+`uc 1 LATE1 1 0 :1:1 
+`uc 1 LATE2 1 0 :1:2 
+]
+"27734
+[u S1445 . 1 `S1441 1 . 1 0 ]
+[v _LATEbits LATEbits `VES1445  1 e 1 @3974 ]
 [s S47 . 1 `uc 1 TRISA0 1 0 :1:0 
 `uc 1 TRISA1 1 0 :1:1 
 `uc 1 TRISA2 1 0 :1:2 
@@ -513,6 +553,30 @@ M_TD 3
 "28259
 [u S135 . 1 `S131 1 . 1 0 ]
 [v _TRISEbits TRISEbits `VES135  1 e 1 @3979 ]
+[s S1525 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 RC3 1 0 :1:3 
+`uc 1 RC4 1 0 :1:4 
+`uc 1 RC5 1 0 :1:5 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+"28445
+[u S1534 . 1 `S1525 1 . 1 0 ]
+[v _PORTCbits PORTCbits `VES1534  1 e 1 @3982 ]
+[s S1546 . 1 `uc 1 RD0 1 0 :1:0 
+`uc 1 RD1 1 0 :1:1 
+`uc 1 RD2 1 0 :1:2 
+`uc 1 RD3 1 0 :1:3 
+`uc 1 RD4 1 0 :1:4 
+`uc 1 RD5 1 0 :1:5 
+`uc 1 RD6 1 0 :1:6 
+`uc 1 RD7 1 0 :1:7 
+]
+"28507
+[u S1555 . 1 `S1546 1 . 1 0 ]
+[v _PORTDbits PORTDbits `VES1555  1 e 1 @3983 ]
 "30464
 [v _PWM4DCL PWM4DCL `VEuc  1 e 1 @3999 ]
 "30530
@@ -541,6 +605,44 @@ M_TD 3
 [v _T2CON T2CON `VEuc  1 e 1 @4028 ]
 "33135
 [v _T2CLKCON T2CLKCON `VEuc  1 e 1 @4030 ]
+"35719
+[v _TMR1 TMR1 `VEus  1 e 2 @4044 ]
+[s S1365 . 1 `uc 1 ON 1 0 :1:0 
+`uc 1 RD16 1 0 :1:1 
+`uc 1 NOT_SYNC 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 CKPS 1 0 :2:4 
+]
+"36008
+[s S1371 . 1 `uc 1 TMR1ON 1 0 :1:0 
+`uc 1 T1RD16 1 0 :1:1 
+`uc 1 NOT_T1SYNC 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 T1CKPS0 1 0 :1:4 
+`uc 1 T1CKPS1 1 0 :1:5 
+]
+"36008
+[s S1378 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nSYNC 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 CKPS0 1 0 :1:4 
+`uc 1 CKPS1 1 0 :1:5 
+]
+"36008
+[s S1384 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 RD161 1 0 :1:1 
+]
+"36008
+[s S1387 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nT1SYNC 1 0 :1:2 
+]
+"36008
+[u S1390 . 1 `S1365 1 . 1 0 `S1371 1 . 1 0 `S1378 1 . 1 0 `S1384 1 . 1 0 `S1387 1 . 1 0 ]
+"36008
+"36008
+[v _T1CONbits T1CONbits `VES1390  1 e 1 @4046 ]
+"36645
+[v _TMR1CLK TMR1CLK `VEuc  1 e 1 @4049 ]
 "36886
 [v _TMR0L TMR0L `VEuc  1 e 1 @4050 ]
 "37024
@@ -549,7 +651,7 @@ M_TD 3
 [v _T0CON0 T0CON0 `VEuc  1 e 1 @4052 ]
 "37343
 [v _T0CON1 T0CON1 `VEuc  1 e 1 @4053 ]
-[s S463 . 1 `uc 1 INT0EDG 1 0 :1:0 
+[s S467 . 1 `uc 1 INT0EDG 1 0 :1:0 
 `uc 1 INT1EDG 1 0 :1:1 
 `uc 1 INT2EDG 1 0 :1:2 
 `uc 1 . 1 0 :2:3 
@@ -558,20 +660,20 @@ M_TD 3
 `uc 1 GIE_GIEH 1 0 :1:7 
 ]
 "38228
-[s S471 . 1 `uc 1 . 1 0 :6:0 
+[s S475 . 1 `uc 1 . 1 0 :6:0 
 `uc 1 PEIE 1 0 :1:6 
 `uc 1 GIE 1 0 :1:7 
 ]
 "38228
-[s S475 . 1 `uc 1 . 1 0 :6:0 
+[s S479 . 1 `uc 1 . 1 0 :6:0 
 `uc 1 GIEL 1 0 :1:6 
 `uc 1 GIEH 1 0 :1:7 
 ]
 "38228
-[u S479 . 1 `S463 1 . 1 0 `S471 1 . 1 0 `S475 1 . 1 0 ]
+[u S483 . 1 `S467 1 . 1 0 `S475 1 . 1 0 `S479 1 . 1 0 ]
 "38228
 "38228
-[v _INTCONbits INTCONbits `VES479  1 e 1 @4082 ]
+[v _INTCONbits INTCONbits `VES483  1 e 1 @4082 ]
 "25 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\enlace_pic.c
 [v _tx_sequence tx_sequence `us  1 s 2 tx_sequence ]
 "26
@@ -580,11 +682,11 @@ M_TD 3
 [v _have_last_rx_sequence have_last_rx_sequence `a  1 s 1 have_last_rx_sequence ]
 "29
 [v _tx_buffer tx_buffer `[73]uc  1 s 73 tx_buffer ]
-[s S797 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+[s S801 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
 "31
-[v _rx_frame rx_frame `S797  1 s 69 rx_frame ]
+[v _rx_frame rx_frame `S801  1 s 69 rx_frame ]
 "32
-[v _tx_frame tx_frame `S797  1 s 69 tx_frame ]
+[v _tx_frame tx_frame `S801  1 s 69 tx_frame ]
 "8 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hall.c
 [v _g_ultimo_gauss g_ultimo_gauss `s  1 s 2 g_ultimo_gauss ]
 "9
@@ -595,13 +697,13 @@ M_TD 3
 [v _rx_length rx_length `us  1 s 2 rx_length ]
 "6
 [v _rx_discard rx_discard `a  1 s 1 rx_discard ]
-[s S785 . 8 `us 1 frames_ok 2 0 `us 1 crc_errors 2 2 `us 1 format_errors 2 4 `us 1 overflow_errors 2 6 ]
+[s S789 . 8 `us 1 frames_ok 2 0 `us 1 crc_errors 2 2 `us 1 format_errors 2 4 `us 1 overflow_errors 2 6 ]
 "8
-[v _proto_stats proto_stats `S785  1 s 8 proto_stats ]
+[v _proto_stats proto_stats `S789  1 s 8 proto_stats ]
 "4 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\tiempo.c
 [v _contador_ms contador_ms `VEul  1 s 4 contador_ms ]
 "30 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
-[v _rx_buffer@uart2_com$F1139 rx_buffer `VE[64]uc  1 s 64 rx_buffer ]
+[v _rx_buffer@uart2_com$F1143 rx_buffer `VE[64]uc  1 s 64 rx_buffer ]
 "32
 [v _rx_head rx_head `VEuc  1 s 1 rx_head ]
 "33
@@ -614,58 +716,58 @@ M_TD 3
 [v _rx_buffer_overflows rx_buffer_overflows `VEus  1 s 2 rx_buffer_overflows ]
 "39
 [v _rx_received_bytes rx_received_bytes `VEus  1 s 2 rx_received_bytes ]
-"333 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
+"334 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\main.c
 [v _main main `(v  1 e 1 0 ]
 {
-"415
-[v main@cmd_normal cmd_normal `uc  1 a 1 113 ]
-"409
-[v main@enviar_ya enviar_ya `a  1 a 1 109 ]
-"417
-[v main@comando_nuevo comando_nuevo `a  1 a 1 107 ]
 "419
+[v main@cmd_normal cmd_normal `uc  1 a 1 113 ]
+"413
+[v main@enviar_ya enviar_ya `a  1 a 1 109 ]
+"421
+[v main@comando_nuevo comando_nuevo `a  1 a 1 107 ]
+"423
 [v main@estop_recibido estop_recibido `a  1 a 1 105 ]
-"594
+"598
 [v main@en_movimiento en_movimiento `a  1 a 1 97 ]
-"592
+"596
 [v main@nuevo_iman nuevo_iman `a  1 a 1 96 ]
-"353
+"354
 [v main@tiempo_ms tiempo_ms `ul  1 a 4 115 ]
-"355
-[v main@t_iman t_iman `ul  1 a 4 100 ]
-"360
-[v main@t_heartbeat t_heartbeat `ul  1 a 4 92 ]
-"359
-[v main@t_tel t_tel `ul  1 a 4 88 ]
-"357
-[v main@t_cmd t_cmd `ul  1 a 4 84 ]
 "356
+[v main@t_iman t_iman `ul  1 a 4 100 ]
+"361
+[v main@t_heartbeat t_heartbeat `ul  1 a 4 92 ]
+"360
+[v main@t_tel t_tel `ul  1 a 4 88 ]
+"358
+[v main@t_cmd t_cmd `ul  1 a 4 84 ]
+"357
 [v main@t_pausa t_pausa `ul  1 a 4 80 ]
-"339
-[v main@estado estado `E13252  1 a 1 119 ]
-"342
-[v main@nodos nodos `uc  1 a 1 114 ]
 "340
-[v main@topico topico `E13261  1 a 1 112 ]
+[v main@estado estado `E13256  1 a 1 119 ]
 "343
-[v main@nodo_mapa nodo_mapa `uc  1 a 1 111 ]
+[v main@nodos nodos `uc  1 a 1 114 ]
+"341
+[v main@topico topico `E13265  1 a 1 112 ]
 "344
+[v main@nodo_mapa nodo_mapa `uc  1 a 1 111 ]
+"345
 [v main@cmd_ok cmd_ok `uc  1 a 1 110 ]
-"346
-[v main@deb_activo deb_activo `a  1 a 1 108 ]
 "347
+[v main@deb_activo deb_activo `a  1 a 1 108 ]
+"348
 [v main@cmd_lock cmd_lock `a  1 a 1 104 ]
-"706
+"710
 } 0
-"300
+"301
 [v _sensores_alta_impedancia sensores_alta_impedancia `(v  1 s 1 sensores_alta_impedancia ]
 {
-"327
+"328
 } 0
-"288
+"289
 [v _init_clock init_clock `(v  1 s 1 init_clock ]
 {
-"294
+"295
 } 0
 "138 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
 [v _UART2C_Init UART2C_Init `(v  1 e 1 0 ]
@@ -815,17 +917,17 @@ M_TD 3
 "8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
 [v ___flmul __flmul `(d  1 e 4 0 ]
 {
-[s S1812 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+[s S2070 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
 "13
-[s S1817 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
-[u S1820 . 4 `l 1 i 4 0 `d 1 f 4 0 `S1812 1 fAsBytes 4 0 `S1817 1 fAsWords 4 0 ]
-[v ___flmul@prod prod `S1820  1 a 4 38 ]
+[s S2075 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S2078 . 4 `l 1 i 4 0 `d 1 f 4 0 `S2070 1 fAsBytes 4 0 `S2075 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S2078  1 a 4 38 ]
 "12
 [v ___flmul@grs grs `ul  1 a 4 32 ]
-[s S1888 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+[s S2146 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
 "14
-[u S1891 . 2 `s 1 i 2 0 `us 1 n 2 0 `S1888 1 nAsBytes 2 0 ]
-[v ___flmul@temp temp `S1891  1 a 2 42 ]
+[u S2149 . 2 `s 1 i 2 0 `us 1 n 2 0 `S2146 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S2149  1 a 2 42 ]
 "10
 [v ___flmul@bexp bexp `uc  1 a 1 37 ]
 "11
@@ -941,8 +1043,8 @@ M_TD 3
 [v PROTO_PushByte@decoded_length decoded_length `us  1 a 2 73 ]
 "257
 [v PROTO_PushByte@data data `uc  1 p 1 wreg ]
-[s S797 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
-[v PROTO_PushByte@received_frame received_frame `*.39S797  1 p 2 31 ]
+[s S801 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+[v PROTO_PushByte@received_frame received_frame `*.39S801  1 p 2 31 ]
 "260
 [v PROTO_PushByte@data data `uc  1 p 1 72 ]
 "314
@@ -962,9 +1064,9 @@ M_TD 3
 [v PROTO_ValidateRaw@raw raw `*.30Cuc  1 p 1 16 ]
 "194
 [v PROTO_ValidateRaw@raw_length raw_length `us  1 p 2 17 ]
-[s S797 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+[s S801 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
 "195
-[v PROTO_ValidateRaw@frame frame `*.39S797  1 p 2 19 ]
+[v PROTO_ValidateRaw@frame frame `*.39S801  1 p 2 19 ]
 "254
 } 0
 "87
@@ -1006,9 +1108,9 @@ M_TD 3
 {
 "54
 [v LINK_SendFrame@encoded_length encoded_length `us  1 a 2 32 ]
-[s S797 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+[s S801 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
 "52
-[v LINK_SendFrame@frame frame `*.39S797  1 p 2 30 ]
+[v LINK_SendFrame@frame frame `*.39S801  1 p 2 30 ]
 "68
 } 0
 "294 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
@@ -1033,9 +1135,9 @@ M_TD 3
 [v PROTO_EncodeFrame@raw_length raw_length `us  1 a 2 74 ]
 "149
 [v PROTO_EncodeFrame@crc crc `us  1 a 2 71 ]
-[s S797 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
+[s S801 . 69 `uc 1 version 1 0 `uc 1 type 1 1 `us 1 sequence 2 2 `uc 1 length 1 4 `[64]uc 1 payload 64 5 ]
 "142
-[v PROTO_EncodeFrame@frame frame `*.39CS797  1 p 2 20 ]
+[v PROTO_EncodeFrame@frame frame `*.39CS801  1 p 2 20 ]
 "143
 [v PROTO_EncodeFrame@output output `*.39uc  1 p 2 22 ]
 "144
@@ -1190,6 +1292,11 @@ M_TD 3
 [v _Hall_LeerADC Hall_LeerADC `(us  1 s 2 Hall_LeerADC ]
 {
 "23
+} 0
+"23 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\hcsr04.c
+[v _HCSR04_Init HCSR04_Init `(v  1 e 1 0 ]
+{
+"75
 } 0
 "67 D:\CURSOS MECA\Ciclo_5\Microcontroladores\Tb_parcial\protocolo com\uart_ultrasonico.X\uart_ultrasonico.X\uart2_com.c
 [v _UART2C_ISR UART2C_ISR `IIH(v  1 e 1 0 ]

@@ -72,14 +72,14 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28259: extern volatile TRISEbits_t TRISEbits __attribute__((address(0xF8B)));
 [v _TRISEbits `VS1224 ~T0 @X0 0 e@3979 ]
 [p mainexit ]
-"339 main.c
-[; ;main.c: 339:     estado_robot_t estado = EST_DETENIDO;
-[c E13252 0 1 2 3 4 5 6 .. ]
-[n E13252 . EST_DETENIDO EST_AVANZANDO EST_PAUSA_DESVIO EST_DESVIO_IZQ EST_DESVIO_DER EST_META_ALCANZADA EST_EMERGENCIA  ]
-"340
-[; ;main.c: 340:     topico_t topico = TOPICO_NINGUNO;
-[c E13261 0 1 2 .. ]
-[n E13261 . TOPICO_NINGUNO TOPICO_1_IZQ TOPICO_2_DER  ]
+"340 main.c
+[; ;main.c: 340:     estado_robot_t estado = EST_DETENIDO;
+[c E13256 0 1 2 3 4 5 6 .. ]
+[n E13256 . EST_DETENIDO EST_AVANZANDO EST_PAUSA_DESVIO EST_DESVIO_IZQ EST_DESVIO_DER EST_META_ALCANZADA EST_EMERGENCIA  ]
+"341
+[; ;main.c: 341:     topico_t topico = TOPICO_NINGUNO;
+[c E13265 0 1 2 .. ]
+[n E13265 . TOPICO_NINGUNO TOPICO_1_IZQ TOPICO_2_DER  ]
 "17 ./uart2_com.h
 [; ;./uart2_com.h: 17: void UART2C_Init(void);
 [v _UART2C_Init `(v ~T0 @X0 0 ef ]
@@ -95,6 +95,9 @@ Version 4.0 HI-TECH Software Intermediate Code
 "45 ./hall.h
 [; ;./hall.h: 45: void Hall_Init(void);
 [v _Hall_Init `(v ~T0 @X0 0 ef ]
+"8 ./hcsr04.h
+[; ;./hcsr04.h: 8: void HCSR04_Init(void);
+[v _HCSR04_Init `(v ~T0 @X0 0 ef ]
 "9 ./tiempo.h
 [; ;./tiempo.h: 9: void Tiempo_Init(void);
 [v _Tiempo_Init `(v ~T0 @X0 0 ef ]
@@ -1926,732 +1929,735 @@ Version 4.0 HI-TECH Software Intermediate Code
 "38635
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38635: __asm("TOSU equ 0FFFh");
 [; <" TOSU equ 0FFFh ;# ">
-"288 main.c
-[; ;main.c: 288: static void init_clock(void)
+"289 main.c
+[; ;main.c: 289: static void init_clock(void)
 [v _init_clock `(v ~T0 @X0 1 sf ]
-"289
-[; ;main.c: 289: {
+"290
+[; ;main.c: 290: {
 {
 [e :U _init_clock ]
 [f ]
-"290
-[; ;main.c: 290:     OSCCON1 = 0x60;
-[e = _OSCCON1 -> -> 96 `i `uc ]
 "291
-[; ;main.c: 291:     OSCFRQ = 0x02;
+[; ;main.c: 291:     OSCCON1 = 0x60;
+[e = _OSCCON1 -> -> 96 `i `uc ]
+"292
+[; ;main.c: 292:     OSCFRQ = 0x02;
 [e = _OSCFRQ -> -> 2 `i `uc ]
-"293
-[; ;main.c: 293:     while (!OSCSTATbits.HFOR);
+"294
+[; ;main.c: 294:     while (!OSCSTATbits.HFOR);
 [e $U 1800  ]
 [e :U 1801 ]
 [e :U 1800 ]
 [e $ ! != -> . . _OSCSTATbits 0 6 `i -> 0 `i 1801  ]
 [e :U 1802 ]
-"294
-[; ;main.c: 294: }
+"295
+[; ;main.c: 295: }
 [e :UE 1799 ]
 }
-"300
-[; ;main.c: 300: static void sensores_alta_impedancia(void)
-[v _sensores_alta_impedancia `(v ~T0 @X0 1 sf ]
 "301
-[; ;main.c: 301: {
+[; ;main.c: 301: static void sensores_alta_impedancia(void)
+[v _sensores_alta_impedancia `(v ~T0 @X0 1 sf ]
+"302
+[; ;main.c: 302: {
 {
 [e :U _sensores_alta_impedancia ]
 [f ]
-"302
-[; ;main.c: 302:     TRISAbits.TRISA0 = 1;
-[e = . . _TRISAbits 0 0 -> -> 1 `i `uc ]
 "303
-[; ;main.c: 303:     TRISAbits.TRISA3 = 1;
-[e = . . _TRISAbits 0 3 -> -> 1 `i `uc ]
+[; ;main.c: 303:     TRISAbits.TRISA0 = 1;
+[e = . . _TRISAbits 0 0 -> -> 1 `i `uc ]
 "304
-[; ;main.c: 304:     TRISAbits.TRISA7 = 1;
+[; ;main.c: 304:     TRISAbits.TRISA3 = 1;
+[e = . . _TRISAbits 0 3 -> -> 1 `i `uc ]
+"305
+[; ;main.c: 305:     TRISAbits.TRISA7 = 1;
 [e = . . _TRISAbits 0 7 -> -> 1 `i `uc ]
-"306
-[; ;main.c: 306:     TRISBbits.TRISB0 = 1;
-[e = . . _TRISBbits 0 0 -> -> 1 `i `uc ]
 "307
-[; ;main.c: 307:     TRISBbits.TRISB6 = 1;
-[e = . . _TRISBbits 0 6 -> -> 1 `i `uc ]
+[; ;main.c: 307:     TRISBbits.TRISB0 = 1;
+[e = . . _TRISBbits 0 0 -> -> 1 `i `uc ]
 "308
-[; ;main.c: 308:     TRISBbits.TRISB7 = 1;
+[; ;main.c: 308:     TRISBbits.TRISB6 = 1;
+[e = . . _TRISBbits 0 6 -> -> 1 `i `uc ]
+"309
+[; ;main.c: 309:     TRISBbits.TRISB7 = 1;
 [e = . . _TRISBbits 0 7 -> -> 1 `i `uc ]
-"310
-[; ;main.c: 310:     TRISCbits.TRISC0 = 1;
-[e = . . _TRISCbits 0 0 -> -> 1 `i `uc ]
 "311
-[; ;main.c: 311:     TRISCbits.TRISC2 = 1;
-[e = . . _TRISCbits 0 2 -> -> 1 `i `uc ]
+[; ;main.c: 311:     TRISCbits.TRISC0 = 1;
+[e = . . _TRISCbits 0 0 -> -> 1 `i `uc ]
 "312
-[; ;main.c: 312:     TRISCbits.TRISC3 = 1;
-[e = . . _TRISCbits 0 3 -> -> 1 `i `uc ]
+[; ;main.c: 312:     TRISCbits.TRISC2 = 1;
+[e = . . _TRISCbits 0 2 -> -> 1 `i `uc ]
 "313
-[; ;main.c: 313:     TRISCbits.TRISC4 = 1;
-[e = . . _TRISCbits 0 4 -> -> 1 `i `uc ]
+[; ;main.c: 313:     TRISCbits.TRISC3 = 1;
+[e = . . _TRISCbits 0 3 -> -> 1 `i `uc ]
 "314
-[; ;main.c: 314:     TRISCbits.TRISC5 = 1;
-[e = . . _TRISCbits 0 5 -> -> 1 `i `uc ]
+[; ;main.c: 314:     TRISCbits.TRISC4 = 1;
+[e = . . _TRISCbits 0 4 -> -> 1 `i `uc ]
 "315
-[; ;main.c: 315:     TRISCbits.TRISC6 = 1;
-[e = . . _TRISCbits 0 6 -> -> 1 `i `uc ]
+[; ;main.c: 315:     TRISCbits.TRISC5 = 1;
+[e = . . _TRISCbits 0 5 -> -> 1 `i `uc ]
 "316
-[; ;main.c: 316:     TRISCbits.TRISC7 = 1;
+[; ;main.c: 316:     TRISCbits.TRISC6 = 1;
+[e = . . _TRISCbits 0 6 -> -> 1 `i `uc ]
+"317
+[; ;main.c: 317:     TRISCbits.TRISC7 = 1;
 [e = . . _TRISCbits 0 7 -> -> 1 `i `uc ]
-"318
-[; ;main.c: 318:     TRISDbits.TRISD3 = 1;
-[e = . . _TRISDbits 0 3 -> -> 1 `i `uc ]
 "319
-[; ;main.c: 319:     TRISDbits.TRISD4 = 1;
-[e = . . _TRISDbits 0 4 -> -> 1 `i `uc ]
+[; ;main.c: 319:     TRISDbits.TRISD3 = 1;
+[e = . . _TRISDbits 0 3 -> -> 1 `i `uc ]
 "320
-[; ;main.c: 320:     TRISDbits.TRISD5 = 1;
-[e = . . _TRISDbits 0 5 -> -> 1 `i `uc ]
+[; ;main.c: 320:     TRISDbits.TRISD4 = 1;
+[e = . . _TRISDbits 0 4 -> -> 1 `i `uc ]
 "321
-[; ;main.c: 321:     TRISDbits.TRISD6 = 1;
-[e = . . _TRISDbits 0 6 -> -> 1 `i `uc ]
+[; ;main.c: 321:     TRISDbits.TRISD5 = 1;
+[e = . . _TRISDbits 0 5 -> -> 1 `i `uc ]
 "322
-[; ;main.c: 322:     TRISDbits.TRISD7 = 1;
+[; ;main.c: 322:     TRISDbits.TRISD6 = 1;
+[e = . . _TRISDbits 0 6 -> -> 1 `i `uc ]
+"323
+[; ;main.c: 323:     TRISDbits.TRISD7 = 1;
 [e = . . _TRISDbits 0 7 -> -> 1 `i `uc ]
-"324
-[; ;main.c: 324:     TRISEbits.TRISE0 = 1;
-[e = . . _TRISEbits 0 0 -> -> 1 `i `uc ]
 "325
-[; ;main.c: 325:     TRISEbits.TRISE1 = 1;
-[e = . . _TRISEbits 0 1 -> -> 1 `i `uc ]
+[; ;main.c: 325:     TRISEbits.TRISE0 = 1;
+[e = . . _TRISEbits 0 0 -> -> 1 `i `uc ]
 "326
-[; ;main.c: 326:     TRISEbits.TRISE2 = 1;
-[e = . . _TRISEbits 0 2 -> -> 1 `i `uc ]
+[; ;main.c: 326:     TRISEbits.TRISE1 = 1;
+[e = . . _TRISEbits 0 1 -> -> 1 `i `uc ]
 "327
-[; ;main.c: 327: }
+[; ;main.c: 327:     TRISEbits.TRISE2 = 1;
+[e = . . _TRISEbits 0 2 -> -> 1 `i `uc ]
+"328
+[; ;main.c: 328: }
 [e :UE 1803 ]
 }
 [v $root$_main `(v ~T0 @X0 0 e ]
-"333
-[; ;main.c: 333: void main(void)
-[v _main `(v ~T0 @X0 1 ef ]
 "334
-[; ;main.c: 334: {
+[; ;main.c: 334: void main(void)
+[v _main `(v ~T0 @X0 1 ef ]
+"335
+[; ;main.c: 335: {
 {
 [e :U _main ]
 [f ]
-"339
-[; ;main.c: 339:     estado_robot_t estado = EST_DETENIDO;
-[v _estado `E13252 ~T0 @X0 1 a ]
-[e = _estado . `E13252 0 ]
 "340
-[; ;main.c: 340:     topico_t topico = TOPICO_NINGUNO;
-[v _topico `E13261 ~T0 @X0 1 a ]
-[e = _topico . `E13261 0 ]
-"342
-[; ;main.c: 342:     uint8_t nodos = 0U;
+[; ;main.c: 340:     estado_robot_t estado = EST_DETENIDO;
+[v _estado `E13256 ~T0 @X0 1 a ]
+[e = _estado . `E13256 0 ]
+"341
+[; ;main.c: 341:     topico_t topico = TOPICO_NINGUNO;
+[v _topico `E13265 ~T0 @X0 1 a ]
+[e = _topico . `E13265 0 ]
+"343
+[; ;main.c: 343:     uint8_t nodos = 0U;
 [v _nodos `uc ~T0 @X0 1 a ]
 [e = _nodos -> -> 0 `ui `uc ]
-"343
-[; ;main.c: 343:     uint8_t nodo_mapa = 0U;
+"344
+[; ;main.c: 344:     uint8_t nodo_mapa = 0U;
 [v _nodo_mapa `uc ~T0 @X0 1 a ]
 [e = _nodo_mapa -> -> 0 `ui `uc ]
-"344
-[; ;main.c: 344:     uint8_t cmd_ok = 0U;
+"345
+[; ;main.c: 345:     uint8_t cmd_ok = 0U;
 [v _cmd_ok `uc ~T0 @X0 1 a ]
 [e = _cmd_ok -> -> 0 `ui `uc ]
-"346
-[; ;main.c: 346:     _Bool deb_activo = 0;
+"347
+[; ;main.c: 347:     _Bool deb_activo = 0;
 [v _deb_activo `a ~T0 @X0 1 a ]
 [e = _deb_activo -> -> 0 `i `a ]
-"347
-[; ;main.c: 347:     _Bool cmd_lock = 0;
+"348
+[; ;main.c: 348:     _Bool cmd_lock = 0;
 [v _cmd_lock `a ~T0 @X0 1 a ]
 [e = _cmd_lock -> -> 0 `i `a ]
-"353
-[; ;main.c: 353:     uint32_t tiempo_ms = 0UL;
+"354
+[; ;main.c: 354:     uint32_t tiempo_ms = 0UL;
 [v _tiempo_ms `ul ~T0 @X0 1 a ]
 [e = _tiempo_ms -> 0 `ul ]
-"355
-[; ;main.c: 355:     uint32_t t_iman = 0UL;
+"356
+[; ;main.c: 356:     uint32_t t_iman = 0UL;
 [v _t_iman `ul ~T0 @X0 1 a ]
 [e = _t_iman -> 0 `ul ]
-"356
-[; ;main.c: 356:     uint32_t t_pausa = 0UL;
+"357
+[; ;main.c: 357:     uint32_t t_pausa = 0UL;
 [v _t_pausa `ul ~T0 @X0 1 a ]
 [e = _t_pausa -> 0 `ul ]
-"357
-[; ;main.c: 357:     uint32_t t_cmd = 0UL;
+"358
+[; ;main.c: 358:     uint32_t t_cmd = 0UL;
 [v _t_cmd `ul ~T0 @X0 1 a ]
 [e = _t_cmd -> 0 `ul ]
-"359
-[; ;main.c: 359:     uint32_t t_tel = 0UL;
+"360
+[; ;main.c: 360:     uint32_t t_tel = 0UL;
 [v _t_tel `ul ~T0 @X0 1 a ]
 [e = _t_tel -> 0 `ul ]
-"360
-[; ;main.c: 360:     uint32_t t_heartbeat = 0UL;
+"361
+[; ;main.c: 361:     uint32_t t_heartbeat = 0UL;
 [v _t_heartbeat `ul ~T0 @X0 1 a ]
 [e = _t_heartbeat -> 0 `ul ]
-"366
-[; ;main.c: 366:     init_clock();
+"367
+[; ;main.c: 367:     init_clock();
 [e ( _init_clock ..  ]
-"369
-[; ;main.c: 369:     UART2C_Init();
+"370
+[; ;main.c: 370:     UART2C_Init();
 [e ( _UART2C_Init ..  ]
-"372
-[; ;main.c: 372:     LINK_Init();
+"373
+[; ;main.c: 373:     LINK_Init();
 [e ( _LINK_Init ..  ]
-"375
-[; ;main.c: 375:     Motor_Init();
+"376
+[; ;main.c: 376:     Motor_Init();
 [e ( _Motor_Init ..  ]
-"377
-[; ;main.c: 377:     Motor_Stop_All();
+"378
+[; ;main.c: 378:     Motor_Stop_All();
 [e ( _Motor_Stop_All ..  ]
-"380
-[; ;main.c: 380:     sensores_alta_impedancia();
+"381
+[; ;main.c: 381:     sensores_alta_impedancia();
 [e ( _sensores_alta_impedancia ..  ]
-"383
-[; ;main.c: 383:     Hall_Init();
+"384
+[; ;main.c: 384:     Hall_Init();
 [e ( _Hall_Init ..  ]
-"385
-[; ;main.c: 385:     Tiempo_Init();
-[e ( _Tiempo_Init ..  ]
+"387
+[; ;main.c: 387:     HCSR04_Init();
+[e ( _HCSR04_Init ..  ]
 "389
-[; ;main.c: 389:     UART2C_EnableRxInterrupt();
+[; ;main.c: 389:     Tiempo_Init();
+[e ( _Tiempo_Init ..  ]
+"393
+[; ;main.c: 393:     UART2C_EnableRxInterrupt();
 [e ( _UART2C_EnableRxInterrupt ..  ]
-"392
-[; ;main.c: 392:     LINK_SendStatus(
+"396
+[; ;main.c: 396:     LINK_SendStatus(
 [e ( _LINK_SendStatus (4 , , , , , , -> _estado `uc _nodos _nodo_mapa -> _topico `uc ( _Hall_UltimoGauss ..  -> ? != -> ( _Hall_ImanPresente ..  `i -> 0 `i : -> 1 `ui -> 0 `ui `uc _cmd_ok ]
-"406
-[; ;main.c: 406:     while (1)
+"410
+[; ;main.c: 410:     while (1)
 [e :U 1806 ]
-"407
-[; ;main.c: 407:     {
+"411
+[; ;main.c: 411:     {
 {
-"408
-[; ;main.c: 408:         tiempo_ms = Tiempo_Millis();
+"412
+[; ;main.c: 412:         tiempo_ms = Tiempo_Millis();
 [e = _tiempo_ms ( _Tiempo_Millis ..  ]
-"409
-[; ;main.c: 409:         _Bool enviar_ya = 0;
+"413
+[; ;main.c: 413:         _Bool enviar_ya = 0;
 [v _enviar_ya `a ~T0 @X0 1 a ]
 [e = _enviar_ya -> -> 0 `i `a ]
-"415
-[; ;main.c: 415:         char cmd_normal = 0;
+"419
+[; ;main.c: 419:         char cmd_normal = 0;
 [v _cmd_normal `uc ~T0 @X0 1 a ]
 [e = _cmd_normal -> -> 0 `i `uc ]
-"417
-[; ;main.c: 417:         _Bool comando_nuevo = LINK_ReadCommand(&cmd_normal);
+"421
+[; ;main.c: 421:         _Bool comando_nuevo = LINK_ReadCommand(&cmd_normal);
 [v _comando_nuevo `a ~T0 @X0 1 a ]
 [e = _comando_nuevo ( _LINK_ReadCommand (1 &U _cmd_normal ]
-"419
-[; ;main.c: 419:         _Bool estop_recibido = 0;
+"423
+[; ;main.c: 423:         _Bool estop_recibido = 0;
 [v _estop_recibido `a ~T0 @X0 1 a ]
 [e = _estop_recibido -> -> 0 `i `a ]
-"421
-[; ;main.c: 421:         if (comando_nuevo)
-[e $ ! != -> _comando_nuevo `i -> 0 `i 1808  ]
-"422
-[; ;main.c: 422:         {
-{
-"423
-[; ;main.c: 423:             if (cmd_normal == 'E')
-[e $ ! == -> _cmd_normal `ui -> 69 `ui 1809  ]
-"424
-[; ;main.c: 424:             {
-{
 "425
-[; ;main.c: 425:                 Motor_Stop_All();
-[e ( _Motor_Stop_All ..  ]
+[; ;main.c: 425:         if (comando_nuevo)
+[e $ ! != -> _comando_nuevo `i -> 0 `i 1808  ]
+"426
+[; ;main.c: 426:         {
+{
 "427
-[; ;main.c: 427:                 estop_recibido = 1;
-[e = _estop_recibido -> -> 1 `i `a ]
+[; ;main.c: 427:             if (cmd_normal == 'E')
+[e $ ! == -> _cmd_normal `ui -> 69 `ui 1809  ]
 "428
-[; ;main.c: 428:             }
+[; ;main.c: 428:             {
+{
+"429
+[; ;main.c: 429:                 Motor_Stop_All();
+[e ( _Motor_Stop_All ..  ]
+"431
+[; ;main.c: 431:                 estop_recibido = 1;
+[e = _estop_recibido -> -> 1 `i `a ]
+"432
+[; ;main.c: 432:             }
 }
 [e :U 1809 ]
-"429
-[; ;main.c: 429:         }
+"433
+[; ;main.c: 433:         }
 }
 [e :U 1808 ]
-"435
-[; ;main.c: 435:         if (estop_recibido)
-[e $ ! != -> _estop_recibido `i -> 0 `i 1810  ]
-"436
-[; ;main.c: 436:         {
-{
-"437
-[; ;main.c: 437:             Motor_Stop_All();
-[e ( _Motor_Stop_All ..  ]
 "439
-[; ;main.c: 439:             estado = EST_EMERGENCIA;
-[e = _estado . `E13252 6 ]
+[; ;main.c: 439:         if (estop_recibido)
+[e $ ! != -> _estop_recibido `i -> 0 `i 1810  ]
+"440
+[; ;main.c: 440:         {
+{
 "441
-[; ;main.c: 441:             cmd_ok++;
-[e ++ _cmd_ok -> -> 1 `i `uc ]
+[; ;main.c: 441:             Motor_Stop_All();
+[e ( _Motor_Stop_All ..  ]
 "443
-[; ;main.c: 443:             enviar_ya = 1;
+[; ;main.c: 443:             estado = EST_EMERGENCIA;
+[e = _estado . `E13256 6 ]
+"445
+[; ;main.c: 445:             cmd_ok++;
+[e ++ _cmd_ok -> -> 1 `i `uc ]
+"447
+[; ;main.c: 447:             enviar_ya = 1;
 [e = _enviar_ya -> -> 1 `i `a ]
-"444
-[; ;main.c: 444:         }
+"448
+[; ;main.c: 448:         }
 }
 [e $U 1811  ]
-"445
-[; ;main.c: 445:         else if (comando_nuevo)
+"449
+[; ;main.c: 449:         else if (comando_nuevo)
 [e :U 1810 ]
 [e $ ! != -> _comando_nuevo `i -> 0 `i 1812  ]
-"446
-[; ;main.c: 446:         {
-{
-"447
-[; ;main.c: 447:             if (!cmd_lock ||
-[e $ ! || ! != -> _cmd_lock `i -> 0 `i >= - _tiempo_ms _t_cmd -> 150 `ul 1813  ]
-"449
-[; ;main.c: 449:             {
-{
 "450
-[; ;main.c: 450:                 cmd_lock = 1;
-[e = _cmd_lock -> -> 1 `i `a ]
-"451
-[; ;main.c: 451:                 t_cmd = tiempo_ms;
-[e = _t_cmd _tiempo_ms ]
-"453
-[; ;main.c: 453:                 cmd_ok++;
-[e ++ _cmd_ok -> -> 1 `i `uc ]
-"459
-[; ;main.c: 459:                 if (cmd_normal == 'Z')
-[e $ ! == -> _cmd_normal `ui -> 90 `ui 1814  ]
-"460
-[; ;main.c: 460:                 {
+[; ;main.c: 450:         {
 {
-"461
-[; ;main.c: 461:                     Motor_Stop_All();
-[e ( _Motor_Stop_All ..  ]
+"451
+[; ;main.c: 451:             if (!cmd_lock ||
+[e $ ! || ! != -> _cmd_lock `i -> 0 `i >= - _tiempo_ms _t_cmd -> 150 `ul 1813  ]
+"453
+[; ;main.c: 453:             {
+{
+"454
+[; ;main.c: 454:                 cmd_lock = 1;
+[e = _cmd_lock -> -> 1 `i `a ]
+"455
+[; ;main.c: 455:                 t_cmd = tiempo_ms;
+[e = _t_cmd _tiempo_ms ]
+"457
+[; ;main.c: 457:                 cmd_ok++;
+[e ++ _cmd_ok -> -> 1 `i `uc ]
 "463
-[; ;main.c: 463:                     estado = EST_DETENIDO;
-[e = _estado . `E13252 0 ]
+[; ;main.c: 463:                 if (cmd_normal == 'Z')
+[e $ ! == -> _cmd_normal `ui -> 90 `ui 1814  ]
 "464
-[; ;main.c: 464:                     topico = TOPICO_NINGUNO;
-[e = _topico . `E13261 0 ]
-"466
-[; ;main.c: 466:                     nodos = 0U;
-[e = _nodos -> -> 0 `ui `uc ]
+[; ;main.c: 464:                 {
+{
+"465
+[; ;main.c: 465:                     Motor_Stop_All();
+[e ( _Motor_Stop_All ..  ]
 "467
-[; ;main.c: 467:                     nodo_mapa = 0U;
-[e = _nodo_mapa -> -> 0 `ui `uc ]
-"469
-[; ;main.c: 469:                     deb_activo = 0;
-[e = _deb_activo -> -> 0 `i `a ]
+[; ;main.c: 467:                     estado = EST_DETENIDO;
+[e = _estado . `E13256 0 ]
+"468
+[; ;main.c: 468:                     topico = TOPICO_NINGUNO;
+[e = _topico . `E13265 0 ]
+"470
+[; ;main.c: 470:                     nodos = 0U;
+[e = _nodos -> -> 0 `ui `uc ]
 "471
-[; ;main.c: 471:                     Hall_ResetEstado();
+[; ;main.c: 471:                     nodo_mapa = 0U;
+[e = _nodo_mapa -> -> 0 `ui `uc ]
+"473
+[; ;main.c: 473:                     deb_activo = 0;
+[e = _deb_activo -> -> 0 `i `a ]
+"475
+[; ;main.c: 475:                     Hall_ResetEstado();
 [e ( _Hall_ResetEstado ..  ]
-"472
-[; ;main.c: 472:                 }
+"476
+[; ;main.c: 476:                 }
 }
 [e $U 1815  ]
-"478
-[; ;main.c: 478:                 else if (estado != EST_EMERGENCIA)
-[e :U 1814 ]
-[e $ ! != -> _estado `ui -> . `E13252 6 `ui 1816  ]
-"479
-[; ;main.c: 479:                 {
-{
-"481
-[; ;main.c: 481:                     if (cmd_normal == 'S')
-[e $ ! == -> _cmd_normal `ui -> 83 `ui 1817  ]
 "482
-[; ;main.c: 482:                     {
-{
+[; ;main.c: 482:                 else if (estado != EST_EMERGENCIA)
+[e :U 1814 ]
+[e $ ! != -> _estado `ui -> . `E13256 6 `ui 1816  ]
 "483
-[; ;main.c: 483:                         if (estado != EST_META_ALCANZADA)
-[e $ ! != -> _estado `ui -> . `E13252 5 `ui 1818  ]
-"484
-[; ;main.c: 484:                         {
+[; ;main.c: 483:                 {
 {
 "485
-[; ;main.c: 485:                             Motor_Stop_All();
-[e ( _Motor_Stop_All ..  ]
+[; ;main.c: 485:                     if (cmd_normal == 'S')
+[e $ ! == -> _cmd_normal `ui -> 83 `ui 1817  ]
+"486
+[; ;main.c: 486:                     {
+{
 "487
-[; ;main.c: 487:                             estado = EST_DETENIDO;
-[e = _estado . `E13252 0 ]
+[; ;main.c: 487:                         if (estado != EST_META_ALCANZADA)
+[e $ ! != -> _estado `ui -> . `E13256 5 `ui 1818  ]
 "488
-[; ;main.c: 488:                         }
+[; ;main.c: 488:                         {
+{
+"489
+[; ;main.c: 489:                             Motor_Stop_All();
+[e ( _Motor_Stop_All ..  ]
+"491
+[; ;main.c: 491:                             estado = EST_DETENIDO;
+[e = _estado . `E13256 0 ]
+"492
+[; ;main.c: 492:                         }
 }
 [e :U 1818 ]
-"489
-[; ;main.c: 489:                     }
+"493
+[; ;main.c: 493:                     }
 }
 [e $U 1819  ]
-"492
-[; ;main.c: 492:                     else if (
+"496
+[; ;main.c: 496:                     else if (
 [e :U 1817 ]
-[e $ ! && && == -> _cmd_normal `ui -> 49 `ui == -> _estado `ui -> . `E13252 0 `ui == -> _nodos `ui -> 0 `ui 1820  ]
-"497
-[; ;main.c: 497:                     {
+[e $ ! && && == -> _cmd_normal `ui -> 49 `ui == -> _estado `ui -> . `E13256 0 `ui == -> _nodos `ui -> 0 `ui 1820  ]
+"501
+[; ;main.c: 501:                     {
 {
-"498
-[; ;main.c: 498:                         topico = TOPICO_1_IZQ;
-[e = _topico . `E13261 1 ]
-"499
-[; ;main.c: 499:                     }
+"502
+[; ;main.c: 502:                         topico = TOPICO_1_IZQ;
+[e = _topico . `E13265 1 ]
+"503
+[; ;main.c: 503:                     }
 }
 [e $U 1821  ]
-"502
-[; ;main.c: 502:                     else if (
+"506
+[; ;main.c: 506:                     else if (
 [e :U 1820 ]
-[e $ ! && && == -> _cmd_normal `ui -> 50 `ui == -> _estado `ui -> . `E13252 0 `ui == -> _nodos `ui -> 0 `ui 1822  ]
-"507
-[; ;main.c: 507:                     {
+[e $ ! && && == -> _cmd_normal `ui -> 50 `ui == -> _estado `ui -> . `E13256 0 `ui == -> _nodos `ui -> 0 `ui 1822  ]
+"511
+[; ;main.c: 511:                     {
 {
-"508
-[; ;main.c: 508:                         topico = TOPICO_2_DER;
-[e = _topico . `E13261 2 ]
-"509
-[; ;main.c: 509:                     }
+"512
+[; ;main.c: 512:                         topico = TOPICO_2_DER;
+[e = _topico . `E13265 2 ]
+"513
+[; ;main.c: 513:                     }
 }
 [e $U 1823  ]
-"512
-[; ;main.c: 512:                     else if (cmd_normal == 'F')
+"516
+[; ;main.c: 516:                     else if (cmd_normal == 'F')
 [e :U 1822 ]
 [e $ ! == -> _cmd_normal `ui -> 70 `ui 1824  ]
-"513
-[; ;main.c: 513:                     {
-{
-"514
-[; ;main.c: 514:                         if ((estado == EST_DETENIDO) &&
-[e $ ! && == -> _estado `ui -> . `E13252 0 `ui != -> _topico `ui -> . `E13261 0 `ui 1825  ]
-"516
-[; ;main.c: 516:                         {
-{
 "517
-[; ;main.c: 517:                             if (nodos == 0U)
-[e $ ! == -> _nodos `ui -> 0 `ui 1826  ]
-"518
-[; ;main.c: 518:                             {
+[; ;main.c: 517:                     {
 {
-"519
-[; ;main.c: 519:                                 deb_activo = 0;
-[e = _deb_activo -> -> 0 `i `a ]
+"518
+[; ;main.c: 518:                         if ((estado == EST_DETENIDO) &&
+[e $ ! && == -> _estado `ui -> . `E13256 0 `ui != -> _topico `ui -> . `E13265 0 `ui 1825  ]
+"520
+[; ;main.c: 520:                         {
+{
 "521
-[; ;main.c: 521:                                 Hall_ResetEstado();
-[e ( _Hall_ResetEstado ..  ]
+[; ;main.c: 521:                             if (nodos == 0U)
+[e $ ! == -> _nodos `ui -> 0 `ui 1826  ]
+"522
+[; ;main.c: 522:                             {
+{
 "523
-[; ;main.c: 523:                                 estado = EST_AVANZANDO;
-[e = _estado . `E13252 1 ]
+[; ;main.c: 523:                                 deb_activo = 0;
+[e = _deb_activo -> -> 0 `i `a ]
 "525
-[; ;main.c: 525:                                 Mecanum_Avanzar(45U);
+[; ;main.c: 525:                                 Hall_ResetEstado();
+[e ( _Hall_ResetEstado ..  ]
+"527
+[; ;main.c: 527:                                 estado = EST_AVANZANDO;
+[e = _estado . `E13256 1 ]
+"529
+[; ;main.c: 529:                                 Mecanum_Avanzar(45U);
 [e ( _Mecanum_Avanzar (1 -> -> 45 `ui `uc ]
-"526
-[; ;main.c: 526:                             }
+"530
+[; ;main.c: 530:                             }
 }
 [e $U 1827  ]
-"527
-[; ;main.c: 527:                             else if (nodos < 3U)
+"531
+[; ;main.c: 531:                             else if (nodos < 3U)
 [e :U 1826 ]
 [e $ ! < -> _nodos `ui -> 3 `ui 1828  ]
-"528
-[; ;main.c: 528:                             {
-{
-"529
-[; ;main.c: 529:                                 estado = EST_AVANZANDO;
-[e = _estado . `E13252 1 ]
-"531
-[; ;main.c: 531:                                 Mecanum_Avanzar(45U);
-[e ( _Mecanum_Avanzar (1 -> -> 45 `ui `uc ]
 "532
-[; ;main.c: 532:                             }
+[; ;main.c: 532:                             {
+{
+"533
+[; ;main.c: 533:                                 estado = EST_AVANZANDO;
+[e = _estado . `E13256 1 ]
+"535
+[; ;main.c: 535:                                 Mecanum_Avanzar(45U);
+[e ( _Mecanum_Avanzar (1 -> -> 45 `ui `uc ]
+"536
+[; ;main.c: 536:                             }
 }
 [e $U 1829  ]
-"533
-[; ;main.c: 533:                             else if (nodos < (3U + 1U))
+"537
+[; ;main.c: 537:                             else if (nodos < (3U + 1U))
 [e :U 1828 ]
 [e $ ! < -> _nodos `ui + -> 3 `ui -> 1 `ui 1830  ]
-"534
-[; ;main.c: 534:                             {
+"538
+[; ;main.c: 538:                             {
 {
-"535
-[; ;main.c: 535:                                 if (topico == TOPICO_1_IZQ)
-[e $ ! == -> _topico `ui -> . `E13261 1 `ui 1831  ]
-"536
-[; ;main.c: 536:                                 {
-{
-"537
-[; ;main.c: 537:                                     estado = EST_DESVIO_IZQ;
-[e = _estado . `E13252 3 ]
 "539
-[; ;main.c: 539:                                     Mecanum_LateralIzquierda(
+[; ;main.c: 539:                                 if (topico == TOPICO_1_IZQ)
+[e $ ! == -> _topico `ui -> . `E13265 1 `ui 1831  ]
+"540
+[; ;main.c: 540:                                 {
+{
+"541
+[; ;main.c: 541:                                     estado = EST_DESVIO_IZQ;
+[e = _estado . `E13256 3 ]
+"543
+[; ;main.c: 543:                                     Mecanum_LateralIzquierda(
 [e ( _Mecanum_LateralIzquierda (1 -> -> 50 `ui `uc ]
-"542
-[; ;main.c: 542:                                 }
+"546
+[; ;main.c: 546:                                 }
 }
 [e $U 1832  ]
-"543
-[; ;main.c: 543:                                 else
-[e :U 1831 ]
-"544
-[; ;main.c: 544:                                 {
-{
-"545
-[; ;main.c: 545:                                     estado = EST_DESVIO_DER;
-[e = _estado . `E13252 4 ]
 "547
-[; ;main.c: 547:                                     Mecanum_LateralDerecha(
+[; ;main.c: 547:                                 else
+[e :U 1831 ]
+"548
+[; ;main.c: 548:                                 {
+{
+"549
+[; ;main.c: 549:                                     estado = EST_DESVIO_DER;
+[e = _estado . `E13256 4 ]
+"551
+[; ;main.c: 551:                                     Mecanum_LateralDerecha(
 [e ( _Mecanum_LateralDerecha (1 -> -> 50 `ui `uc ]
-"550
-[; ;main.c: 550:                                 }
+"554
+[; ;main.c: 554:                                 }
 }
 [e :U 1832 ]
-"551
-[; ;main.c: 551:                             }
+"555
+[; ;main.c: 555:                             }
 }
 [e :U 1830 ]
 [e :U 1829 ]
 [e :U 1827 ]
-"552
-[; ;main.c: 552:                         }
+"556
+[; ;main.c: 556:                         }
 }
 [e :U 1825 ]
-"553
-[; ;main.c: 553:                     }
+"557
+[; ;main.c: 557:                     }
 }
 [e :U 1824 ]
 [e :U 1823 ]
 [e :U 1821 ]
 [e :U 1819 ]
-"554
-[; ;main.c: 554:                 }
+"558
+[; ;main.c: 558:                 }
 }
 [e :U 1816 ]
 [e :U 1815 ]
-"556
-[; ;main.c: 556:                 enviar_ya = 1;
+"560
+[; ;main.c: 560:                 enviar_ya = 1;
 [e = _enviar_ya -> -> 1 `i `a ]
-"557
-[; ;main.c: 557:             }
+"561
+[; ;main.c: 561:             }
 }
 [e :U 1813 ]
-"558
-[; ;main.c: 558:         }
+"562
+[; ;main.c: 562:         }
 }
 [e :U 1812 ]
 [e :U 1811 ]
-"564
-[; ;main.c: 564:         if (estado == EST_PAUSA_DESVIO)
-[e $ ! == -> _estado `ui -> . `E13252 2 `ui 1833  ]
-"565
-[; ;main.c: 565:         {
-{
-"566
-[; ;main.c: 566:             if ((tiempo_ms - t_pausa) >= 150UL)
-[e $ ! >= - _tiempo_ms _t_pausa -> 150 `ul 1834  ]
-"567
-[; ;main.c: 567:             {
-{
 "568
-[; ;main.c: 568:                 if (topico == TOPICO_1_IZQ)
-[e $ ! == -> _topico `ui -> . `E13261 1 `ui 1835  ]
+[; ;main.c: 568:         if (estado == EST_PAUSA_DESVIO)
+[e $ ! == -> _estado `ui -> . `E13256 2 `ui 1833  ]
 "569
-[; ;main.c: 569:                 {
+[; ;main.c: 569:         {
 {
 "570
-[; ;main.c: 570:                     estado = EST_DESVIO_IZQ;
-[e = _estado . `E13252 3 ]
+[; ;main.c: 570:             if ((tiempo_ms - t_pausa) >= 150UL)
+[e $ ! >= - _tiempo_ms _t_pausa -> 150 `ul 1834  ]
+"571
+[; ;main.c: 571:             {
+{
 "572
-[; ;main.c: 572:                     Mecanum_LateralIzquierda(50U);
-[e ( _Mecanum_LateralIzquierda (1 -> -> 50 `ui `uc ]
+[; ;main.c: 572:                 if (topico == TOPICO_1_IZQ)
+[e $ ! == -> _topico `ui -> . `E13265 1 `ui 1835  ]
 "573
-[; ;main.c: 573:                 }
+[; ;main.c: 573:                 {
+{
+"574
+[; ;main.c: 574:                     estado = EST_DESVIO_IZQ;
+[e = _estado . `E13256 3 ]
+"576
+[; ;main.c: 576:                     Mecanum_LateralIzquierda(50U);
+[e ( _Mecanum_LateralIzquierda (1 -> -> 50 `ui `uc ]
+"577
+[; ;main.c: 577:                 }
 }
 [e $U 1836  ]
-"574
-[; ;main.c: 574:                 else
-[e :U 1835 ]
-"575
-[; ;main.c: 575:                 {
-{
-"576
-[; ;main.c: 576:                     estado = EST_DESVIO_DER;
-[e = _estado . `E13252 4 ]
 "578
-[; ;main.c: 578:                     Mecanum_LateralDerecha(50U);
-[e ( _Mecanum_LateralDerecha (1 -> -> 50 `ui `uc ]
+[; ;main.c: 578:                 else
+[e :U 1835 ]
 "579
-[; ;main.c: 579:                 }
+[; ;main.c: 579:                 {
+{
+"580
+[; ;main.c: 580:                     estado = EST_DESVIO_DER;
+[e = _estado . `E13256 4 ]
+"582
+[; ;main.c: 582:                     Mecanum_LateralDerecha(50U);
+[e ( _Mecanum_LateralDerecha (1 -> -> 50 `ui `uc ]
+"583
+[; ;main.c: 583:                 }
 }
 [e :U 1836 ]
-"581
-[; ;main.c: 581:                 deb_activo = 1;
-[e = _deb_activo -> -> 1 `i `a ]
-"582
-[; ;main.c: 582:                 t_iman = tiempo_ms;
-[e = _t_iman _tiempo_ms ]
-"584
-[; ;main.c: 584:                 enviar_ya = 1;
-[e = _enviar_ya -> -> 1 `i `a ]
 "585
-[; ;main.c: 585:             }
+[; ;main.c: 585:                 deb_activo = 1;
+[e = _deb_activo -> -> 1 `i `a ]
+"586
+[; ;main.c: 586:                 t_iman = tiempo_ms;
+[e = _t_iman _tiempo_ms ]
+"588
+[; ;main.c: 588:                 enviar_ya = 1;
+[e = _enviar_ya -> -> 1 `i `a ]
+"589
+[; ;main.c: 589:             }
 }
 [e :U 1834 ]
-"586
-[; ;main.c: 586:         }
+"590
+[; ;main.c: 590:         }
 }
 [e :U 1833 ]
-"592
-[; ;main.c: 592:         _Bool nuevo_iman = Hall_Actualizar();
+"596
+[; ;main.c: 596:         _Bool nuevo_iman = Hall_Actualizar();
 [v _nuevo_iman `a ~T0 @X0 1 a ]
 [e = _nuevo_iman ( _Hall_Actualizar ..  ]
-"594
-[; ;main.c: 594:         _Bool en_movimiento =
+"598
+[; ;main.c: 598:         _Bool en_movimiento =
 [v _en_movimiento `a ~T0 @X0 1 a ]
-[e = _en_movimiento -> -> || || == -> _estado `ui -> . `E13252 1 `ui == -> _estado `ui -> . `E13252 3 `ui == -> _estado `ui -> . `E13252 4 `ui `i `a ]
-"599
-[; ;main.c: 599:         if (nuevo_iman && en_movimiento)
-[e $ ! && != -> _nuevo_iman `i -> 0 `i != -> _en_movimiento `i -> 0 `i 1837  ]
-"600
-[; ;main.c: 600:         {
-{
-"601
-[; ;main.c: 601:             if (!deb_activo ||
-[e $ ! || ! != -> _deb_activo `i -> 0 `i >= - _tiempo_ms _t_iman -> 550 `ul 1838  ]
+[e = _en_movimiento -> -> || || == -> _estado `ui -> . `E13256 1 `ui == -> _estado `ui -> . `E13256 3 `ui == -> _estado `ui -> . `E13256 4 `ui `i `a ]
 "603
-[; ;main.c: 603:             {
-{
+[; ;main.c: 603:         if (nuevo_iman && en_movimiento)
+[e $ ! && != -> _nuevo_iman `i -> 0 `i != -> _en_movimiento `i -> 0 `i 1837  ]
 "604
-[; ;main.c: 604:                 deb_activo = 1;
+[; ;main.c: 604:         {
+{
+"605
+[; ;main.c: 605:             if (!deb_activo ||
+[e $ ! || ! != -> _deb_activo `i -> 0 `i >= - _tiempo_ms _t_iman -> 550 `ul 1838  ]
+"607
+[; ;main.c: 607:             {
+{
+"608
+[; ;main.c: 608:                 deb_activo = 1;
 [e = _deb_activo -> -> 1 `i `a ]
-"606
-[; ;main.c: 606:                 t_iman = tiempo_ms;
+"610
+[; ;main.c: 610:                 t_iman = tiempo_ms;
 [e = _t_iman _tiempo_ms ]
-"612
-[; ;main.c: 612:                 if (estado == EST_AVANZANDO)
-[e $ ! == -> _estado `ui -> . `E13252 1 `ui 1839  ]
-"613
-[; ;main.c: 613:                 {
-{
-"614
-[; ;main.c: 614:                     nodos++;
-[e ++ _nodos -> -> 1 `i `uc ]
 "616
-[; ;main.c: 616:                     nodo_mapa = nodos;
-[e = _nodo_mapa _nodos ]
-"618
-[; ;main.c: 618:                     if (nodos >= 3U)
-[e $ ! >= -> _nodos `ui -> 3 `ui 1840  ]
-"619
-[; ;main.c: 619:                     {
+[; ;main.c: 616:                 if (estado == EST_AVANZANDO)
+[e $ ! == -> _estado `ui -> . `E13256 1 `ui 1839  ]
+"617
+[; ;main.c: 617:                 {
 {
+"618
+[; ;main.c: 618:                     nodos++;
+[e ++ _nodos -> -> 1 `i `uc ]
 "620
-[; ;main.c: 620:                         Motor_Stop_All();
-[e ( _Motor_Stop_All ..  ]
+[; ;main.c: 620:                     nodo_mapa = nodos;
+[e = _nodo_mapa _nodos ]
 "622
-[; ;main.c: 622:                         estado = EST_PAUSA_DESVIO;
-[e = _estado . `E13252 2 ]
+[; ;main.c: 622:                     if (nodos >= 3U)
+[e $ ! >= -> _nodos `ui -> 3 `ui 1840  ]
+"623
+[; ;main.c: 623:                     {
+{
 "624
-[; ;main.c: 624:                         t_pausa = tiempo_ms;
+[; ;main.c: 624:                         Motor_Stop_All();
+[e ( _Motor_Stop_All ..  ]
+"626
+[; ;main.c: 626:                         estado = EST_PAUSA_DESVIO;
+[e = _estado . `E13256 2 ]
+"628
+[; ;main.c: 628:                         t_pausa = tiempo_ms;
 [e = _t_pausa _tiempo_ms ]
-"625
-[; ;main.c: 625:                     }
+"629
+[; ;main.c: 629:                     }
 }
 [e :U 1840 ]
-"627
-[; ;main.c: 627:                     enviar_ya = 1;
+"631
+[; ;main.c: 631:                     enviar_ya = 1;
 [e = _enviar_ya -> -> 1 `i `a ]
-"628
-[; ;main.c: 628:                 }
+"632
+[; ;main.c: 632:                 }
 }
 [e $U 1841  ]
-"634
-[; ;main.c: 634:                 else
-[e :U 1839 ]
-"635
-[; ;main.c: 635:                 {
-{
-"636
-[; ;main.c: 636:                     nodos++;
-[e ++ _nodos -> -> 1 `i `uc ]
 "638
-[; ;main.c: 638:                     if (nodos >= (3U + 1U))
-[e $ ! >= -> _nodos `ui + -> 3 `ui -> 1 `ui 1842  ]
+[; ;main.c: 638:                 else
+[e :U 1839 ]
 "639
-[; ;main.c: 639:                     {
+[; ;main.c: 639:                 {
 {
 "640
-[; ;main.c: 640:                         Motor_Stop_All();
-[e ( _Motor_Stop_All ..  ]
+[; ;main.c: 640:                     nodos++;
+[e ++ _nodos -> -> 1 `i `uc ]
 "642
-[; ;main.c: 642:                         nodo_mapa =
-[e = _nodo_mapa -> ? == -> _topico `ui -> . `E13261 1 `ui : -> 4 `ui -> 5 `ui `uc ]
-"645
-[; ;main.c: 645:                         estado = EST_META_ALCANZADA;
-[e = _estado . `E13252 5 ]
+[; ;main.c: 642:                     if (nodos >= (3U + 1U))
+[e $ ! >= -> _nodos `ui + -> 3 `ui -> 1 `ui 1842  ]
+"643
+[; ;main.c: 643:                     {
+{
+"644
+[; ;main.c: 644:                         Motor_Stop_All();
+[e ( _Motor_Stop_All ..  ]
 "646
-[; ;main.c: 646:                     }
+[; ;main.c: 646:                         nodo_mapa =
+[e = _nodo_mapa -> ? == -> _topico `ui -> . `E13265 1 `ui : -> 4 `ui -> 5 `ui `uc ]
+"649
+[; ;main.c: 649:                         estado = EST_META_ALCANZADA;
+[e = _estado . `E13256 5 ]
+"650
+[; ;main.c: 650:                     }
 }
 [e :U 1842 ]
-"648
-[; ;main.c: 648:                     enviar_ya = 1;
+"652
+[; ;main.c: 652:                     enviar_ya = 1;
 [e = _enviar_ya -> -> 1 `i `a ]
-"649
-[; ;main.c: 649:                 }
+"653
+[; ;main.c: 653:                 }
 }
 [e :U 1841 ]
-"650
-[; ;main.c: 650:             }
+"654
+[; ;main.c: 654:             }
 }
 [e :U 1838 ]
-"651
-[; ;main.c: 651:         }
+"655
+[; ;main.c: 655:         }
 }
 [e :U 1837 ]
-"657
-[; ;main.c: 657:         if ((estado == EST_EMERGENCIA) ||
-[e $ ! || || == -> _estado `ui -> . `E13252 6 `ui == -> _estado `ui -> . `E13252 0 `ui == -> _estado `ui -> . `E13252 5 `ui 1843  ]
-"660
-[; ;main.c: 660:         {
-{
 "661
-[; ;main.c: 661:             Motor_Stop_All();
+[; ;main.c: 661:         if ((estado == EST_EMERGENCIA) ||
+[e $ ! || || == -> _estado `ui -> . `E13256 6 `ui == -> _estado `ui -> . `E13256 0 `ui == -> _estado `ui -> . `E13256 5 `ui 1843  ]
+"664
+[; ;main.c: 664:         {
+{
+"665
+[; ;main.c: 665:             Motor_Stop_All();
 [e ( _Motor_Stop_All ..  ]
-"662
-[; ;main.c: 662:         }
+"666
+[; ;main.c: 666:         }
 }
 [e :U 1843 ]
-"668
-[; ;main.c: 668:         if (enviar_ya ||
+"672
+[; ;main.c: 672:         if (enviar_ya ||
 [e $ ! || != -> _enviar_ya `i -> 0 `i >= - _tiempo_ms _t_tel -> 250 `ul 1844  ]
-"670
-[; ;main.c: 670:         {
+"674
+[; ;main.c: 674:         {
 {
-"671
-[; ;main.c: 671:             t_tel = tiempo_ms;
+"675
+[; ;main.c: 675:             t_tel = tiempo_ms;
 [e = _t_tel _tiempo_ms ]
-"673
-[; ;main.c: 673:             LINK_SendStatus(
+"677
+[; ;main.c: 677:             LINK_SendStatus(
 [e ( _LINK_SendStatus (4 , , , , , , -> _estado `uc _nodos _nodo_mapa -> _topico `uc ( _Hall_UltimoGauss ..  -> ? != -> ( _Hall_ImanPresente ..  `i -> 0 `i : -> 1 `ui -> 0 `ui `uc _cmd_ok ]
-"682
-[; ;main.c: 682:         }
+"686
+[; ;main.c: 686:         }
 }
 [e :U 1844 ]
-"688
-[; ;main.c: 688:         if ((tiempo_ms - t_heartbeat) >= 100UL)
-[e $ ! >= - _tiempo_ms _t_heartbeat -> 100 `ul 1845  ]
-"689
-[; ;main.c: 689:         {
-{
-"690
-[; ;main.c: 690:             t_heartbeat = tiempo_ms;
-[e = _t_heartbeat _tiempo_ms ]
 "692
-[; ;main.c: 692:             LINK_SendHeartbeat(
-[e ( _LINK_SendHeartbeat (2 , _tiempo_ms -> -> 1 `ui `uc ]
+[; ;main.c: 692:         if ((tiempo_ms - t_heartbeat) >= 100UL)
+[e $ ! >= - _tiempo_ms _t_heartbeat -> 100 `ul 1845  ]
+"693
+[; ;main.c: 693:         {
+{
+"694
+[; ;main.c: 694:             t_heartbeat = tiempo_ms;
+[e = _t_heartbeat _tiempo_ms ]
 "696
-[; ;main.c: 696:         }
+[; ;main.c: 696:             LINK_SendHeartbeat(
+[e ( _LINK_SendHeartbeat (2 , _tiempo_ms -> -> 1 `ui `uc ]
+"700
+[; ;main.c: 700:         }
 }
 [e :U 1845 ]
-"702
-[; ;main.c: 702:         _delay((unsigned long)((5)*(4000000UL/4000.0)));
+"706
+[; ;main.c: 706:         _delay((unsigned long)((5)*(4000000UL/4000.0)));
 [e ( __delay (1 -> * -> -> 5 `i `d / -> -> 4000000 `ul `d .4000.0 `ul ]
-"705
-[; ;main.c: 705:     }
+"709
+[; ;main.c: 709:     }
 }
 [e :U 1805 ]
 [e $U 1806  ]
 [e :U 1807 ]
-"706
-[; ;main.c: 706: }
+"710
+[; ;main.c: 710: }
 [e :UE 1804 ]
 }

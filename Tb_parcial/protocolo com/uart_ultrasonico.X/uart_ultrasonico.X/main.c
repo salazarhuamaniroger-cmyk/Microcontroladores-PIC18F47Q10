@@ -227,6 +227,7 @@ void main(void) {
 #include "protocolo_com.h"
 #include "enlace_pic.h"
 #include "tiempo.h"
+#include "hcsr04.h"
 
 // =========================================================================
 // PARAMETROS DE NAVEGACION Y SEGURIDAD
@@ -381,6 +382,9 @@ void main(void)
 
     // Inicializar sensor Hall.
     Hall_Init();
+    
+    // Inicializar sensores ultrasonicos.
+    HCSR04_Init();
     
     Tiempo_Init();
     

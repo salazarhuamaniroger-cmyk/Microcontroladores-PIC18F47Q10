@@ -3,13 +3,10 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/Lenovo/Downloads/uart_ultrasonico.X/uart_ultrasonico.X/hall.h</file>
-            <file>file:/C:/Users/Lenovo/Downloads/uart_ultrasonico.X/uart_ultrasonico.X/pwm.h</file>
-            <file>file:/C:/Users/Lenovo/Downloads/uart_ultrasonico.X/uart_ultrasonico.X/hall.c</file>
-            <file>file:/C:/Users/Lenovo/Downloads/uart_ultrasonico.X/uart_ultrasonico.X/pwm.c</file>
-            <file>file:/C:/Users/Lenovo/Downloads/uart_ultrasonico.X/uart_ultrasonico.X/protocolo.h</file>
-            <file>file:/C:/Users/Lenovo/Downloads/uart_ultrasonico.X/uart_ultrasonico.X/main.c</file>
-            <file>file:/C:/Users/Lenovo/Downloads/uart_ultrasonico.X/uart_ultrasonico.X/cabecera.h</file>
+            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/protocolo%20com/uart_ultrasonico.X/uart_ultrasonico.X/tiempo.h</file>
+            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/protocolo%20com/uart_ultrasonico.X/uart_ultrasonico.X/hcsr04.h</file>
+            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/protocolo%20com/uart_ultrasonico.X/uart_ultrasonico.X/hcsr04.c</file>
+            <file>file:/D:/CURSOS%20MECA/Ciclo_5/Microcontroladores/Tb_parcial/protocolo%20com/uart_ultrasonico.X/uart_ultrasonico.X/main.c</file>
         </group>
     </open-files>
 </project-private>

@@ -1,7 +1,7 @@
 ### HEXMate logfile and output summary ###
 
 ### Command-line arguments ###
- C:\Users\Lenovo\AppData\Local\Temp\xcAskgo.0\driver_tmp_3.o
+ C:\Users\Lenovo\AppData\Local\Temp\xcAsjzw.0\driver_tmp_3.o
  -Odist/default/debug\uart_ultrasonico.X.debug.hex
  -logfile=dist/default/debug\uart_ultrasonico.X.debug.hxl
  -addressing=1
@@ -9,19 +9,19 @@
 
 ### Memory Usage ###
  Input file ranges:
-  0h - 3h		(C:\Users\Lenovo\AppData\Local\Temp\xcAskgo.0\driver_tmp_3.o)
-  8h - 109h		(C:\Users\Lenovo\AppData\Local\Temp\xcAskgo.0\driver_tmp_3.o)
-  1000h - 3DD1h		(C:\Users\Lenovo\AppData\Local\Temp\xcAskgo.0\driver_tmp_3.o)
-  300000h - 30000Bh		(C:\Users\Lenovo\AppData\Local\Temp\xcAskgo.0\driver_tmp_3.o)
+  0h - 3h		(C:\Users\Lenovo\AppData\Local\Temp\xcAsjzw.0\driver_tmp_3.o)
+  8h - 109h		(C:\Users\Lenovo\AppData\Local\Temp\xcAsjzw.0\driver_tmp_3.o)
+  1000h - 3E09h		(C:\Users\Lenovo\AppData\Local\Temp\xcAsjzw.0\driver_tmp_3.o)
+  300000h - 30000Bh		(C:\Users\Lenovo\AppData\Local\Temp\xcAsjzw.0\driver_tmp_3.o)
  Unused ranges:
   4h - 7h
   10Ah - FFFh
-  3DD2h - 2FFFFFh
+  3E0Ah - 2FFFFFh
 
 ### Hex Memory Map ###
  Legend:
   -- = Unused memory
-  H1 = Input file             (C:\Users\Lenovo\AppData\Local\Temp\xcAskgo.0\driver_tmp_3.o)
+  H1 = Input file             (C:\Users\Lenovo\AppData\Local\Temp\xcAsjzw.0\driver_tmp_3.o)
 ----------------------------------------------------------
          | 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
 ----------------------------------------------------------
@@ -776,7 +776,10 @@
 00003DA0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
 00003DB0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
 00003DC0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
-00003DD0 | H1 H1 -- -- -- -- -- -- -- -- -- -- -- -- -- --
+00003DD0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00003DE0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00003DF0 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1
+00003E00 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 -- -- -- -- -- --
 ----------------------------------------------------------
 00300000 | H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 H1 -- -- -- --
 00300010 | --

@@ -22323,7 +22323,23 @@ void Tiempo_ISR(void);
 uint32_t Tiempo_Millis(void);
 _Bool Tiempo_Transcurrido(uint32_t inicio_ms, uint32_t duracion_ms);
 # 230 "main.c" 2
-# 264 "main.c"
+# 1 "./hcsr04.h" 1
+
+
+
+
+
+
+
+void HCSR04_Init(void);
+
+
+
+uint16_t HSR04_derecho(void);
+uint16_t HSR04_delantero(void);
+uint16_t HSR04_izquierdo(void);
+# 231 "main.c" 2
+# 265 "main.c"
 typedef enum {
     EST_DETENIDO = 0U,
     EST_AVANZANDO = 1U,
@@ -22444,6 +22460,9 @@ void main(void)
 
 
     Hall_Init();
+
+
+    HCSR04_Init();
 
     Tiempo_Init();
 

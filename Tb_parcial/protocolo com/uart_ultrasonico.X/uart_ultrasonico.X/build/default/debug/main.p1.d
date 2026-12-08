@@ -6,4 +6,5 @@ hall.h  \
 uart2_com.h  \
 protocolo_com.h  \
 enlace_pic.h  \
-tiempo.h 
+tiempo.h  \
+hcsr04.h 
