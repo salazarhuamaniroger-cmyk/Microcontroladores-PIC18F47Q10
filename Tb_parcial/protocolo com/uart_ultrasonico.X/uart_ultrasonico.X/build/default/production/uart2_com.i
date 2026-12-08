@@ -7,7 +7,9 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "uart2_com.c" 2
+
 # 1 "./uart2_com.h" 1
+
 
 
 
@@ -22113,24 +22115,118 @@ __attribute__((__unsupported__("The READTIMER" "0" "() macro is not available wi
 unsigned char __t1rd16on(void);
 unsigned char __t3rd16on(void);
 # 34 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
-# 5 "./uart2_com.h" 2
+# 6 "./uart2_com.h" 2
 
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
-# 7 "./uart2_com.h" 2
+# 8 "./uart2_com.h" 2
+
+typedef struct
+{
+    uint16_t overrun_errors;
+    uint16_t framing_errors;
+    uint16_t buffer_overflows;
+    uint16_t received_bytes;
+} UART2C_Stats;
 
 void UART2C_Init(void);
+void UART2C_EnableRxInterrupt(void);
 
 _Bool UART2C_ReadByte(uint8_t *data);
 
 void UART2C_WriteByte(uint8_t data);
-
 void UART2C_WriteBuffer(const uint8_t *data, uint16_t length);
 
 void UART2C_FlushRx(void);
-
 void UART2C_Recover(void);
-# 2 "uart2_com.c" 2
-# 15 "uart2_com.c"
+
+void UART2C_GetStats(UART2C_Stats *stats);
+# 3 "uart2_com.c" 2
+# 1 "./cabecera.h" 1
+
+
+
+
+
+#pragma config FEXTOSC = OFF
+#pragma config RSTOSC = HFINTOSC_1MHZ
+
+
+#pragma config CLKOUTEN = OFF
+#pragma config CSWEN = ON
+#pragma config FCMEN = ON
+
+
+#pragma config MCLRE = EXTMCLR
+#pragma config PWRTE = ON
+#pragma config LPBOREN = OFF
+#pragma config BOREN = OFF
+
+
+#pragma config BORV = VBOR_190
+#pragma config ZCD = OFF
+#pragma config PPS1WAY = OFF
+#pragma config STVREN = ON
+#pragma config XINST = OFF
+
+
+#pragma config WDTCPS = WDTCPS_31
+#pragma config WDTE = OFF
+
+
+#pragma config WDTCWS = WDTCWS_7
+#pragma config WDTCCS = SC
+
+
+#pragma config WRT0 = OFF
+#pragma config WRT1 = OFF
+#pragma config WRT2 = OFF
+#pragma config WRT3 = OFF
+#pragma config WRT4 = OFF
+#pragma config WRT5 = OFF
+#pragma config WRT6 = OFF
+#pragma config WRT7 = OFF
+
+
+#pragma config WRTC = OFF
+#pragma config WRTB = OFF
+#pragma config WRTD = OFF
+#pragma config SCANE = ON
+#pragma config LVP = ON
+
+
+#pragma config CP = OFF
+#pragma config CPD = OFF
+
+
+#pragma config EBTR0 = OFF
+#pragma config EBTR1 = OFF
+#pragma config EBTR2 = OFF
+#pragma config EBTR3 = OFF
+#pragma config EBTR4 = OFF
+#pragma config EBTR5 = OFF
+#pragma config EBTR6 = OFF
+#pragma config EBTR7 = OFF
+
+
+#pragma config EBTRB = OFF
+# 4 "uart2_com.c" 2
+# 29 "uart2_com.c"
+static volatile uint8_t rx_buffer[64U];
+
+static volatile uint8_t rx_head = 0U;
+static volatile uint8_t rx_tail = 0U;
+
+
+static volatile uint16_t rx_overrun_errors = 0U;
+static volatile uint16_t rx_framing_errors = 0U;
+static volatile uint16_t rx_buffer_overflows = 0U;
+static volatile uint16_t rx_received_bytes = 0U;
+
+
+
+
+
+
 void UART2C_Recover(void)
 {
     if (RC2STAbits.OERR)
@@ -22139,10 +22235,79 @@ void UART2C_Recover(void)
         RC2STAbits.CREN = 1;
     }
 }
+# 66 "uart2_com.c"
+void __attribute__((picinterrupt(("")))) UART2C_ISR(void)
+{
+    if (PIE3bits.RC2IE && PIR3bits.RC2IF)
+    {
+
+        if (RC2STAbits.OERR)
+        {
+            rx_overrun_errors++;
+
+            RC2STAbits.CREN = 0;
+            RC2STAbits.CREN = 1;
+        }
+
+
+        while (PIR3bits.RC2IF)
+        {
+            uint8_t error_trama;
+            uint8_t dato;
+
+
+            error_trama = RC2STAbits.FERR;
+
+            dato = RC2REG;
+
+            if (error_trama)
+            {
+                rx_framing_errors++;
+            }
+            else
+            {
+                uint8_t siguiente;
+
+                siguiente =
+                    (uint8_t)((rx_head + 1U) &
+                              (64U - 1U));
+
+                if (siguiente != rx_tail)
+                {
+                    rx_buffer[rx_head] = dato;
+                    rx_head = siguiente;
+
+                    rx_received_bytes++;
+                }
+                else
+                {
+
+                    rx_buffer_overflows++;
+                }
+            }
+
+
+            if (RC2STAbits.OERR)
+            {
+                rx_overrun_errors++;
+
+                RC2STAbits.CREN = 0;
+                RC2STAbits.CREN = 1;
+            }
+        }
+    }
+}
+
+
+
+
 
 
 void UART2C_Init(void)
 {
+
+    PIE3bits.RC2IE = 0;
+
 
     ANSELDbits.ANSELD0 = 0;
     ANSELDbits.ANSELD1 = 0;
@@ -22175,8 +22340,7 @@ void UART2C_Init(void)
 
 
     INTCONbits.GIE = gie_estado;
-
-
+# 180 "uart2_com.c"
     BAUD2CONbits.BRG16 = 0;
 
     TX2STAbits.BRGH = 1;
@@ -22193,46 +22357,79 @@ void UART2C_Init(void)
     RC2STAbits.CREN = 1;
 
 
+    INTCONbits.IPEN = 0;
+
+
     UART2C_Recover();
+
+
+    rx_head = 0U;
+    rx_tail = 0U;
+
+
+    rx_overrun_errors = 0U;
+    rx_framing_errors = 0U;
+    rx_buffer_overflows = 0U;
+    rx_received_bytes = 0U;
 
 
     UART2C_FlushRx();
 }
+# 225 "uart2_com.c"
+void UART2C_EnableRxInterrupt(void)
+{
+
+    INTCONbits.IPEN = 0;
 
 
+    UART2C_Recover();
+
+
+    PIE3bits.RC2IE = 1;
+
+
+    INTCONbits.PEIE = 1;
+
+
+    INTCONbits.GIE = 1;
+}
+# 251 "uart2_com.c"
 _Bool UART2C_ReadByte(uint8_t *data)
 {
     if (data == 0)
         return 0;
 
-    UART2C_Recover();
-
-    if (!PIR3bits.RC2IF)
+    if (rx_head == rx_tail)
         return 0;
 
+    *data = rx_buffer[rx_tail];
 
-    if (RC2STAbits.FERR)
-    {
-        volatile uint8_t basura = RC2REG;
-        (void)basura;
-
-        return 0;
-    }
-
-    *data = RC2REG;
+    rx_tail =
+        (uint8_t)((rx_tail + 1U) &
+                  (64U - 1U));
 
     return 1;
 }
 
 
+
+
+
+
 void UART2C_WriteByte(uint8_t data)
 {
+
     while (!PIR3bits.TX2IF);
 
     TX2REG = data;
 
+
     while (!TX2STAbits.TRMT);
 }
+
+
+
+
 
 
 void UART2C_WriteBuffer(
@@ -22243,7 +22440,7 @@ void UART2C_WriteBuffer(
     if (data == 0)
         return;
 
-    for (uint16_t i = 0; i < length; i++)
+    for (uint16_t i = 0U; i < length; i++)
     {
         while (!PIR3bits.TX2IF);
 
@@ -22255,23 +22452,52 @@ void UART2C_WriteBuffer(
 }
 
 
+
+
+
+
 void UART2C_FlushRx(void)
 {
+    uint8_t rc2ie_estado = PIE3bits.RC2IE;
+
+
+    PIE3bits.RC2IE = 0;
+
     UART2C_Recover();
+
 
     while (PIR3bits.RC2IF)
     {
-        if (RC2STAbits.FERR)
-        {
-            volatile uint8_t basura = RC2REG;
-            (void)basura;
-        }
-        else
-        {
-            volatile uint8_t basura = RC2REG;
-            (void)basura;
-        }
-
-        UART2C_Recover();
+        volatile uint8_t basura = RC2REG;
+        (void)basura;
     }
+
+
+    rx_head = 0U;
+    rx_tail = 0U;
+
+
+    PIE3bits.RC2IE = rc2ie_estado;
+}
+
+
+
+
+
+
+void UART2C_GetStats(UART2C_Stats *stats)
+{
+    if (stats == 0)
+        return;
+
+    uint8_t gie_estado = INTCONbits.GIE;
+
+    INTCONbits.GIE = 0;
+
+    stats->overrun_errors = rx_overrun_errors;
+    stats->framing_errors = rx_framing_errors;
+    stats->buffer_overflows = rx_buffer_overflows;
+    stats->received_bytes = rx_received_bytes;
+
+    INTCONbits.GIE = gie_estado;
 }

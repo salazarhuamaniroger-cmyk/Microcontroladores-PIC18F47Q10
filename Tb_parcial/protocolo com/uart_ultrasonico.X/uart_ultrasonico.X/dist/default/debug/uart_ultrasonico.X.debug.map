@@ -6,10 +6,10 @@ Linker command line:
   --edf=C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\dat\20260311214434_en.msgs \
   -cn -h+dist/default/debug\uart_ultrasonico.X.debug.sym \
   --cmf=dist/default/debug\uart_ultrasonico.X.debug.cmf -z -Q18F47Q10 \
-  -oC:\Users\Lenovo\AppData\Local\Temp\xcAsal0.0\driver_tmp_3.o \
+  -oC:\Users\Lenovo\AppData\Local\Temp\xcAskk0.0\driver_tmp_3.o \
   --defsym=__MPLAB_BUILD=1 --fixupoverflow=error \
   -Mdist/default/debug/uart_ultrasonico.X.debug.map \
-  --md=C:\Users\Lenovo\AppData\Local\Temp\xcAsal0.0\driver_tmp_0.dat -E1 \
+  --md=C:\Users\Lenovo\AppData\Local\Temp\xcAskk0.0\driver_tmp_0.dat -E1 \
   -ver=XC8 Compiler -ACODE=00h-01FFFFh -ACONST=00h-01FFFFh \
   -ASMALLCONST=01000h-010FFhx240,011000h-0110FFhx240 \
   -AMEDIUMCONST=01000h-0FFFFh,011000h-01FFFFh -ACOMRAM=01h-05Fh \
@@ -30,7 +30,7 @@ Linker command line:
   -pfarbss=FARRAM,fardata=FARRAM,nvFARRAM=FARRAM \
   -pintsave_regs=BIGRAM,bigbss=BIGRAM,bigdata=BIGRAM -pbss=RAM \
   -pidata=CODE,irdata=CODE,ibigdata=CODE,ifardata=CODE -prparam=COMRAM \
-  C:\Users\Lenovo\AppData\Local\Temp\xcAsal0.0\driver_tmp_9.o \
+  C:\Users\Lenovo\AppData\Local\Temp\xcAskk0.0\driver_tmp_9.o \
   dist/default/debug\uart_ultrasonico.X.debug.o 
 
 Object code version is 3.11
@@ -40,121 +40,126 @@ Machine type is 18F47Q10
 
 
                 Name                               Link     Load   Length Selector   Space Scale
-C:\Users\Lenovo\AppData\Local\Temp\xcAsal0.0\driver_tmp_9.o
+C:\Users\Lenovo\AppData\Local\Temp\xcAskk0.0\driver_tmp_9.o
                 config                           300000   300000        C        0       4
-                init                              1FFFC    1FFFC        4     FFFE       0
+                init                                 E6       E6        4        4       0
                 reset_vec                             0        0        4        0       0
 dist/default/debug\uart_ultrasonico.X.debug.o
+                intcode                               8        8       DE        4       0
                 config                           300000   300000        C        0       4
                 smallconst                         1000     1000        2      800       0
-                text47                             3ABA     3ABA       3A      801       0
-                text46                             3158     3158      10A      801       0
-                text45                             3706     3706       6A      801       0
-                text44                             3044     3044      114      801       0
-                text43                             3770     3770       66      801       0
-                text42                             3D16     3D16        6      801       0
-                text41                             3C86     3C86       2A      801       0
-                text40                             3CFA     3CFA       12      801       0
-                text39                             3D0C     3D0C        A      801       0
-                text38                             3B2C     3B2C       38      801       0
-                text37                             3A80     3A80       3A      801       0
-                text36                             3CE4     3CE4       16      801       0
-                text35                             3AF4     3AF4       38      801       0
-                text34                             3CCA     3CCA       1A      801       0
-                text33                             35AE     35AE       78      801       0
-                text32                             2CBE     2CBE      14A      801       0
-                text31                             351C     351C       92      801       0
-                text30                             2616     2616      1E0      801       0
-                text29                             369A     369A       6C      801       0
-                text28                             392A     392A       4E      801       0
-                text27                             3626     3626       74      801       0
-                text26                             2B72     2B72      14C      801       0
-                text25                             27F6     27F6      1C8      801       0
-                text24                             2F28     2F28      11C      801       0
-                text23                             388A     388A       52      801       0
-                text22                             2E08     2E08      120      801       0
-                text21                             38DC     38DC       4E      801       0
-                text20                             3832     3832       58      801       0
-                text19                             165C     165C      4B6      801       0
-                text18                             1F38     1F38      38E      801       0
-                text17                             3368     3368      104      801       0
-                text16                             1B12     1B12      426      801       0
-                text15                             3262     3262      106      801       0
-                text14                             29BE     29BE      1B4      801       0
-                text13                             22C6     22C6      350      801       0
-                text12                             3A3E     3A3E       42      801       0
-                text11                             39FC     39FC       42      801       0
-                text10                             39BA     39BA       42      801       0
-                text9                              3978     3978       42      801       0
-                text8                              3BD0     3BD0       36      801       0
-                text7                              3B9A     3B9A       36      801       0
-                text6                              3B64     3B64       36      801       0
-                text5                              3C5C     3C5C       2A      801       0
-                text4                              346C     346C       B0      801       0
-                text3                              37D6     37D6       5C      801       0
-                text2                              3CB0     3CB0       1A      801       0
-                text1                              3C06     3C06       2C      801       0
+                text48                             3B0E     3B0E       3A      801       0
+                text47                             314E     314E      10A      801       0
+                text46                             3774     3774       6A      801       0
+                text45                             303A     303A      114      801       0
+                text44                             37DE     37DE       68      801       0
+                text43                             3D52     3D52        4      801       0
+                text42                             3CB6     3CB6       28      801       0
+                text41                             3D38     3D38       10      801       0
+                text40                             3D48     3D48        A      801       0
+                text39                             3B48     3B48       38      801       0
+                text38                             3AD4     3AD4       3A      801       0
+                text37                             3D12     3D12       16      801       0
+                text36                             3A9A     3A9A       3A      801       0
+                text35                             3CF8     3CF8       1A      801       0
+                text34                             3626     3626       78      801       0
+                text33                             2CBC     2CBC      14A      801       0
+                text32                             3514     3514       92      801       0
+                text31                             2614     2614      1E0      801       0
+                text30                             369E     369E       6C      801       0
+                text29                             389C     389C       4E      801       0
+                text28                             370A     370A       6A      801       0
+                text27                             2B70     2B70      14C      801       0
+                text26                             27F4     27F4      1C8      801       0
+                text25                             2E06     2E06      11C      801       0
+                text24                             3936     3936       4C      801       0
+                text23                             2F22     2F22      118      801       0
+                text22                             38EA     38EA       4C      801       0
+                text21                             3846     3846       56      801       0
+                text20                             165C     165C      4B6      801       0
+                text19                             1F38     1F38      38E      801       0
+                text18                             3360     3360      104      801       0
+                text17                             1B12     1B12      426      801       0
+                text16                             3258     3258      108      801       0
+                text15                             29BC     29BC      1B4      801       0
+                text14                             22C6     22C6      34E      801       0
+                text13                             3A54     3A54       46      801       0
+                text12                             3A0E     3A0E       46      801       0
+                text11                             39C8     39C8       46      801       0
+                text10                             3982     3982       46      801       0
+                text9                              3C22     3C22       36      801       0
+                text8                              3BEC     3BEC       36      801       0
+                text7                              3BB6     3BB6       36      801       0
+                text6                              3C58     3C58       32      801       0
+                text5                              3464     3464       B0      801       0
+                text4                              3D28     3D28       10      801       0
+                text3                              35A6     35A6       80      801       0
+                text2                              3CDE     3CDE       1A      801       0
+                text1                              3C8A     3C8A       2C      801       0
                 text0                              1002     1002      65A      801       0
-                cstackCOMRAM                          1        1       5F        1       1
-                cstackBANK0                          60       60       81       60       1
-                bssBANK2                            200      200       49      200       1
-                bssBANK1                            100      100       D2      100       1
-                bssBANK0                             E1       E1       13       60       1
-                cinit                              3C32     3C32       2A      801       0
+                cstackCOMRAM                          2        2       55        2       1
+                cstackBANK0                          60       60       78       60       1
+                bssBANK2                            200      200       91      200       1
+                bssBANK1                            100      100       CA      100       1
+                bssBANK0                             D8       D8       19       60       1
+                bssCOMRAM                            57       57        4        2       1
+                cinit                              3B80     3B80       36      801       0
 
 TOTAL           Name                               Link     Load   Length     Space
         CLASS   CODE           
-                init                              1FFFC    1FFFC        4         0
+                intcode                               8        8       DE         0
+                init                                 E6       E6        4         0
                 reset_vec                             0        0        4         0
-                text47                             3ABA     3ABA       3A         0
-                text46                             3158     3158      10A         0
-                text45                             3706     3706       6A         0
-                text44                             3044     3044      114         0
-                text43                             3770     3770       66         0
-                text42                             3D16     3D16        6         0
-                text41                             3C86     3C86       2A         0
-                text40                             3CFA     3CFA       12         0
-                text39                             3D0C     3D0C        A         0
-                text38                             3B2C     3B2C       38         0
-                text37                             3A80     3A80       3A         0
-                text36                             3CE4     3CE4       16         0
-                text35                             3AF4     3AF4       38         0
-                text34                             3CCA     3CCA       1A         0
-                text33                             35AE     35AE       78         0
-                text32                             2CBE     2CBE      14A         0
-                text31                             351C     351C       92         0
-                text30                             2616     2616      1E0         0
-                text29                             369A     369A       6C         0
-                text28                             392A     392A       4E         0
-                text27                             3626     3626       74         0
-                text26                             2B72     2B72      14C         0
-                text25                             27F6     27F6      1C8         0
-                text24                             2F28     2F28      11C         0
-                text23                             388A     388A       52         0
-                text22                             2E08     2E08      120         0
-                text21                             38DC     38DC       4E         0
-                text20                             3832     3832       58         0
-                text19                             165C     165C      4B6         0
-                text18                             1F38     1F38      38E         0
-                text17                             3368     3368      104         0
-                text16                             1B12     1B12      426         0
-                text15                             3262     3262      106         0
-                text14                             29BE     29BE      1B4         0
-                text13                             22C6     22C6      350         0
-                text12                             3A3E     3A3E       42         0
-                text11                             39FC     39FC       42         0
-                text10                             39BA     39BA       42         0
-                text9                              3978     3978       42         0
-                text8                              3BD0     3BD0       36         0
-                text7                              3B9A     3B9A       36         0
-                text6                              3B64     3B64       36         0
-                text5                              3C5C     3C5C       2A         0
-                text4                              346C     346C       B0         0
-                text3                              37D6     37D6       5C         0
-                text2                              3CB0     3CB0       1A         0
-                text1                              3C06     3C06       2C         0
+                text48                             3B0E     3B0E       3A         0
+                text47                             314E     314E      10A         0
+                text46                             3774     3774       6A         0
+                text45                             303A     303A      114         0
+                text44                             37DE     37DE       68         0
+                text43                             3D52     3D52        4         0
+                text42                             3CB6     3CB6       28         0
+                text41                             3D38     3D38       10         0
+                text40                             3D48     3D48        A         0
+                text39                             3B48     3B48       38         0
+                text38                             3AD4     3AD4       3A         0
+                text37                             3D12     3D12       16         0
+                text36                             3A9A     3A9A       3A         0
+                text35                             3CF8     3CF8       1A         0
+                text34                             3626     3626       78         0
+                text33                             2CBC     2CBC      14A         0
+                text32                             3514     3514       92         0
+                text31                             2614     2614      1E0         0
+                text30                             369E     369E       6C         0
+                text29                             389C     389C       4E         0
+                text28                             370A     370A       6A         0
+                text27                             2B70     2B70      14C         0
+                text26                             27F4     27F4      1C8         0
+                text25                             2E06     2E06      11C         0
+                text24                             3936     3936       4C         0
+                text23                             2F22     2F22      118         0
+                text22                             38EA     38EA       4C         0
+                text21                             3846     3846       56         0
+                text20                             165C     165C      4B6         0
+                text19                             1F38     1F38      38E         0
+                text18                             3360     3360      104         0
+                text17                             1B12     1B12      426         0
+                text16                             3258     3258      108         0
+                text15                             29BC     29BC      1B4         0
+                text14                             22C6     22C6      34E         0
+                text13                             3A54     3A54       46         0
+                text12                             3A0E     3A0E       46         0
+                text11                             39C8     39C8       46         0
+                text10                             3982     3982       46         0
+                text9                              3C22     3C22       36         0
+                text8                              3BEC     3BEC       36         0
+                text7                              3BB6     3BB6       36         0
+                text6                              3C58     3C58       32         0
+                text5                              3464     3464       B0         0
+                text4                              3D28     3D28       10         0
+                text3                              35A6     35A6       80         0
+                text2                              3CDE     3CDE       1A         0
+                text1                              3C8A     3C8A       2C         0
                 text0                              1002     1002      65A         0
-                cinit                              3C32     3C32       2A         0
+                cinit                              3B80     3B80       36         0
 
         CLASS   CONST          
 
@@ -164,23 +169,25 @@ TOTAL           Name                               Link     Load   Length     Sp
         CLASS   MEDIUMCONST    
 
         CLASS   COMRAM         
-                cstackCOMRAM                          1        1       5F         1
+                cstackCOMRAM                          2        2       55         1
+                bssCOMRAM                            57       57        4         1
 
         CLASS   ABS1           
+                abs_s1                                1        1        1         1
 
         CLASS   BIGRAM         
 
         CLASS   RAM            
 
         CLASS   BANK0          
-                cstackBANK0                          60       60       81         1
-                bssBANK0                             E1       E1       13         1
+                cstackBANK0                          60       60       78         1
+                bssBANK0                             D8       D8       19         1
 
         CLASS   BANK1          
-                bssBANK1                            100      100       D2         1
+                bssBANK1                            100      100       CA         1
 
         CLASS   BANK2          
-                bssBANK2                            200      200       49         1
+                bssBANK2                            200      200       91         1
 
         CLASS   BANK3          
 
@@ -226,25 +233,25 @@ TOTAL           Name                               Link     Load   Length     Sp
 SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class
 
                 reset_vec                      000000  000004  000004         0       0  CODE    
-                cstackCOMRAM                   000001  00005F  000060         1       1  COMRAM  
-                cstackBANK0                    000060  000094  0000F4        60       1  BANK0   
-                bssBANK1                       000100  0000D2  0001D2       100       1  BANK1   
-                bssBANK2                       000200  000049  000249       200       1  BANK2   
+                cstackCOMRAM                   000002  000059  00005B         2       1  COMRAM  
+                intcode                        000008  0000E2  0000EA         4       0  CODE    
+                cstackBANK0                    000060  000091  0000F1        60       1  BANK0   
+                bssBANK1                       000100  0000CA  0001CA       100       1  BANK1   
+                bssBANK2                       000200  000091  000291       200       1  BANK2   
                 smallconst                     001000  000002  001002       800       0  SMALLCON
-                text0                          001002  002D1A  003D1C       801       0  CODE    
-                init                           01FFFC  000004  020000      FFFE       0  CODE    
+                text0                          001002  002D54  003D56       801       0  CODE    
 
 
 UNUSED ADDRESS RANGES
 
         Name                Unused          Largest block    Delta
-        BANK0            0000F4-0000FF                C
-        BANK1            0001D2-0001FF               2E
+        BANK0            0000F1-0000FF                F
+        BANK1            0001CA-0001FF               36
         BANK10           000A00-000AFF              100
         BANK11           000B00-000BFF              100
         BANK12           000C00-000CFF              100
         BANK14           000E00-000E1E               1F
-        BANK2            000249-0002FF               B7
+        BANK2            000291-0002FF               6F
         BANK3            000300-0003FF              100
         BANK4            000400-0004FF              100
         BANK5            000500-0005FF              100
@@ -252,131 +259,137 @@ UNUSED ADDRESS RANGES
         BANK7            000700-0007FF              100
         BANK8            000800-0008FF              100
         BANK9            000900-0009FF              100
-        BIGRAM           0000F4-0000FF                C
-                         0001D2-0001FF               2E
-                         000249-000CFF              AB7
+        BIGRAM           00005B-00005F                5
+                         0000F1-0000FF                F
+                         0001CA-0001FF               36
+                         000291-000CFF              A6F
                          000E00-000E1E               1F
         BIGSFR           000D00-000DFF              100
                          000E1F-000FFF              1E1
-        CODE             000004-000FFF              FFC
-                         003D1C-01FFFB            1C2E0
-        CONST            000004-000FFF              FFC
-                         003D1C-01FFFB            1C2E0
+        CODE             000004-000007                4
+                         0000EA-000FFF              F16
+                         003D56-01FFFF            1C2AA
+        COMRAM           00005B-00005F                5
+        CONST            000004-000007                4
+                         0000EA-000FFF              F16
+                         003D56-01FFFF            1C2AA
         EEDATA           310000-3103FF              400
         IDLOC            200000-2000FF              100
-        MEDIUMCONST      003D1C-00FFFF             C2E4
-                         011000-01FFFB             EFFC
-        RAM              0000F4-0000FF                C
-                         0001D2-0001FF               2E
-                         000249-000CFF              100
+        MEDIUMCONST      003D56-00FFFF             C2AA
+                         011000-01FFFF             F000
+        RAM              0000F1-0000FF                F
+                         0001CA-0001FF               36
+                         000291-000CFF              100
                          000E00-000E1E               1F
         SFR              000D00-000DFF              100
                          000E1F-000FFF               E1
-        SMALLCONST       003D1C-00FFFF              100
-                         011000-01FFFB              100
+        SMALLCONST       003D56-00FFFF              100
+                         011000-01FFFF              100
 
                                   Symbol Table
 
-?_Hall_LeerADC                      cstackCOMRAM 000001
-?_Hall_MedirGauss                   cstackCOMRAM 00001B
-?_Hall_UltimoGauss                  cstackCOMRAM 000001
-?_PROTO_CRC16                       cstackCOMRAM 000001
-?___aldiv                           cstackCOMRAM 00000D
-?___fladd                           cstackCOMRAM 000041
-?___fldiv                           cstackCOMRAM 000028
-?___flmul                           cstackCOMRAM 00000F
-?___fltol                           cstackCOMRAM 000051
-?___lmul                            cstackCOMRAM 000001
-?___xxtofl                          cstackCOMRAM 000001
-COBS_Decode@code                    cstackCOMRAM 00000F
-COBS_Decode@copy_length             cstackCOMRAM 00000D
-COBS_Decode@i                       cstackCOMRAM 00000B
-COBS_Decode@input                   cstackCOMRAM 000001
-COBS_Decode@input_length            cstackCOMRAM 000003
-COBS_Decode@output                  cstackCOMRAM 000005
-COBS_Decode@output_capacity         cstackCOMRAM 000006
-COBS_Decode@output_length           cstackCOMRAM 000008
-COBS_Decode@read_index              cstackCOMRAM 000010
-COBS_Decode@write_index             cstackCOMRAM 000012
-COBS_Encode@code                    cstackCOMRAM 00000D
-COBS_Encode@code_index              cstackCOMRAM 00000B
-COBS_Encode@input                   cstackCOMRAM 000001
-COBS_Encode@input_length            cstackCOMRAM 000002
-COBS_Encode@output                  cstackCOMRAM 000004
-COBS_Encode@output_capacity         cstackCOMRAM 000006
-COBS_Encode@output_length           cstackCOMRAM 000008
-COBS_Encode@read_index              cstackCOMRAM 000009
-COBS_Encode@write_index             cstackCOMRAM 00000E
-Hall_MedirGauss@adc_prom            cstackCOMRAM 000025
-Hall_MedirGauss@i                   cstackCOMRAM 00002B
-Hall_MedirGauss@mv                  cstackCOMRAM 000021
-Hall_MedirGauss@suma                cstackCOMRAM 000027
-LINK_IsValidCommand@command         cstackCOMRAM 000002
-LINK_ReadCommand@command            cstackBANK0  0000B1
-LINK_ReadCommand@received_byte      cstackCOMRAM 00001E
-LINK_SendFrame@encoded_length       cstackCOMRAM 00001A
-LINK_SendFrame@frame                cstackBANK0  0000AC
-LINK_SendHeartbeat@link_state       cstackBANK0  0000B2
-LINK_SendHeartbeat@uptime_ms        cstackBANK0  0000AE
-LINK_SendResponse@accepted          cstackBANK0  0000B0
-LINK_SendResponse@received_sequence cstackBANK0  0000AE
-LINK_SendStatus@cmd_ok              cstackBANK0  0000B4
-LINK_SendStatus@estado              cstackCOMRAM 00001C
-LINK_SendStatus@gauss               cstackBANK0  0000B1
-LINK_SendStatus@gauss_unsigned      cstackCOMRAM 00001D
-LINK_SendStatus@iman_on             cstackBANK0  0000B3
-LINK_SendStatus@nodo_mapa           cstackBANK0  0000AF
-LINK_SendStatus@nodos               cstackBANK0  0000AE
-LINK_SendStatus@topico              cstackBANK0  0000B0
-Mecanum_Avanzar@v                   cstackBANK0  00006B
-Mecanum_LateralDerecha@v            cstackBANK0  00006B
-Mecanum_LateralIzquierda@v          cstackBANK0  00006B
-Motor_Delantero_Derecha@direccion   cstackCOMRAM 00005E
-Motor_Delantero_Derecha@velocidad   cstackCOMRAM 00005F
-Motor_Delantero_Izquierda@direccion cstackCOMRAM 00005E
-Motor_Delantero_Izquierda@velocidad cstackCOMRAM 00005F
-Motor_SetDuty@cal                   cstackBANK0  000060
-Motor_SetDuty@d                     cstackBANK0  000069
-Motor_SetDuty@m                     cstackBANK0  000068
-Motor_SetDuty@vel_ajustada          cstackBANK0  000064
-Motor_SetDuty@velocidad             cstackCOMRAM 00005B
-Motor_Trasero_Derecha@direccion     cstackCOMRAM 00005E
-Motor_Trasero_Derecha@velocidad     cstackCOMRAM 00005F
-Motor_Trasero_Izquierda@direccion   cstackCOMRAM 00005E
-Motor_Trasero_Izquierda@velocidad   cstackCOMRAM 00005F
-PROTO_CRC16@crc                     cstackCOMRAM 00000A
-PROTO_CRC16@data                    cstackCOMRAM 000001
-PROTO_CRC16@i                       cstackCOMRAM 000007
-PROTO_CRC16@j                       cstackCOMRAM 000009
-PROTO_CRC16@length                  cstackCOMRAM 000002
+?_Hall_LeerADC                      cstackCOMRAM 000007
+?_Hall_MedirGauss                   cstackCOMRAM 000021
+?_Hall_UltimoGauss                  cstackCOMRAM 000007
+?_PROTO_CRC16                       cstackCOMRAM 000007
+?___aldiv                           cstackCOMRAM 000013
+?___fladd                           cstackCOMRAM 000047
+?___fldiv                           cstackCOMRAM 00002E
+?___flmul                           cstackCOMRAM 000015
+?___fltol                           cstackBANK0  000060
+?___lmul                            cstackCOMRAM 000007
+?___xxtofl                          cstackCOMRAM 000007
+COBS_Decode@code                    cstackCOMRAM 000015
+COBS_Decode@copy_length             cstackCOMRAM 000013
+COBS_Decode@i                       cstackCOMRAM 000011
+COBS_Decode@input                   cstackCOMRAM 000007
+COBS_Decode@input_length            cstackCOMRAM 000009
+COBS_Decode@output                  cstackCOMRAM 00000B
+COBS_Decode@output_capacity         cstackCOMRAM 00000C
+COBS_Decode@output_length           cstackCOMRAM 00000E
+COBS_Decode@read_index              cstackCOMRAM 000016
+COBS_Decode@write_index             cstackCOMRAM 000018
+COBS_Encode@code                    cstackCOMRAM 000013
+COBS_Encode@code_index              cstackCOMRAM 000011
+COBS_Encode@input                   cstackCOMRAM 000007
+COBS_Encode@input_length            cstackCOMRAM 000008
+COBS_Encode@output                  cstackCOMRAM 00000A
+COBS_Encode@output_capacity         cstackCOMRAM 00000C
+COBS_Encode@output_length           cstackCOMRAM 00000E
+COBS_Encode@read_index              cstackCOMRAM 00000F
+COBS_Encode@write_index             cstackCOMRAM 000014
+Hall_MedirGauss@adc_prom            cstackCOMRAM 00002B
+Hall_MedirGauss@i                   cstackCOMRAM 000031
+Hall_MedirGauss@mv                  cstackCOMRAM 000027
+Hall_MedirGauss@suma                cstackCOMRAM 00002D
+LINK_IsValidCommand@command         cstackCOMRAM 000008
+LINK_ReadCommand@command            cstackCOMRAM 000029
+LINK_ReadCommand@received_byte      cstackCOMRAM 00002A
+LINK_SendFrame@encoded_length       cstackCOMRAM 000022
+LINK_SendFrame@frame                cstackCOMRAM 000020
+LINK_SendHeartbeat@link_state       cstackCOMRAM 000028
+LINK_SendHeartbeat@uptime_ms        cstackCOMRAM 000024
+LINK_SendResponse@accepted          cstackCOMRAM 000026
+LINK_SendResponse@received_sequence cstackCOMRAM 000024
+LINK_SendStatus@cmd_ok              cstackCOMRAM 00002A
+LINK_SendStatus@estado              cstackCOMRAM 00002B
+LINK_SendStatus@gauss               cstackCOMRAM 000027
+LINK_SendStatus@gauss_unsigned      cstackCOMRAM 00002C
+LINK_SendStatus@iman_on             cstackCOMRAM 000029
+LINK_SendStatus@nodo_mapa           cstackCOMRAM 000025
+LINK_SendStatus@nodos               cstackCOMRAM 000024
+LINK_SendStatus@topico              cstackCOMRAM 000026
+Mecanum_Avanzar@v                   cstackBANK0  00007A
+Mecanum_LateralDerecha@v            cstackBANK0  00007A
+Mecanum_LateralIzquierda@v          cstackBANK0  00007A
+Motor_Delantero_Derecha@direccion   cstackBANK0  000078
+Motor_Delantero_Derecha@velocidad   cstackBANK0  000079
+Motor_Delantero_Izquierda@direccion cstackBANK0  000078
+Motor_Delantero_Izquierda@velocidad cstackBANK0  000079
+Motor_SetDuty@cal                   cstackBANK0  00006D
+Motor_SetDuty@d                     cstackBANK0  000076
+Motor_SetDuty@m                     cstackBANK0  000075
+Motor_SetDuty@vel_ajustada          cstackBANK0  000071
+Motor_SetDuty@velocidad             cstackBANK0  00006A
+Motor_Trasero_Derecha@direccion     cstackBANK0  000078
+Motor_Trasero_Derecha@velocidad     cstackBANK0  000079
+Motor_Trasero_Izquierda@direccion   cstackBANK0  000078
+Motor_Trasero_Izquierda@velocidad   cstackBANK0  000079
+PROTO_CRC16@crc                     cstackCOMRAM 000010
+PROTO_CRC16@data                    cstackCOMRAM 000007
+PROTO_CRC16@i                       cstackCOMRAM 00000D
+PROTO_CRC16@j                       cstackCOMRAM 00000F
+PROTO_CRC16@length                  cstackCOMRAM 000008
 PROTO_EncodeFrame@crc               cstackBANK0  0000A7
-PROTO_EncodeFrame@frame             cstackCOMRAM 000010
+PROTO_EncodeFrame@frame             cstackCOMRAM 000016
 PROTO_EncodeFrame@i                 cstackBANK0  0000A9
-PROTO_EncodeFrame@output            cstackCOMRAM 000012
-PROTO_EncodeFrame@output_capacity   cstackCOMRAM 000014
-PROTO_EncodeFrame@output_length     cstackCOMRAM 000016
+PROTO_EncodeFrame@output            cstackCOMRAM 000018
+PROTO_EncodeFrame@output_capacity   cstackCOMRAM 00001A
+PROTO_EncodeFrame@output_length     cstackCOMRAM 00001C
 PROTO_EncodeFrame@raw               cstackBANK0  000060
 PROTO_EncodeFrame@raw_length        cstackBANK0  0000AA
 PROTO_PushByte@data                 cstackBANK0  0000A8
 PROTO_PushByte@decoded              cstackBANK0  000060
 PROTO_PushByte@decoded_length       cstackBANK0  0000A9
-PROTO_PushByte@received_frame       cstackCOMRAM 00001B
+PROTO_PushByte@received_frame       cstackCOMRAM 000021
 PROTO_PushByte@valid                cstackBANK0  0000A7
-PROTO_ValidateRaw@calculated_crc    cstackCOMRAM 000018
-PROTO_ValidateRaw@expected_length   cstackCOMRAM 000014
-PROTO_ValidateRaw@frame             cstackCOMRAM 00000F
-PROTO_ValidateRaw@i                 cstackCOMRAM 00001A
-PROTO_ValidateRaw@raw               cstackCOMRAM 00000C
-PROTO_ValidateRaw@raw_length        cstackCOMRAM 00000D
-PROTO_ValidateRaw@received_crc      cstackCOMRAM 000016
-UART2C_FlushRx@basura               cstackCOMRAM 000001
-UART2C_FlushRx@basura_1105          cstackCOMRAM 000002
-UART2C_Init@gie_estado              cstackCOMRAM 000003
-UART2C_ReadByte@basura              cstackCOMRAM 000002
-UART2C_ReadByte@data                cstackCOMRAM 000001
-UART2C_WriteBuffer@data             cstackCOMRAM 000001
-UART2C_WriteBuffer@i                cstackCOMRAM 000005
-UART2C_WriteBuffer@length           cstackCOMRAM 000003
+PROTO_ValidateRaw@calculated_crc    cstackCOMRAM 00001E
+PROTO_ValidateRaw@expected_length   cstackCOMRAM 00001A
+PROTO_ValidateRaw@frame             cstackCOMRAM 000015
+PROTO_ValidateRaw@i                 cstackCOMRAM 000020
+PROTO_ValidateRaw@raw               cstackCOMRAM 000012
+PROTO_ValidateRaw@raw_length        cstackCOMRAM 000013
+PROTO_ValidateRaw@received_crc      cstackCOMRAM 00001C
+UART2C_FlushRx@basura               cstackCOMRAM 000008
+UART2C_FlushRx@rc2ie_estado         cstackCOMRAM 000007
+UART2C_ISR@dato                     cstackCOMRAM 000005
+UART2C_ISR@error_trama              cstackCOMRAM 000004
+UART2C_ISR@siguiente                cstackCOMRAM 000006
+UART2C_Init@gie_estado              cstackCOMRAM 000009
+UART2C_ReadByte@data                cstackCOMRAM 000007
+UART2C_WriteBuffer@data             cstackCOMRAM 000007
+UART2C_WriteBuffer@i                cstackCOMRAM 00000B
+UART2C_WriteBuffer@length           cstackCOMRAM 000009
 _ADACQ                              (abs)        000F57
 _ADCON0                             (abs)        000F5B
 _ADCON0bits                         (abs)        000F5B
@@ -397,52 +410,53 @@ _CCP2CON                            (abs)        000FA7
 _CCPR1                              (abs)        000FA9
 _CCPR2                              (abs)        000FA5
 _CCPTMRS                            (abs)        000FAD
-_COBS_Decode                        text26       002B72
-_COBS_Encode                        text32       002CBE
-_Hall_Actualizar                    text43       003770
-_Hall_ImanPresente                  text42       003D16
-_Hall_Init                          text41       003C86
-_Hall_LeerADC                       text47       003ABA
-_Hall_MedirGauss                    text44       003044
-_Hall_ResetEstado                   text40       003CFA
-_Hall_UltimoGauss                   text39       003D0C
+_COBS_Decode                        text27       002B70
+_COBS_Encode                        text33       002CBC
+_Hall_Actualizar                    text44       0037DE
+_Hall_ImanPresente                  text43       003D52
+_Hall_Init                          text42       003CB6
+_Hall_LeerADC                       text48       003B0E
+_Hall_MedirGauss                    text45       00303A
+_Hall_ResetEstado                   text41       003D38
+_Hall_UltimoGauss                   text40       003D48
 _INLVLDbits                         (abs)        000F1D
 _INTCONbits                         (abs)        000FF2
 _LATA                               (abs)        000F82
 _LATAbits                           (abs)        000F82
 _LATB                               (abs)        000F83
 _LATBbits                           (abs)        000F83
-_LINK_Init                          text34       003CCA
-_LINK_IsValidCommand                text33       0035AE
-_LINK_IsValidCommand$1136           cstackCOMRAM 000001
-_LINK_ReadCommand                   text22       002E08
-_LINK_SendFrame                     text28       00392A
-_LINK_SendHeartbeat                 text21       0038DC
-_LINK_SendResponse                  text27       003626
-_LINK_SendResponse$1145             cstackCOMRAM 00001C
-_LINK_SendStatus                    text20       003832
-_Mecanum_Avanzar                    text8        003BD0
-_Mecanum_LateralDerecha             text7        003B9A
-_Mecanum_LateralIzquierda           text6        003B64
-_Motor_Delantero_Derecha            text12       003A3E
-_Motor_Delantero_Izquierda          text11       0039FC
-_Motor_Init                         text4        00346C
-_Motor_SetDuty                      text13       0022C6
-_Motor_Stop_All                     text5        003C5C
-_Motor_Trasero_Derecha              text10       0039BA
-_Motor_Trasero_Izquierda            text9        003978
+_LINK_Init                          text35       003CF8
+_LINK_IsValidCommand                text34       003626
+_LINK_IsValidCommand$1216           cstackCOMRAM 000007
+_LINK_ReadCommand                   text23       002F22
+_LINK_SendFrame                     text29       00389C
+_LINK_SendHeartbeat                 text22       0038EA
+_LINK_SendResponse                  text28       00370A
+_LINK_SendResponse$1225             cstackCOMRAM 000027
+_LINK_SendStatus                    text21       003846
+_Mecanum_Avanzar                    text9        003C22
+_Mecanum_LateralDerecha             text8        003BEC
+_Mecanum_LateralIzquierda           text7        003BB6
+_Motor_Delantero_Derecha            text13       003A54
+_Motor_Delantero_Izquierda          text12       003A0E
+_Motor_Init                         text5        003464
+_Motor_SetDuty                      text14       0022C6
+_Motor_Stop_All                     text6        003C58
+_Motor_Trasero_Derecha              text11       0039C8
+_Motor_Trasero_Izquierda            text10       003982
 _OSCCON1                            (abs)        000ED3
 _OSCFRQ                             (abs)        000ED9
 _OSCSTATbits                        (abs)        000ED6
+_PIE3bits                           (abs)        000EC0
 _PIR3bits                           (abs)        000EC8
 _PIR4bits                           (abs)        000EC9
 _PPSLOCK                            (abs)        000E9B
 _PPSLOCKbits                        (abs)        000E9B
-_PROTO_CRC16                        text31       00351C
-_PROTO_EncodeFrame                  text30       002616
-_PROTO_Init                         text37       003A80
-_PROTO_PushByte                     text24       002F28
-_PROTO_ValidateRaw                  text25       0027F6
+_PROTO_CRC16                        text32       003514
+_PROTO_EncodeFrame                  text31       002614
+_PROTO_Init                         text38       003AD4
+_PROTO_PushByte                     text25       002E06
+_PROTO_ValidateRaw                  text26       0027F4
 _PWM3CON                            (abs)        000FA4
 _PWM3DCH                            (abs)        000FA3
 _PWM3DCL                            (abs)        000FA2
@@ -469,11 +483,13 @@ _TRISDbits                          (abs)        000F8A
 _TRISEbits                          (abs)        000F8B
 _TX2REG                             (abs)        000E95
 _TX2STAbits                         (abs)        000E99
-_UART2C_FlushRx                     text35       003AF4
-_UART2C_Init                        text3        0037D6
-_UART2C_ReadByte                    text23       00388A
-_UART2C_Recover                     text36       003CE4
-_UART2C_WriteBuffer                 text29       00369A
+_UART2C_EnableRxInterrupt           text4        003D28
+_UART2C_FlushRx                     text36       003A9A
+_UART2C_ISR                         intcode      000008
+_UART2C_Init                        text3        0035A6
+_UART2C_ReadByte                    text24       003936
+_UART2C_Recover                     text37       003D12
+_UART2C_WriteBuffer                 text30       00369E
 __HRAM                              (abs)        000000
 __H__absolute__                     __absolute__ 000000
 __Habs1                             abs1         000000
@@ -499,6 +515,7 @@ __Hbss                              bss          000000
 __HbssBANK0                         bssBANK0     000000
 __HbssBANK1                         bssBANK1     000000
 __HbssBANK2                         bssBANK2     000000
+__HbssCOMRAM                        bssCOMRAM    000000
 __Hcinit                            cinit        000000
 __Hclrtext                          clrtext      000000
 __Hcomram                           comram       000000
@@ -515,8 +532,8 @@ __Hibigdata                         ibigdata     000000
 __Hidata                            idata        000000
 __Hidloc                            idloc        000000
 __Hifardata                         ifardata     000000
-__Hinit                             init         020000
-__Hintcode                          intcode      000008
+__Hinit                             init         0000EA
+__Hintcode                          intcode      0000E6
 __Hintcode_body                     intcode_body 000000
 __Hintcodelo                        intcodelo    000018
 __Hintentry                         intentry     000000
@@ -540,8 +557,8 @@ __Hsfr                              sfr          000000
 __Hsivt_hi                          sivt_hi      000000
 __Hsivt_lo                          sivt_lo      000018
 __Hsmallconst                       smallconst   001002
-__Hspace_0                          (abs)        020000
-__Hspace_1                          (abs)        000249
+__Hspace_0                          (abs)        003D56
+__Hspace_1                          (abs)        000291
 __Hspace_2                          (abs)        000000
 __Hspace_4                          (abs)        60000C
 __Hstack                            stack        000000
@@ -591,6 +608,7 @@ __Htext44                           text44       000000
 __Htext45                           text45       000000
 __Htext46                           text46       000000
 __Htext47                           text47       000000
+__Htext48                           text48       000000
 __Htext5                            text5        000000
 __Htext6                            text6        000000
 __Htext7                            text7        000000
@@ -621,6 +639,7 @@ __Lbss                              bss          000000
 __LbssBANK0                         bssBANK0     000000
 __LbssBANK1                         bssBANK1     000000
 __LbssBANK2                         bssBANK2     000000
+__LbssCOMRAM                        bssCOMRAM    000000
 __Lcinit                            cinit        000000
 __Lclrtext                          clrtext      000000
 __Lcomram                           comram       000000
@@ -637,7 +656,7 @@ __Libigdata                         ibigdata     000000
 __Lidata                            idata        000000
 __Lidloc                            idloc        000000
 __Lifardata                         ifardata     000000
-__Linit                             init         01FFFC
+__Linit                             init         0000E6
 __Lintcode                          intcode      000008
 __Lintcode_body                     intcode_body 000000
 __Lintcodelo                        intcodelo    000018
@@ -713,53 +732,54 @@ __Ltext44                           text44       000000
 __Ltext45                           text45       000000
 __Ltext46                           text46       000000
 __Ltext47                           text47       000000
+__Ltext48                           text48       000000
 __Ltext5                            text5        000000
 __Ltext6                            text6        000000
 __Ltext7                            text7        000000
 __Ltext8                            text8        000000
 __Ltext9                            text9        000000
-__S0                                (abs)        020000
-__S1                                (abs)        000249
+__S0                                (abs)        003D56
+__S1                                (abs)        000291
 __S4                                (abs)        000000
 __S5                                (abs)        000000
-___aldiv                            text46       003158
-___aldiv@counter                    cstackCOMRAM 000015
-___aldiv@dividend                   cstackCOMRAM 00000D
-___aldiv@divisor                    cstackCOMRAM 000011
-___aldiv@quotient                   cstackCOMRAM 000017
-___aldiv@sign                       cstackCOMRAM 000016
-___fladd                            text19       00165C
-___fladd@a                          cstackCOMRAM 000045
-___fladd@aexp                       cstackCOMRAM 00004E
-___fladd@b                          cstackCOMRAM 000041
-___fladd@bexp                       cstackCOMRAM 00004F
-___fladd@grs                        cstackCOMRAM 000050
-___fladd@signs                      cstackCOMRAM 00004D
-___fldiv                            text18       001F38
-___fldiv@a                          cstackCOMRAM 00002C
-___fldiv@aexp                       cstackCOMRAM 000040
-___fldiv@b                          cstackCOMRAM 000028
-___fldiv@bexp                       cstackCOMRAM 00003F
-___fldiv@grs                        cstackCOMRAM 00003B
-___fldiv@new_exp                    cstackCOMRAM 000039
-___fldiv@rem                        cstackCOMRAM 000034
-___fldiv@sign                       cstackCOMRAM 000038
-___flge                             text17       003368
-___flge@ff1                         cstackCOMRAM 000001
-___flge@ff2                         cstackCOMRAM 000005
-___flmul                            text16       001B12
-___flmul@a                          cstackCOMRAM 000013
-___flmul@aexp                       cstackCOMRAM 000020
-___flmul@b                          cstackCOMRAM 00000F
-___flmul@bexp                       cstackCOMRAM 000021
-___flmul@grs                        cstackCOMRAM 00001C
-___flmul@prod                       cstackCOMRAM 000022
-___flmul@sign                       cstackCOMRAM 00001B
-___flmul@temp                       cstackCOMRAM 000026
-___fltol                            text15       003262
-___fltol@exp1                       cstackCOMRAM 00005A
-___fltol@f1                         cstackCOMRAM 000051
-___fltol@sign1                      cstackCOMRAM 000059
+___aldiv                            text47       00314E
+___aldiv@counter                    cstackCOMRAM 00001B
+___aldiv@dividend                   cstackCOMRAM 000013
+___aldiv@divisor                    cstackCOMRAM 000017
+___aldiv@quotient                   cstackCOMRAM 00001D
+___aldiv@sign                       cstackCOMRAM 00001C
+___fladd                            text20       00165C
+___fladd@a                          cstackCOMRAM 00004B
+___fladd@aexp                       cstackCOMRAM 000054
+___fladd@b                          cstackCOMRAM 000047
+___fladd@bexp                       cstackCOMRAM 000055
+___fladd@grs                        cstackCOMRAM 000056
+___fladd@signs                      cstackCOMRAM 000053
+___fldiv                            text19       001F38
+___fldiv@a                          cstackCOMRAM 000032
+___fldiv@aexp                       cstackCOMRAM 000046
+___fldiv@b                          cstackCOMRAM 00002E
+___fldiv@bexp                       cstackCOMRAM 000045
+___fldiv@grs                        cstackCOMRAM 000041
+___fldiv@new_exp                    cstackCOMRAM 00003F
+___fldiv@rem                        cstackCOMRAM 00003A
+___fldiv@sign                       cstackCOMRAM 00003E
+___flge                             text18       003360
+___flge@ff1                         cstackCOMRAM 000007
+___flge@ff2                         cstackCOMRAM 00000B
+___flmul                            text17       001B12
+___flmul@a                          cstackCOMRAM 000019
+___flmul@aexp                       cstackCOMRAM 000026
+___flmul@b                          cstackCOMRAM 000015
+___flmul@bexp                       cstackCOMRAM 000027
+___flmul@grs                        cstackCOMRAM 000022
+___flmul@prod                       cstackCOMRAM 000028
+___flmul@sign                       cstackCOMRAM 000021
+___flmul@temp                       cstackCOMRAM 00002C
+___fltol                            text16       003258
+___fltol@exp1                       cstackBANK0  000069
+___fltol@f1                         cstackBANK0  000060
+___fltol@sign1                      cstackBANK0  000068
 ___heap_hi                          (abs)        000000
 ___heap_lo                          (abs)        000000
 ___inthi_sp                         stack        000000
@@ -768,249 +788,267 @@ ___inthi_stack_lo                   stack        000000
 ___intlo_sp                         stack        000000
 ___intlo_stack_hi                   stack        000000
 ___intlo_stack_lo                   stack        000000
-___lmul                             text45       003706
-___lmul@multiplicand                cstackCOMRAM 000005
-___lmul@multiplier                  cstackCOMRAM 000001
-___lmul@product                     cstackCOMRAM 000009
+___lmul                             text46       003774
+___lmul@multiplicand                cstackCOMRAM 00000B
+___lmul@multiplier                  cstackCOMRAM 000007
+___lmul@product                     cstackCOMRAM 00000F
 ___param_bank                       (abs)        000000
 ___rparam_used                      (abs)        000001
 ___sp                               stack        000000
 ___stack_hi                         stack        000000
 ___stack_lo                         stack        000000
-___xxtofl                           text14       0029BE
-___xxtofl@arg                       cstackCOMRAM 00000B
-___xxtofl@exp                       cstackCOMRAM 00000A
-___xxtofl@sign                      cstackCOMRAM 000009
-___xxtofl@val                       cstackCOMRAM 000001
+___xxtofl                           text15       0029BC
+___xxtofl@arg                       cstackCOMRAM 000011
+___xxtofl@exp                       cstackCOMRAM 000010
+___xxtofl@sign                      cstackCOMRAM 00000F
+___xxtofl@val                       cstackCOMRAM 000007
 __accesstop                         (abs)        000060
 __activetblptr                      (abs)        000003
-__end_of_COBS_Decode                text26       002CBE
-__end_of_COBS_Encode                text32       002E08
-__end_of_Hall_Actualizar            text43       0037D6
-__end_of_Hall_ImanPresente          text42       003D1C
-__end_of_Hall_Init                  text41       003CB0
-__end_of_Hall_LeerADC               text47       003AF4
-__end_of_Hall_MedirGauss            text44       003158
-__end_of_Hall_ResetEstado           text40       003D0C
-__end_of_Hall_UltimoGauss           text39       003D16
-__end_of_LINK_Init                  text34       003CE4
-__end_of_LINK_IsValidCommand        text33       003626
-__end_of_LINK_ReadCommand           text22       002F28
-__end_of_LINK_SendFrame             text28       003978
-__end_of_LINK_SendHeartbeat         text21       00392A
-__end_of_LINK_SendResponse          text27       00369A
-__end_of_LINK_SendStatus            text20       00388A
-__end_of_Mecanum_Avanzar            text8        003C06
-__end_of_Mecanum_LateralDerecha     text7        003BD0
-__end_of_Mecanum_LateralIzquierda   text6        003B9A
-__end_of_Motor_Delantero_Derecha    text12       003A80
-__end_of_Motor_Delantero_Izquierda  text11       003A3E
-__end_of_Motor_Init                 text4        00351C
-__end_of_Motor_SetDuty              text13       002616
-__end_of_Motor_Stop_All             text5        003C86
-__end_of_Motor_Trasero_Derecha      text10       0039FC
-__end_of_Motor_Trasero_Izquierda    text9        0039BA
-__end_of_PROTO_CRC16                text31       0035AE
-__end_of_PROTO_EncodeFrame          text30       0027F6
-__end_of_PROTO_Init                 text37       003ABA
-__end_of_PROTO_PushByte             text24       003044
-__end_of_PROTO_ValidateRaw          text25       0029BE
-__end_of_UART2C_FlushRx             text35       003B2C
-__end_of_UART2C_Init                text3        003832
-__end_of_UART2C_ReadByte            text23       0038DC
-__end_of_UART2C_Recover             text36       003CFA
-__end_of_UART2C_WriteBuffer         text29       003706
-__end_of___aldiv                    text46       003262
-__end_of___fladd                    text19       001B12
-__end_of___fldiv                    text18       0022C6
-__end_of___flge                     text17       00346C
-__end_of___flmul                    text16       001F38
-__end_of___fltol                    text15       003368
-__end_of___lmul                     text45       003770
-__end_of___xxtofl                   text14       002B72
-__end_of__initialization            cinit        003C56
-__end_of_init_clock                 text2        003CCA
+__end_of_COBS_Decode                text27       002CBC
+__end_of_COBS_Encode                text33       002E06
+__end_of_Hall_Actualizar            text44       003846
+__end_of_Hall_ImanPresente          text43       003D56
+__end_of_Hall_Init                  text42       003CDE
+__end_of_Hall_LeerADC               text48       003B48
+__end_of_Hall_MedirGauss            text45       00314E
+__end_of_Hall_ResetEstado           text41       003D48
+__end_of_Hall_UltimoGauss           text40       003D52
+__end_of_LINK_Init                  text35       003D12
+__end_of_LINK_IsValidCommand        text34       00369E
+__end_of_LINK_ReadCommand           text23       00303A
+__end_of_LINK_SendFrame             text29       0038EA
+__end_of_LINK_SendHeartbeat         text22       003936
+__end_of_LINK_SendResponse          text28       003774
+__end_of_LINK_SendStatus            text21       00389C
+__end_of_Mecanum_Avanzar            text9        003C58
+__end_of_Mecanum_LateralDerecha     text8        003C22
+__end_of_Mecanum_LateralIzquierda   text7        003BEC
+__end_of_Motor_Delantero_Derecha    text13       003A9A
+__end_of_Motor_Delantero_Izquierda  text12       003A54
+__end_of_Motor_Init                 text5        003514
+__end_of_Motor_SetDuty              text14       002614
+__end_of_Motor_Stop_All             text6        003C8A
+__end_of_Motor_Trasero_Derecha      text11       003A0E
+__end_of_Motor_Trasero_Izquierda    text10       0039C8
+__end_of_PROTO_CRC16                text32       0035A6
+__end_of_PROTO_EncodeFrame          text31       0027F4
+__end_of_PROTO_Init                 text38       003B0E
+__end_of_PROTO_PushByte             text25       002F22
+__end_of_PROTO_ValidateRaw          text26       0029BC
+__end_of_UART2C_EnableRxInterrupt   text4        003D38
+__end_of_UART2C_FlushRx             text36       003AD4
+__end_of_UART2C_ISR                 intcode      0000E6
+__end_of_UART2C_Init                text3        003626
+__end_of_UART2C_ReadByte            text24       003982
+__end_of_UART2C_Recover             text37       003D28
+__end_of_UART2C_WriteBuffer         text30       00370A
+__end_of___aldiv                    text47       003258
+__end_of___fladd                    text20       001B12
+__end_of___fldiv                    text19       0022C6
+__end_of___flge                     text18       003464
+__end_of___flmul                    text17       001F38
+__end_of___fltol                    text16       003360
+__end_of___lmul                     text46       0037DE
+__end_of___xxtofl                   text15       002B70
+__end_of__initialization            cinit        003BAC
+__end_of_init_clock                 text2        003CF8
 __end_of_main                       text0        00165C
-__end_of_memset                     text38       003B64
-__end_of_sensores_alta_impedancia   text1        003C32
-__initialization                    cinit        003C32
+__end_of_memset                     text39       003B80
+__end_of_sensores_alta_impedancia   text1        003CB6
+__initialization                    cinit        003B80
 __mediumconst                       smallconst   001000
-__pbssBANK0                         bssBANK0     0000E1
+__pbssBANK0                         bssBANK0     0000D8
 __pbssBANK1                         bssBANK1     000100
 __pbssBANK2                         bssBANK2     000200
-__pcinit                            cinit        003C32
+__pbssCOMRAM                        bssCOMRAM    000057
+__pcinit                            cinit        003B80
 __pcstackBANK0                      cstackBANK0  000060
-__pcstackCOMRAM                     cstackCOMRAM 000001
+__pcstackCOMRAM                     cstackCOMRAM 000002
+__pintcode                          intcode      000008
 __psmallconst                       smallconst   001000
 __ptext0                            text0        001002
-__ptext1                            text1        003C06
-__ptext10                           text10       0039BA
-__ptext11                           text11       0039FC
-__ptext12                           text12       003A3E
-__ptext13                           text13       0022C6
-__ptext14                           text14       0029BE
-__ptext15                           text15       003262
-__ptext16                           text16       001B12
-__ptext17                           text17       003368
-__ptext18                           text18       001F38
-__ptext19                           text19       00165C
-__ptext2                            text2        003CB0
-__ptext20                           text20       003832
-__ptext21                           text21       0038DC
-__ptext22                           text22       002E08
-__ptext23                           text23       00388A
-__ptext24                           text24       002F28
-__ptext25                           text25       0027F6
-__ptext26                           text26       002B72
-__ptext27                           text27       003626
-__ptext28                           text28       00392A
-__ptext29                           text29       00369A
-__ptext3                            text3        0037D6
-__ptext30                           text30       002616
-__ptext31                           text31       00351C
-__ptext32                           text32       002CBE
-__ptext33                           text33       0035AE
-__ptext34                           text34       003CCA
-__ptext35                           text35       003AF4
-__ptext36                           text36       003CE4
-__ptext37                           text37       003A80
-__ptext38                           text38       003B2C
-__ptext39                           text39       003D0C
-__ptext4                            text4        00346C
-__ptext40                           text40       003CFA
-__ptext41                           text41       003C86
-__ptext42                           text42       003D16
-__ptext43                           text43       003770
-__ptext44                           text44       003044
-__ptext45                           text45       003706
-__ptext46                           text46       003158
-__ptext47                           text47       003ABA
-__ptext5                            text5        003C5C
-__ptext6                            text6        003B64
-__ptext7                            text7        003B9A
-__ptext8                            text8        003BD0
-__ptext9                            text9        003978
+__ptext1                            text1        003C8A
+__ptext10                           text10       003982
+__ptext11                           text11       0039C8
+__ptext12                           text12       003A0E
+__ptext13                           text13       003A54
+__ptext14                           text14       0022C6
+__ptext15                           text15       0029BC
+__ptext16                           text16       003258
+__ptext17                           text17       001B12
+__ptext18                           text18       003360
+__ptext19                           text19       001F38
+__ptext2                            text2        003CDE
+__ptext20                           text20       00165C
+__ptext21                           text21       003846
+__ptext22                           text22       0038EA
+__ptext23                           text23       002F22
+__ptext24                           text24       003936
+__ptext25                           text25       002E06
+__ptext26                           text26       0027F4
+__ptext27                           text27       002B70
+__ptext28                           text28       00370A
+__ptext29                           text29       00389C
+__ptext3                            text3        0035A6
+__ptext30                           text30       00369E
+__ptext31                           text31       002614
+__ptext32                           text32       003514
+__ptext33                           text33       002CBC
+__ptext34                           text34       003626
+__ptext35                           text35       003CF8
+__ptext36                           text36       003A9A
+__ptext37                           text37       003D12
+__ptext38                           text38       003AD4
+__ptext39                           text39       003B48
+__ptext4                            text4        003D28
+__ptext40                           text40       003D48
+__ptext41                           text41       003D38
+__ptext42                           text42       003CB6
+__ptext43                           text43       003D52
+__ptext44                           text44       0037DE
+__ptext45                           text45       00303A
+__ptext46                           text46       003774
+__ptext47                           text47       00314E
+__ptext48                           text48       003B0E
+__ptext5                            text5        003464
+__ptext6                            text6        003C58
+__ptext7                            text7        003BB6
+__ptext8                            text8        003BEC
+__ptext9                            text9        003C22
 __ramtop                            ramtop       001000
 __smallconst                        smallconst   001000
-_g_iman_presente                    bssBANK0     0000EB
-_g_ultimo_gauss                     bssBANK0     0000E7
-_have_last_rx_sequence              bssBANK0     0000E9
-_init_clock                         text2        003CB0
-_last_rx_sequence                   bssBANK0     0000E1
+_g_iman_presente                    bssCOMRAM    00005A
+_g_ultimo_gauss                     bssBANK0     0000E6
+_have_last_rx_sequence              bssCOMRAM    000057
+_init_clock                         text2        003CDE
+_last_rx_sequence                   bssBANK0     0000D8
 _main                               text0        001002
-_main$304                           cstackBANK0  0000D3
-_main$305                           cstackBANK0  0000CB
-_memset                             text38       003B2C
-_proto_stats                        bssBANK0     0000EC
-_rx_buffer                          bssBANK1     000100
-_rx_discard                         bssBANK0     0000EA
-_rx_frame                           bssBANK1     00018D
-_rx_length                          bssBANK0     0000E5
-_sensores_alta_impedancia           text1        003C06
+_main$308                           cstackBANK0  0000CA
+_main$309                           cstackBANK0  0000C2
+_memset                             text39       003B48
+_proto_stats                        bssBANK0     0000E9
+_rx_buffer                          bssBANK2     000249
+_rx_buffer@uart2_com$F1093          bssBANK1     000100
+_rx_buffer_overflows                bssBANK0     0000DE
+_rx_discard                         bssBANK0     0000E8
+_rx_frame                           bssBANK1     000185
+_rx_framing_errors                  bssBANK0     0000E0
+_rx_head                            bssCOMRAM    000059
+_rx_length                          bssBANK0     0000E4
+_rx_overrun_errors                  bssBANK0     0000E2
+_rx_received_bytes                  bssBANK0     0000DC
+_rx_tail                            bssCOMRAM    000058
+_sensores_alta_impedancia           text1        003C8A
 _tx_buffer                          bssBANK2     000200
-_tx_frame                           bssBANK1     000148
-_tx_sequence                        bssBANK0     0000E3
-end_of_initialization               cinit        003C56
+_tx_frame                           bssBANK1     000140
+_tx_sequence                        bssBANK0     0000DA
+btemp                               (abs)        000001
+btemp0                              (abs)        000001
+btemp1                              (abs)        000002
+end_of_initialization               cinit        003BAC
+int$flags                           (abs)        000001
 intlevel0                           text         000000
 intlevel1                           text         000000
 intlevel2                           text         000000
 intlevel3                           text         000000
 isa$std                             (abs)        000001
 isa$xinst                           (abs)        000000
-main@cmd_lock                       cstackBANK0  0000D1
-main@cmd_normal                     cstackBANK0  0000DA
-main@cmd_ok                         cstackBANK0  0000D7
-main@comando_nuevo                  cstackBANK0  0000D4
-main@deb_activo                     cstackBANK0  0000D5
-main@en_movimiento                  cstackBANK0  0000CA
-main@enviar_ya                      cstackBANK0  0000D6
-main@estado                         cstackBANK0  0000E0
-main@estop_recibido                 cstackBANK0  0000D2
-main@nodo_mapa                      cstackBANK0  0000D8
-main@nodos                          cstackBANK0  0000DB
-main@nuevo_iman                     cstackBANK0  0000C9
-main@t_cmd                          cstackBANK0  0000BD
-main@t_heartbeat                    cstackBANK0  0000C5
-main@t_iman                         cstackBANK0  0000CD
-main@t_pausa                        cstackBANK0  0000B9
-main@t_tel                          cstackBANK0  0000C1
-main@tiempo_ms                      cstackBANK0  0000DC
-main@topico                         cstackBANK0  0000D9
-memset@c                            cstackCOMRAM 000003
-memset@dest                         cstackCOMRAM 000001
-memset@n                            cstackCOMRAM 000005
-memset@p                            cstackCOMRAM 000007
+main@cmd_lock                       cstackBANK0  0000C8
+main@cmd_normal                     cstackBANK0  0000D1
+main@cmd_ok                         cstackBANK0  0000CE
+main@comando_nuevo                  cstackBANK0  0000CB
+main@deb_activo                     cstackBANK0  0000CC
+main@en_movimiento                  cstackBANK0  0000C1
+main@enviar_ya                      cstackBANK0  0000CD
+main@estado                         cstackBANK0  0000D7
+main@estop_recibido                 cstackBANK0  0000C9
+main@nodo_mapa                      cstackBANK0  0000CF
+main@nodos                          cstackBANK0  0000D2
+main@nuevo_iman                     cstackBANK0  0000C0
+main@t_cmd                          cstackBANK0  0000B4
+main@t_heartbeat                    cstackBANK0  0000BC
+main@t_iman                         cstackBANK0  0000C4
+main@t_pausa                        cstackBANK0  0000B0
+main@t_tel                          cstackBANK0  0000B8
+main@tiempo_ms                      cstackBANK0  0000D3
+main@topico                         cstackBANK0  0000D0
+memset@c                            cstackCOMRAM 000009
+memset@dest                         cstackCOMRAM 000007
+memset@n                            cstackCOMRAM 00000B
+memset@p                            cstackCOMRAM 00000D
 stackhi                             (abs)        000000
 stacklo                             (abs)        000000
-start                               init         01FFFC
-start_initialization                cinit        003C32
+start                               init         0000E6
+start_initialization                cinit        003B80
 
 
 MODULE INFORMATION
 
 Module		Function		Class		Link	Load	Size
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\flge.c
-		___flge        		CODE           	3368	0000	260
+		___flge        		CODE           	3360	0000	260
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\flge.c estimated size: 260
 
 enlace_pic.c
-		_LINK_SendStatus		CODE           	3832	0000	88
-		_LINK_SendHeartbeat		CODE           	38DC	0000	78
-		_LINK_Init     		CODE           	3CCA	0000	26
-		_LINK_ReadCommand		CODE           	2E08	0000	288
-		_LINK_IsValidCommand		CODE           	35AE	0000	120
-		_LINK_SendFrame		CODE           	392A	0000	78
-		_LINK_SendResponse		CODE           	3626	0000	116
+		_LINK_SendStatus		CODE           	3846	0000	86
+		_LINK_SendHeartbeat		CODE           	38EA	0000	76
+		_LINK_Init     		CODE           	3CF8	0000	26
+		_LINK_ReadCommand		CODE           	2F22	0000	280
+		_LINK_IsValidCommand		CODE           	3626	0000	120
+		_LINK_SendFrame		CODE           	389C	0000	78
+		_LINK_SendResponse		CODE           	370A	0000	106
 
-enlace_pic.c estimated size: 794
+enlace_pic.c estimated size: 772
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
-		___lmul        		CODE           	3706	0000	106
+		___lmul        		CODE           	3774	0000	106
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c estimated size: 106
 
 hall.c
-		_Hall_ResetEstado		CODE           	3CFA	0000	18
-		_Hall_Actualizar		CODE           	3770	0000	102
-		_Hall_ImanPresente		CODE           	3D16	0000	6
-		_Hall_MedirGauss		CODE           	3044	0000	276
-		_Hall_LeerADC  		CODE           	3ABA	0000	58
-		_Hall_UltimoGauss		CODE           	3D0C	0000	10
-		_Hall_Init     		CODE           	3C86	0000	42
+		_Hall_ResetEstado		CODE           	3D38	0000	16
+		_Hall_Actualizar		CODE           	37DE	0000	104
+		_Hall_ImanPresente		CODE           	3D52	0000	4
+		_Hall_MedirGauss		CODE           	303A	0000	276
+		_Hall_LeerADC  		CODE           	3B0E	0000	58
+		_Hall_UltimoGauss		CODE           	3D48	0000	10
+		_Hall_Init     		CODE           	3CB6	0000	40
 
-hall.c estimated size: 512
+hall.c estimated size: 508
 
 pwm.c
-		_Motor_Delantero_Derecha		CODE           	3A3E	0000	66
-		_Motor_Trasero_Derecha		CODE           	39BA	0000	66
-		_Motor_Init    		CODE           	346C	0000	176
-		_Motor_SetDuty 		CODE           	22C6	0000	848
-		_Mecanum_LateralDerecha		CODE           	3B9A	0000	54
-		_Mecanum_Avanzar		CODE           	3BD0	0000	54
-		_Motor_Stop_All		CODE           	3C5C	0000	42
-		_Motor_Delantero_Izquierda		CODE           	39FC	0000	66
-		_Motor_Trasero_Izquierda		CODE           	3978	0000	66
-		_Mecanum_LateralIzquierda		CODE           	3B64	0000	54
+		_Motor_Delantero_Derecha		CODE           	3A54	0000	70
+		_Motor_Trasero_Derecha		CODE           	39C8	0000	70
+		_Motor_Init    		CODE           	3464	0000	176
+		_Motor_SetDuty 		CODE           	22C6	0000	846
+		_Mecanum_LateralDerecha		CODE           	3BEC	0000	54
+		_Mecanum_Avanzar		CODE           	3C22	0000	54
+		_Motor_Stop_All		CODE           	3C58	0000	50
+		_Motor_Delantero_Izquierda		CODE           	3A0E	0000	70
+		_Motor_Trasero_Izquierda		CODE           	3982	0000	70
+		_Mecanum_LateralIzquierda		CODE           	3BB6	0000	54
 
-pwm.c estimated size: 1492
+pwm.c estimated size: 1514
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fltol.c
-		___fltol       		CODE           	3262	0000	262
+		___fltol       		CODE           	3258	0000	264
 
-C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fltol.c estimated size: 262
+C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fltol.c estimated size: 264
 
 uart2_com.c
-		_UART2C_Init   		CODE           	37D6	0000	92
-		_UART2C_FlushRx		CODE           	3AF4	0000	56
-		_UART2C_Recover		CODE           	3CE4	0000	22
-		_UART2C_ReadByte		CODE           	388A	0000	82
-		_UART2C_WriteBuffer		CODE           	369A	0000	108
+		_UART2C_ISR    		CODE           	0008	0000	222
+		_UART2C_Init   		CODE           	35A6	0000	128
+		_UART2C_FlushRx		CODE           	3A9A	0000	58
+		_UART2C_Recover		CODE           	3D12	0000	22
+		_UART2C_ReadByte		CODE           	3936	0000	76
+		_UART2C_WriteBuffer		CODE           	369E	0000	108
+		_UART2C_EnableRxInterrupt		CODE           	3D28	0000	16
 
-uart2_com.c estimated size: 360
+uart2_com.c estimated size: 630
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
-		___aldiv       		CODE           	3158	0000	266
+		___aldiv       		CODE           	314E	0000	266
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c estimated size: 266
 
@@ -1020,7 +1058,7 @@ C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c estimated size: 1062
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\xxtofl.c
-		___xxtofl      		CODE           	29BE	0000	436
+		___xxtofl      		CODE           	29BC	0000	436
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\xxtofl.c estimated size: 436
 
@@ -1030,30 +1068,30 @@ C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c estimated size: 910
 
 protocolo_com.c
-		_PROTO_ValidateRaw		CODE           	27F6	0000	456
-		_COBS_Encode   		CODE           	2CBE	0000	330
-		_PROTO_EncodeFrame		CODE           	2616	0000	480
-		_PROTO_CRC16   		CODE           	351C	0000	146
-		_COBS_Decode   		CODE           	2B72	0000	332
-		_PROTO_Init    		CODE           	3A80	0000	58
-		_PROTO_PushByte		CODE           	2F28	0000	284
+		_PROTO_ValidateRaw		CODE           	27F4	0000	456
+		_COBS_Encode   		CODE           	2CBC	0000	330
+		_PROTO_EncodeFrame		CODE           	2614	0000	480
+		_PROTO_CRC16   		CODE           	3514	0000	146
+		_COBS_Decode   		CODE           	2B70	0000	332
+		_PROTO_Init    		CODE           	3AD4	0000	58
+		_PROTO_PushByte		CODE           	2E06	0000	284
 
 protocolo_com.c estimated size: 2086
 
 shared
-		__initialization		CODE           	3C32	0000	36
+		__initialization		CODE           	3B80	0000	44
 
-shared estimated size: 36
+shared estimated size: 44
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\memset.c
-		_memset        		CODE           	3B2C	0000	56
+		_memset        		CODE           	3B48	0000	56
 
 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\memset.c estimated size: 56
 
 main.c
-		_sensores_alta_impedancia		CODE           	3C06	0000	44
+		_sensores_alta_impedancia		CODE           	3C8A	0000	44
 		_main          		CODE           	1002	0000	1626
-		_init_clock    		CODE           	3CB0	0000	26
+		_init_clock    		CODE           	3CDE	0000	26
 
 main.c estimated size: 1696
 

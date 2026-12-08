@@ -1,7 +1,7 @@
 
 18F47Q10 Memory Summary:
-    Program space        used  2D24h ( 11556) of 20000h bytes   (  8.8%)
-    Data space           used   20Eh (   526) of   D1Fh bytes   ( 15.7%)
+    Program space        used  2E3Ch ( 11836) of 20000h bytes   (  9.0%)
+    Data space           used   246h (   582) of   D1Fh bytes   ( 17.3%)
     Configuration bits   used     6h (     6) of     6h words   (100.0%)
     EEPROM space         used     0h (     0) of   400h bytes   (  0.0%)
     ID Location space    used     0h (     0) of   100h bytes   (  0.0%)

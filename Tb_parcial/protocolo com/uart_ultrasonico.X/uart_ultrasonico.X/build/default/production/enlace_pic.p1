@@ -6,20 +6,20 @@ Version 4.0 HI-TECH Software Intermediate Code
 "43
 [; ;./protocolo_com.h: 43: _Bool PROTO_EncodeFrame(
 [v _PROTO_EncodeFrame `(a ~T0 @X0 0 ef4`*CS1796`*uc`us`*us ]
-"14 ./uart2_com.h
-[; ;./uart2_com.h: 14: void UART2C_WriteBuffer(const uint8_t *data, uint16_t length);
+"23 ./uart2_com.h
+[; ;./uart2_com.h: 23: void UART2C_WriteBuffer(const uint8_t *data, uint16_t length);
 [v _UART2C_WriteBuffer `(v ~T0 @X0 0 ef2`*Cuc`us ]
 "39 ./protocolo_com.h
 [; ;./protocolo_com.h: 39: void PROTO_Init(void);
 [v _PROTO_Init `(v ~T0 @X0 0 ef ]
-"16 ./uart2_com.h
-[; ;./uart2_com.h: 16: void UART2C_FlushRx(void);
+"25 ./uart2_com.h
+[; ;./uart2_com.h: 25: void UART2C_FlushRx(void);
 [v _UART2C_FlushRx `(v ~T0 @X0 0 ef ]
 "50 ./protocolo_com.h
 [; ;./protocolo_com.h: 50: _Bool PROTO_PushByte(uint8_t data, PROTO_Frame *received_frame);
 [v _PROTO_PushByte `(a ~T0 @X0 0 ef2`uc`*S1796 ]
-"10 ./uart2_com.h
-[; ;./uart2_com.h: 10: _Bool UART2C_ReadByte(uint8_t *data);
+"20 ./uart2_com.h
+[; ;./uart2_com.h: 20: _Bool UART2C_ReadByte(uint8_t *data);
 [v _UART2C_ReadByte `(a ~T0 @X0 0 ef1`*uc ]
 "38 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38: __asm("CLCIN0PPS equ 0E1Fh");
@@ -1768,10 +1768,10 @@ Version 4.0 HI-TECH Software Intermediate Code
 "40
 [; ;enlace_pic.c: 40:     return (command == 'E') ||
 [e ) -> -> || || || || || == -> _command `ui -> 69 `ui == -> _command `ui -> 49 `ui == -> _command `ui -> 50 `ui == -> _command `ui -> 70 `ui == -> _command `ui -> 83 `ui == -> _command `ui -> 90 `ui `i `a ]
-[e $UE 1798  ]
+[e $UE 1799  ]
 "46
 [; ;enlace_pic.c: 46: }
-[e :UE 1798 ]
+[e :UE 1799 ]
 }
 "52
 [; ;enlace_pic.c: 52: static _Bool LINK_SendFrame(PROTO_Frame *frame)
@@ -1792,28 +1792,28 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _encoded_length -> -> 0 `ui `us ]
 "56
 [; ;enlace_pic.c: 56:     if (!PROTO_EncodeFrame(
-[e $ ! ! != -> ( _PROTO_EncodeFrame (4 , , , -> _frame `*CS1796 &U _tx_buffer -> -> # _tx_buffer `ui `us &U _encoded_length `i -> 0 `i 1800  ]
+[e $ ! ! != -> ( _PROTO_EncodeFrame (4 , , , -> _frame `*CS1796 &U _tx_buffer -> -> # _tx_buffer `ui `us &U _encoded_length `i -> 0 `i 1801  ]
 "61
 [; ;enlace_pic.c: 61:     {
 {
 "62
 [; ;enlace_pic.c: 62:         return 0;
 [e ) -> -> 0 `i `a ]
-[e $UE 1799  ]
+[e $UE 1800  ]
 "63
 [; ;enlace_pic.c: 63:     }
 }
-[e :U 1800 ]
+[e :U 1801 ]
 "65
 [; ;enlace_pic.c: 65:     UART2C_WriteBuffer(tx_buffer, encoded_length);
 [e ( _UART2C_WriteBuffer (2 , -> &U _tx_buffer `*Cuc _encoded_length ]
 "67
 [; ;enlace_pic.c: 67:     return 1;
 [e ) -> -> 1 `i `a ]
-[e $UE 1799  ]
+[e $UE 1800  ]
 "68
 [; ;enlace_pic.c: 68: }
-[e :UE 1799 ]
+[e :UE 1800 ]
 }
 "79
 [; ;enlace_pic.c: 79: static void LINK_SendResponse(
@@ -1857,7 +1857,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _LINK_SendFrame (1 &U _tx_frame ]
 "99
 [; ;enlace_pic.c: 99: }
-[e :UE 1801 ]
+[e :UE 1802 ]
 }
 "105
 [; ;enlace_pic.c: 105: void LINK_Init(void)
@@ -1884,7 +1884,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _UART2C_FlushRx ..  ]
 "114
 [; ;enlace_pic.c: 114: }
-[e :UE 1802 ]
+[e :UE 1803 ]
 }
 "127
 [; ;enlace_pic.c: 127: _Bool LINK_ReadCommand(char *command)
@@ -1904,35 +1904,35 @@ Version 4.0 HI-TECH Software Intermediate Code
 [v _received_byte `uc ~T0 @X0 1 a ]
 "131
 [; ;enlace_pic.c: 131:     if (command == 0)
-[e $ ! == _command -> -> 0 `i `*uc 1804  ]
+[e $ ! == _command -> -> 0 `i `*uc 1805  ]
 "132
 [; ;enlace_pic.c: 132:         return 0;
 [e ) -> -> 0 `i `a ]
-[e $UE 1803  ]
-[e :U 1804 ]
+[e $UE 1804  ]
+[e :U 1805 ]
 "134
 [; ;enlace_pic.c: 134:     while (UART2C_ReadByte(&received_byte))
-[e $U 1805  ]
-[e :U 1806 ]
+[e $U 1806  ]
+[e :U 1807 ]
 "135
 [; ;enlace_pic.c: 135:     {
 {
 "136
 [; ;enlace_pic.c: 136:         if (PROTO_PushByte(received_byte, &rx_frame))
-[e $ ! != -> ( _PROTO_PushByte (2 , _received_byte &U _rx_frame `i -> 0 `i 1808  ]
+[e $ ! != -> ( _PROTO_PushByte (2 , _received_byte &U _rx_frame `i -> 0 `i 1809  ]
 "137
 [; ;enlace_pic.c: 137:         {
 {
 "138
 [; ;enlace_pic.c: 138:             if (rx_frame.type != 0x04U)
-[e $ ! != -> . _rx_frame 1 `ui -> 4 `ui 1809  ]
+[e $ ! != -> . _rx_frame 1 `ui -> 4 `ui 1810  ]
 "139
 [; ;enlace_pic.c: 139:                 continue;
-[e $U 1805  ]
-[e :U 1809 ]
+[e $U 1806  ]
+[e :U 1810 ]
 "141
 [; ;enlace_pic.c: 141:             if (rx_frame.length != 1U)
-[e $ ! != -> . _rx_frame 3 `ui -> 1 `ui 1810  ]
+[e $ ! != -> . _rx_frame 3 `ui -> 1 `ui 1811  ]
 "142
 [; ;enlace_pic.c: 142:             {
 {
@@ -1941,14 +1941,14 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _LINK_SendResponse (2 , . _rx_frame 2 -> -> 0 `i `a ]
 "144
 [; ;enlace_pic.c: 144:                 continue;
-[e $U 1805  ]
+[e $U 1806  ]
 "145
 [; ;enlace_pic.c: 145:             }
 }
-[e :U 1810 ]
+[e :U 1811 ]
 "147
 [; ;enlace_pic.c: 147:             if (!LINK_IsValidCommand(rx_frame.payload[0]))
-[e $ ! ! != -> ( _LINK_IsValidCommand (1 *U + &U . _rx_frame 4 * -> -> -> 0 `i `ui `ux -> -> # *U &U . _rx_frame 4 `ui `ux `i -> 0 `i 1811  ]
+[e $ ! ! != -> ( _LINK_IsValidCommand (1 *U + &U . _rx_frame 4 * -> -> -> 0 `i `ui `ux -> -> # *U &U . _rx_frame 4 `ui `ux `i -> 0 `i 1812  ]
 "148
 [; ;enlace_pic.c: 148:             {
 {
@@ -1957,14 +1957,14 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _LINK_SendResponse (2 , . _rx_frame 2 -> -> 0 `i `a ]
 "150
 [; ;enlace_pic.c: 150:                 continue;
-[e $U 1805  ]
+[e $U 1806  ]
 "151
 [; ;enlace_pic.c: 151:             }
 }
-[e :U 1811 ]
+[e :U 1812 ]
 "154
 [; ;enlace_pic.c: 154:             if (have_last_rx_sequence &&
-[e $ ! && != -> _have_last_rx_sequence `i -> 0 `i == -> . _rx_frame 2 `ui -> _last_rx_sequence `ui 1812  ]
+[e $ ! && != -> _have_last_rx_sequence `i -> 0 `i == -> . _rx_frame 2 `ui -> _last_rx_sequence `ui 1813  ]
 "156
 [; ;enlace_pic.c: 156:             {
 {
@@ -1973,11 +1973,11 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _LINK_SendResponse (2 , . _rx_frame 2 -> -> 1 `i `a ]
 "158
 [; ;enlace_pic.c: 158:                 continue;
-[e $U 1805  ]
+[e $U 1806  ]
 "159
 [; ;enlace_pic.c: 159:             }
 }
-[e :U 1812 ]
+[e :U 1813 ]
 "161
 [; ;enlace_pic.c: 161:             last_rx_sequence = rx_frame.sequence;
 [e = _last_rx_sequence . _rx_frame 2 ]
@@ -1993,26 +1993,26 @@ Version 4.0 HI-TECH Software Intermediate Code
 "168
 [; ;enlace_pic.c: 168:             return 1;
 [e ) -> -> 1 `i `a ]
-[e $UE 1803  ]
+[e $UE 1804  ]
 "169
 [; ;enlace_pic.c: 169:         }
 }
-[e :U 1808 ]
+[e :U 1809 ]
 "170
 [; ;enlace_pic.c: 170:     }
 }
-[e :U 1805 ]
+[e :U 1806 ]
 "134
 [; ;enlace_pic.c: 134:     while (UART2C_ReadByte(&received_byte))
-[e $ != -> ( _UART2C_ReadByte (1 &U _received_byte `i -> 0 `i 1806  ]
-[e :U 1807 ]
+[e $ != -> ( _UART2C_ReadByte (1 &U _received_byte `i -> 0 `i 1807  ]
+[e :U 1808 ]
 "172
 [; ;enlace_pic.c: 172:     return 0;
 [e ) -> -> 0 `i `a ]
-[e $UE 1803  ]
+[e $UE 1804  ]
 "173
 [; ;enlace_pic.c: 173: }
-[e :UE 1803 ]
+[e :UE 1804 ]
 }
 "191
 [; ;enlace_pic.c: 191: void LINK_SendStatus(
@@ -2090,7 +2090,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _LINK_SendFrame (1 &U _tx_frame ]
 "223
 [; ;enlace_pic.c: 223: }
-[e :UE 1813 ]
+[e :UE 1814 ]
 }
 "234
 [; ;enlace_pic.c: 234: void LINK_SendHeartbeat(
@@ -2146,5 +2146,5 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _LINK_SendFrame (1 &U _tx_frame ]
 "265
 [; ;enlace_pic.c: 265: }
-[e :UE 1814 ]
+[e :UE 1815 ]
 }

@@ -22177,17 +22177,27 @@ void PROTO_GetStats(PROTO_Stats *stats);
 
 
 
+
+typedef struct
+{
+    uint16_t overrun_errors;
+    uint16_t framing_errors;
+    uint16_t buffer_overflows;
+    uint16_t received_bytes;
+} UART2C_Stats;
+
 void UART2C_Init(void);
+void UART2C_EnableRxInterrupt(void);
 
 _Bool UART2C_ReadByte(uint8_t *data);
 
 void UART2C_WriteByte(uint8_t data);
-
 void UART2C_WriteBuffer(const uint8_t *data, uint16_t length);
 
 void UART2C_FlushRx(void);
-
 void UART2C_Recover(void);
+
+void UART2C_GetStats(UART2C_Stats *stats);
 # 4 "enlace_pic.c" 2
 # 25 "enlace_pic.c"
 static uint16_t tx_sequence = 0U;

@@ -380,6 +380,10 @@ void main(void)
 
     // Inicializar sensor Hall.
     Hall_Init();
+    
+    // Habilitar recepcion UART2 mediante interrupcion.
+    // IMPORTANTE: despues de Motor_Init().
+    UART2C_EnableRxInterrupt();
 
     // Enviar estado inicial al ESP32.
     LINK_SendStatus(
