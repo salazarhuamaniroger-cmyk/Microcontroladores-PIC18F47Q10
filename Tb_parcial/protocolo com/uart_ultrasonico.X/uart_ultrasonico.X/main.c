@@ -226,6 +226,7 @@ void main(void) {
 #include "uart2_com.h"
 #include "protocolo_com.h"
 #include "enlace_pic.h"
+#include "tiempo.h"
 
 // =========================================================================
 // PARAMETROS DE NAVEGACION Y SEGURIDAD
@@ -381,6 +382,8 @@ void main(void)
     // Inicializar sensor Hall.
     Hall_Init();
     
+    Tiempo_Init();
+    
     // Habilitar recepcion UART2 mediante interrupcion.
     // IMPORTANTE: despues de Motor_Init().
     UART2C_EnableRxInterrupt();
@@ -402,6 +405,7 @@ void main(void)
 
     while (1)
     {
+        tiempo_ms = Tiempo_Millis();
         bool enviar_ya = false;
 
         // ================================================================
@@ -697,6 +701,6 @@ void main(void)
 
         __delay_ms(5);
 
-        tiempo_ms += 5UL;
+
     }
 }

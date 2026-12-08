@@ -22210,7 +22210,21 @@ void UART2C_GetStats(UART2C_Stats *stats);
 
 #pragma config EBTRB = OFF
 # 4 "uart2_com.c" 2
-# 29 "uart2_com.c"
+# 1 "./tiempo.h" 1
+
+
+
+
+
+
+
+
+void Tiempo_Init(void);
+void Tiempo_ISR(void);
+uint32_t Tiempo_Millis(void);
+_Bool Tiempo_Transcurrido(uint32_t inicio_ms, uint32_t duracion_ms);
+# 5 "uart2_com.c" 2
+# 30 "uart2_com.c"
 static volatile uint8_t rx_buffer[64U];
 
 static volatile uint8_t rx_head = 0U;
@@ -22235,7 +22249,7 @@ void UART2C_Recover(void)
         RC2STAbits.CREN = 1;
     }
 }
-# 66 "uart2_com.c"
+# 67 "uart2_com.c"
 void __attribute__((picinterrupt(("")))) UART2C_ISR(void)
 {
     if (PIE3bits.RC2IE && PIR3bits.RC2IF)
@@ -22296,6 +22310,10 @@ void __attribute__((picinterrupt(("")))) UART2C_ISR(void)
             }
         }
     }
+    if (PIE0bits.TMR0IE && PIR0bits.TMR0IF)
+{
+    Tiempo_ISR();
+}
 }
 
 
@@ -22340,7 +22358,7 @@ void UART2C_Init(void)
 
 
     INTCONbits.GIE = gie_estado;
-# 180 "uart2_com.c"
+# 185 "uart2_com.c"
     BAUD2CONbits.BRG16 = 0;
 
     TX2STAbits.BRGH = 1;
@@ -22375,7 +22393,7 @@ void UART2C_Init(void)
 
     UART2C_FlushRx();
 }
-# 225 "uart2_com.c"
+# 230 "uart2_com.c"
 void UART2C_EnableRxInterrupt(void)
 {
 
@@ -22393,7 +22411,7 @@ void UART2C_EnableRxInterrupt(void)
 
     INTCONbits.GIE = 1;
 }
-# 251 "uart2_com.c"
+# 256 "uart2_com.c"
 _Bool UART2C_ReadByte(uint8_t *data)
 {
     if (data == 0)

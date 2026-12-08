@@ -51,17 +51,17 @@ OBJECTDIR=build/${CND_CONF}/${IMAGE_TYPE}
 DISTDIR=dist/${CND_CONF}/${IMAGE_TYPE}
 
 # Source Files Quoted if spaced
-SOURCEFILES_QUOTED_IF_SPACED=main.c pwm.c hall.c protocolo_com.c uart2_com.c enlace_pic.c
+SOURCEFILES_QUOTED_IF_SPACED=main.c pwm.c hall.c protocolo_com.c uart2_com.c enlace_pic.c tiempo.c
 
 # Object Files Quoted if spaced
-OBJECTFILES_QUOTED_IF_SPACED=${OBJECTDIR}/main.p1 ${OBJECTDIR}/pwm.p1 ${OBJECTDIR}/hall.p1 ${OBJECTDIR}/protocolo_com.p1 ${OBJECTDIR}/uart2_com.p1 ${OBJECTDIR}/enlace_pic.p1
-POSSIBLE_DEPFILES=${OBJECTDIR}/main.p1.d ${OBJECTDIR}/pwm.p1.d ${OBJECTDIR}/hall.p1.d ${OBJECTDIR}/protocolo_com.p1.d ${OBJECTDIR}/uart2_com.p1.d ${OBJECTDIR}/enlace_pic.p1.d
+OBJECTFILES_QUOTED_IF_SPACED=${OBJECTDIR}/main.p1 ${OBJECTDIR}/pwm.p1 ${OBJECTDIR}/hall.p1 ${OBJECTDIR}/protocolo_com.p1 ${OBJECTDIR}/uart2_com.p1 ${OBJECTDIR}/enlace_pic.p1 ${OBJECTDIR}/tiempo.p1
+POSSIBLE_DEPFILES=${OBJECTDIR}/main.p1.d ${OBJECTDIR}/pwm.p1.d ${OBJECTDIR}/hall.p1.d ${OBJECTDIR}/protocolo_com.p1.d ${OBJECTDIR}/uart2_com.p1.d ${OBJECTDIR}/enlace_pic.p1.d ${OBJECTDIR}/tiempo.p1.d
 
 # Object Files
-OBJECTFILES=${OBJECTDIR}/main.p1 ${OBJECTDIR}/pwm.p1 ${OBJECTDIR}/hall.p1 ${OBJECTDIR}/protocolo_com.p1 ${OBJECTDIR}/uart2_com.p1 ${OBJECTDIR}/enlace_pic.p1
+OBJECTFILES=${OBJECTDIR}/main.p1 ${OBJECTDIR}/pwm.p1 ${OBJECTDIR}/hall.p1 ${OBJECTDIR}/protocolo_com.p1 ${OBJECTDIR}/uart2_com.p1 ${OBJECTDIR}/enlace_pic.p1 ${OBJECTDIR}/tiempo.p1
 
 # Source Files
-SOURCEFILES=main.c pwm.c hall.c protocolo_com.c uart2_com.c enlace_pic.c
+SOURCEFILES=main.c pwm.c hall.c protocolo_com.c uart2_com.c enlace_pic.c tiempo.c
 
 
 
@@ -136,6 +136,14 @@ ${OBJECTDIR}/enlace_pic.p1: enlace_pic.c  nbproject/Makefile-${CND_CONF}.mk
 	@-${MV} ${OBJECTDIR}/enlace_pic.d ${OBJECTDIR}/enlace_pic.p1.d 
 	@${FIXDEPS} ${OBJECTDIR}/enlace_pic.p1.d $(SILENT) -rsi ${MP_CC_DIR}../  
 	
+${OBJECTDIR}/tiempo.p1: tiempo.c  nbproject/Makefile-${CND_CONF}.mk 
+	@${MKDIR} "${OBJECTDIR}" 
+	@${RM} ${OBJECTDIR}/tiempo.p1.d 
+	@${RM} ${OBJECTDIR}/tiempo.p1 
+	${MP_CC} $(MP_EXTRA_CC_PRE) -mcpu=$(MP_PROCESSOR_OPTION) -c  -D__DEBUG=1  -mdebugger=none   -mdfp="${DFP_DIR}/xc8"  -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=$(CND_CONF)  -msummary=-psect,-class,+mem,-hex,-file  -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits $(COMPARISON_BUILD)  -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto     -o ${OBJECTDIR}/tiempo.p1 tiempo.c 
+	@-${MV} ${OBJECTDIR}/tiempo.d ${OBJECTDIR}/tiempo.p1.d 
+	@${FIXDEPS} ${OBJECTDIR}/tiempo.p1.d $(SILENT) -rsi ${MP_CC_DIR}../  
+	
 else
 ${OBJECTDIR}/main.p1: main.c  nbproject/Makefile-${CND_CONF}.mk 
 	@${MKDIR} "${OBJECTDIR}" 
@@ -184,6 +192,14 @@ ${OBJECTDIR}/enlace_pic.p1: enlace_pic.c  nbproject/Makefile-${CND_CONF}.mk
 	${MP_CC} $(MP_EXTRA_CC_PRE) -mcpu=$(MP_PROCESSOR_OPTION) -c   -mdfp="${DFP_DIR}/xc8"  -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=$(CND_CONF)  -msummary=-psect,-class,+mem,-hex,-file  -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits $(COMPARISON_BUILD)  -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto     -o ${OBJECTDIR}/enlace_pic.p1 enlace_pic.c 
 	@-${MV} ${OBJECTDIR}/enlace_pic.d ${OBJECTDIR}/enlace_pic.p1.d 
 	@${FIXDEPS} ${OBJECTDIR}/enlace_pic.p1.d $(SILENT) -rsi ${MP_CC_DIR}../  
+	
+${OBJECTDIR}/tiempo.p1: tiempo.c  nbproject/Makefile-${CND_CONF}.mk 
+	@${MKDIR} "${OBJECTDIR}" 
+	@${RM} ${OBJECTDIR}/tiempo.p1.d 
+	@${RM} ${OBJECTDIR}/tiempo.p1 
+	${MP_CC} $(MP_EXTRA_CC_PRE) -mcpu=$(MP_PROCESSOR_OPTION) -c   -mdfp="${DFP_DIR}/xc8"  -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=$(CND_CONF)  -msummary=-psect,-class,+mem,-hex,-file  -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits $(COMPARISON_BUILD)  -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto     -o ${OBJECTDIR}/tiempo.p1 tiempo.c 
+	@-${MV} ${OBJECTDIR}/tiempo.d ${OBJECTDIR}/tiempo.p1.d 
+	@${FIXDEPS} ${OBJECTDIR}/tiempo.p1.d $(SILENT) -rsi ${MP_CC_DIR}../  
 	
 endif
 

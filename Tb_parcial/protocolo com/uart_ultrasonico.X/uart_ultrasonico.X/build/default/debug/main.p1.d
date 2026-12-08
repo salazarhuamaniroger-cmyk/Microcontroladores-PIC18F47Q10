@@ -5,4 +5,5 @@ pwm.h  \
 hall.h  \
 uart2_com.h  \
 protocolo_com.h  \
-enlace_pic.h 
+enlace_pic.h  \
+tiempo.h 

@@ -1,6 +1,7 @@
 
 #include "uart2_com.h"
 #include "cabecera.h"
+#include "tiempo.h"
 
 /* =========================================================
    UART2 - PIC18F47Q10
@@ -123,6 +124,10 @@ void __interrupt() UART2C_ISR(void)
             }
         }
     }
+    if (PIE0bits.TMR0IE && PIR0bits.TMR0IF)
+{
+    Tiempo_ISR();
+}
 }
 
 

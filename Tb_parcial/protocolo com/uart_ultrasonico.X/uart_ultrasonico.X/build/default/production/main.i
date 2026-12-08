@@ -22309,7 +22309,21 @@ void LINK_SendHeartbeat(
     uint8_t link_state
 );
 # 229 "main.c" 2
-# 263 "main.c"
+# 1 "./tiempo.h" 1
+
+
+
+
+
+
+
+
+void Tiempo_Init(void);
+void Tiempo_ISR(void);
+uint32_t Tiempo_Millis(void);
+_Bool Tiempo_Transcurrido(uint32_t inicio_ms, uint32_t duracion_ms);
+# 230 "main.c" 2
+# 264 "main.c"
 typedef enum {
     EST_DETENIDO = 0U,
     EST_AVANZANDO = 1U,
@@ -22431,6 +22445,8 @@ void main(void)
 
     Hall_Init();
 
+    Tiempo_Init();
+
 
 
     UART2C_EnableRxInterrupt();
@@ -22452,6 +22468,7 @@ void main(void)
 
     while (1)
     {
+        tiempo_ms = Tiempo_Millis();
         _Bool enviar_ya = 0;
 
 
@@ -22747,6 +22764,6 @@ void main(void)
 
         _delay((unsigned long)((5)*(4000000UL/4000.0)));
 
-        tiempo_ms += 5UL;
+
     }
 }
