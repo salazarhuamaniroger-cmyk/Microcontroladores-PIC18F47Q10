@@ -22218,7 +22218,7 @@ void OLED_Pixel(uint8_t x, uint8_t y, _Bool encendido);
 void OLED_FB_Texto(uint8_t x, uint8_t y, const char *texto);
 void OLED_Refrescar(void);
 # 9 "oled.c" 2
-# 18 "oled.c"
+# 19 "oled.c"
 static uint8_t framebuffer[8U][128U];
 
 
@@ -22676,8 +22676,11 @@ _Bool OLED_Iniciar(void)
     OLED_EnviarComando(0x14);
     OLED_EnviarComando(0x20);
     OLED_EnviarComando(0x02);
-    OLED_EnviarComando(0xA1);
-    OLED_EnviarComando(0xC8);
+
+
+
+    OLED_EnviarComando(0xA0);
+    OLED_EnviarComando(0xC0);
     OLED_EnviarComando(0xDA);
     OLED_EnviarComando(0x12);
     OLED_EnviarComando(0x81);

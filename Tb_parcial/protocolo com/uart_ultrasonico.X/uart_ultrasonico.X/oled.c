@@ -9,6 +9,7 @@
 
 #ifndef _XTAL_FREQ
 #define _XTAL_FREQ 4000000UL
+#define OLED_MOSTRAR_TOF        1U      // Cambiar a 0U cuando ya no quieras ver el ToF
 #endif
 
 // ============================================================
@@ -472,8 +473,11 @@ bool OLED_Iniciar(void)
     OLED_EnviarComando(0x14);
     OLED_EnviarComando(0x20);
     OLED_EnviarComando(0x02);
-    OLED_EnviarComando(0xA1);
-    OLED_EnviarComando(0xC8);
+    //OLED_EnviarComando(0xA1);  rotacion autor roger 
+    //OLED_EnviarComando(0xC8);
+    // DESPUÉS (rotación de 180 grados):
+    OLED_EnviarComando(0xA0);   // Segment Re-map normal (invierte eje X)
+    OLED_EnviarComando(0xC0);   // COM Scan Direction normal (invierte eje Y)
     OLED_EnviarComando(0xDA);
     OLED_EnviarComando(0x12);
     OLED_EnviarComando(0x81);

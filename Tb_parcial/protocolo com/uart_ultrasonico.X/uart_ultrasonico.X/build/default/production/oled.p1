@@ -1719,12 +1719,12 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38635: __asm("TOSU equ 0FFFh");
 [; <" TOSU equ 0FFFh ;# ">
 [v F13361 `uc ~T0 @X0 -> 128 `i t ]
-"18 oled.c
-[; ;oled.c: 18: static uint8_t framebuffer[8U][128U];
+"19 oled.c
+[; ;oled.c: 19: static uint8_t framebuffer[8U][128U];
 [v _framebuffer `F13361 ~T0 @X0 -> 8 `i s ]
 [v F13363 `Cuc ~T0 @X0 -> 5 `i t ]
-"24
-[; ;oled.c: 24: static const uint8_t fuente[][5] =
+"25
+[; ;oled.c: 25: static const uint8_t fuente[][5] =
 [v _fuente `F13363 ~T0 @X0 -> 36 `i s ]
 [i _fuente
 :U ..
@@ -1982,212 +1982,212 @@ Version 4.0 HI-TECH Software Intermediate Code
 ..
 ..
 ]
-"71
-[; ;oled.c: 71: static void OLED_ObtenerGlifo(char c, uint8_t *g)
-[v _OLED_ObtenerGlifo `(v ~T0 @X0 1 sf2`uc`*uc ]
 "72
-[; ;oled.c: 72: {
+[; ;oled.c: 72: static void OLED_ObtenerGlifo(char c, uint8_t *g)
+[v _OLED_ObtenerGlifo `(v ~T0 @X0 1 sf2`uc`*uc ]
+"73
+[; ;oled.c: 73: {
 {
 [e :U _OLED_ObtenerGlifo ]
-"71
-[; ;oled.c: 71: static void OLED_ObtenerGlifo(char c, uint8_t *g)
+"72
+[; ;oled.c: 72: static void OLED_ObtenerGlifo(char c, uint8_t *g)
 [v _c `uc ~T0 @X0 1 r1 ]
 [v _g `*uc ~T0 @X0 1 r2 ]
-"72
-[; ;oled.c: 72: {
-[f ]
 "73
-[; ;oled.c: 73:     uint8_t indice;
-[v _indice `uc ~T0 @X0 1 a ]
+[; ;oled.c: 73: {
+[f ]
 "74
-[; ;oled.c: 74:     uint8_t i;
+[; ;oled.c: 74:     uint8_t indice;
+[v _indice `uc ~T0 @X0 1 a ]
+"75
+[; ;oled.c: 75:     uint8_t i;
 [v _i `uc ~T0 @X0 1 a ]
-"76
-[; ;oled.c: 76:     if (c >= 'a' && c <= 'z')
-[e $ ! && >= -> _c `ui -> 97 `ui <= -> _c `ui -> 122 `ui 1798  ]
 "77
-[; ;oled.c: 77:     {
-{
+[; ;oled.c: 77:     if (c >= 'a' && c <= 'z')
+[e $ ! && >= -> _c `ui -> 97 `ui <= -> _c `ui -> 122 `ui 1798  ]
 "78
-[; ;oled.c: 78:         c = (char)(c - 32);
-[e = _c -> - -> _c `i -> 32 `i `uc ]
+[; ;oled.c: 78:     {
+{
 "79
-[; ;oled.c: 79:     }
+[; ;oled.c: 79:         c = (char)(c - 32);
+[e = _c -> - -> _c `i -> 32 `i `uc ]
+"80
+[; ;oled.c: 80:     }
 }
 [e :U 1798 ]
-"81
-[; ;oled.c: 81:     if (c >= '0' && c <= '9')
-[e $ ! && >= -> _c `ui -> 48 `ui <= -> _c `ui -> 57 `ui 1799  ]
 "82
-[; ;oled.c: 82:     {
-{
+[; ;oled.c: 82:     if (c >= '0' && c <= '9')
+[e $ ! && >= -> _c `ui -> 48 `ui <= -> _c `ui -> 57 `ui 1799  ]
 "83
-[; ;oled.c: 83:         indice = (uint8_t)(c - '0');
-[e = _indice -> - -> _c `ui -> 48 `ui `uc ]
+[; ;oled.c: 83:     {
+{
 "84
-[; ;oled.c: 84:     }
+[; ;oled.c: 84:         indice = (uint8_t)(c - '0');
+[e = _indice -> - -> _c `ui -> 48 `ui `uc ]
+"85
+[; ;oled.c: 85:     }
 }
 [e $U 1800  ]
-"85
-[; ;oled.c: 85:     else if (c >= 'A' && c <= 'Z')
+"86
+[; ;oled.c: 86:     else if (c >= 'A' && c <= 'Z')
 [e :U 1799 ]
 [e $ ! && >= -> _c `ui -> 65 `ui <= -> _c `ui -> 90 `ui 1801  ]
-"86
-[; ;oled.c: 86:     {
-{
 "87
-[; ;oled.c: 87:         indice = (uint8_t)(10U + c - 'A');
-[e = _indice -> - + -> 10 `ui -> _c `ui -> 65 `ui `uc ]
+[; ;oled.c: 87:     {
+{
 "88
-[; ;oled.c: 88:     }
+[; ;oled.c: 88:         indice = (uint8_t)(10U + c - 'A');
+[e = _indice -> - + -> 10 `ui -> _c `ui -> 65 `ui `uc ]
+"89
+[; ;oled.c: 89:     }
 }
 [e $U 1802  ]
-"89
-[; ;oled.c: 89:     else
-[e :U 1801 ]
 "90
-[; ;oled.c: 90:     {
-{
+[; ;oled.c: 90:     else
+[e :U 1801 ]
 "91
-[; ;oled.c: 91:         for (i = 0; i < 5U; i++)
+[; ;oled.c: 91:     {
+{
+"92
+[; ;oled.c: 92:         for (i = 0; i < 5U; i++)
 {
 [e = _i -> -> 0 `i `uc ]
 [e $ < -> _i `ui -> 5 `ui 1803  ]
 [e $U 1804  ]
 [e :U 1803 ]
-"92
-[; ;oled.c: 92:         {
-{
 "93
-[; ;oled.c: 93:             g[i] = 0x00;
-[e = *U + _g * -> _i `ux -> -> # *U _g `ui `ux -> -> 0 `i `uc ]
+[; ;oled.c: 93:         {
+{
 "94
-[; ;oled.c: 94:         }
+[; ;oled.c: 94:             g[i] = 0x00;
+[e = *U + _g * -> _i `ux -> -> # *U _g `ui `ux -> -> 0 `i `uc ]
+"95
+[; ;oled.c: 95:         }
 }
 [e ++ _i -> -> 1 `i `uc ]
 [e $ < -> _i `ui -> 5 `ui 1803  ]
 [e :U 1804 ]
 }
-"96
-[; ;oled.c: 96:         switch (c)
-[e $U 1807  ]
 "97
-[; ;oled.c: 97:         {
-{
+[; ;oled.c: 97:         switch (c)
+[e $U 1807  ]
 "98
-[; ;oled.c: 98:             case ':':
-[e :U 1808 ]
+[; ;oled.c: 98:         {
+{
 "99
-[; ;oled.c: 99:                 g[1]=0x36; g[2]=0x36;
+[; ;oled.c: 99:             case ':':
+[e :U 1808 ]
+"100
+[; ;oled.c: 100:                 g[1]=0x36; g[2]=0x36;
 [e = *U + _g * -> -> 1 `i `x -> -> # *U _g `i `x -> -> 54 `i `uc ]
 [e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 54 `i `uc ]
-"100
-[; ;oled.c: 100:                 break;
+"101
+[; ;oled.c: 101:                 break;
 [e $U 1806  ]
-"102
-[; ;oled.c: 102:             case '.':
-[e :U 1809 ]
 "103
-[; ;oled.c: 103:                 g[2]=0x60; g[3]=0x60;
+[; ;oled.c: 103:             case '.':
+[e :U 1809 ]
+"104
+[; ;oled.c: 104:                 g[2]=0x60; g[3]=0x60;
 [e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 96 `i `uc ]
 [e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 96 `i `uc ]
-"104
-[; ;oled.c: 104:                 break;
+"105
+[; ;oled.c: 105:                 break;
 [e $U 1806  ]
-"106
-[; ;oled.c: 106:             case '-':
-[e :U 1810 ]
 "107
-[; ;oled.c: 107:                 g[1]=0x08; g[2]=0x08;
+[; ;oled.c: 107:             case '-':
+[e :U 1810 ]
+"108
+[; ;oled.c: 108:                 g[1]=0x08; g[2]=0x08;
 [e = *U + _g * -> -> 1 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
 [e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
-"108
-[; ;oled.c: 108:                 g[3]=0x08;
-[e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
 "109
-[; ;oled.c: 109:                 break;
+[; ;oled.c: 109:                 g[3]=0x08;
+[e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
+"110
+[; ;oled.c: 110:                 break;
 [e $U 1806  ]
-"111
-[; ;oled.c: 111:             case '+':
-[e :U 1811 ]
 "112
-[; ;oled.c: 112:                 g[1]=0x08; g[2]=0x3E;
+[; ;oled.c: 112:             case '+':
+[e :U 1811 ]
+"113
+[; ;oled.c: 113:                 g[1]=0x08; g[2]=0x3E;
 [e = *U + _g * -> -> 1 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
 [e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 62 `i `uc ]
-"113
-[; ;oled.c: 113:                 g[3]=0x08;
-[e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
 "114
-[; ;oled.c: 114:                 break;
+[; ;oled.c: 114:                 g[3]=0x08;
+[e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
+"115
+[; ;oled.c: 115:                 break;
 [e $U 1806  ]
-"116
-[; ;oled.c: 116:             case '/':
-[e :U 1812 ]
 "117
-[; ;oled.c: 117:                 g[0]=0x20; g[1]=0x10;
+[; ;oled.c: 117:             case '/':
+[e :U 1812 ]
+"118
+[; ;oled.c: 118:                 g[0]=0x20; g[1]=0x10;
 [e = *U + _g * -> -> 0 `i `x -> -> # *U _g `i `x -> -> 32 `i `uc ]
 [e = *U + _g * -> -> 1 `i `x -> -> # *U _g `i `x -> -> 16 `i `uc ]
-"118
-[; ;oled.c: 118:                 g[2]=0x08; g[3]=0x04;
+"119
+[; ;oled.c: 119:                 g[2]=0x08; g[3]=0x04;
 [e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
 [e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 4 `i `uc ]
-"119
-[; ;oled.c: 119:                 g[4]=0x02;
-[e = *U + _g * -> -> 4 `i `x -> -> # *U _g `i `x -> -> 2 `i `uc ]
 "120
-[; ;oled.c: 120:                 break;
+[; ;oled.c: 120:                 g[4]=0x02;
+[e = *U + _g * -> -> 4 `i `x -> -> # *U _g `i `x -> -> 2 `i `uc ]
+"121
+[; ;oled.c: 121:                 break;
 [e $U 1806  ]
-"122
-[; ;oled.c: 122:             case '%':
-[e :U 1813 ]
 "123
-[; ;oled.c: 123:                 g[0]=0x23; g[1]=0x13;
+[; ;oled.c: 123:             case '%':
+[e :U 1813 ]
+"124
+[; ;oled.c: 124:                 g[0]=0x23; g[1]=0x13;
 [e = *U + _g * -> -> 0 `i `x -> -> # *U _g `i `x -> -> 35 `i `uc ]
 [e = *U + _g * -> -> 1 `i `x -> -> # *U _g `i `x -> -> 19 `i `uc ]
-"124
-[; ;oled.c: 124:                 g[2]=0x08; g[3]=0x64;
+"125
+[; ;oled.c: 125:                 g[2]=0x08; g[3]=0x64;
 [e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 8 `i `uc ]
 [e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 100 `i `uc ]
-"125
-[; ;oled.c: 125:                 g[4]=0x62;
-[e = *U + _g * -> -> 4 `i `x -> -> # *U _g `i `x -> -> 98 `i `uc ]
 "126
-[; ;oled.c: 126:                 break;
+[; ;oled.c: 126:                 g[4]=0x62;
+[e = *U + _g * -> -> 4 `i `x -> -> # *U _g `i `x -> -> 98 `i `uc ]
+"127
+[; ;oled.c: 127:                 break;
 [e $U 1806  ]
-"128
-[; ;oled.c: 128:             case '!':
-[e :U 1814 ]
 "129
-[; ;oled.c: 129:                 g[2]=0x5F;
-[e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 95 `i `uc ]
+[; ;oled.c: 129:             case '!':
+[e :U 1814 ]
 "130
-[; ;oled.c: 130:                 break;
+[; ;oled.c: 130:                 g[2]=0x5F;
+[e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 95 `i `uc ]
+"131
+[; ;oled.c: 131:                 break;
 [e $U 1806  ]
-"132
-[; ;oled.c: 132:             case '?':
-[e :U 1815 ]
 "133
-[; ;oled.c: 133:                 g[0]=0x02; g[1]=0x01;
+[; ;oled.c: 133:             case '?':
+[e :U 1815 ]
+"134
+[; ;oled.c: 134:                 g[0]=0x02; g[1]=0x01;
 [e = *U + _g * -> -> 0 `i `x -> -> # *U _g `i `x -> -> 2 `i `uc ]
 [e = *U + _g * -> -> 1 `i `x -> -> # *U _g `i `x -> -> 1 `i `uc ]
-"134
-[; ;oled.c: 134:                 g[2]=0x51; g[3]=0x09;
+"135
+[; ;oled.c: 135:                 g[2]=0x51; g[3]=0x09;
 [e = *U + _g * -> -> 2 `i `x -> -> # *U _g `i `x -> -> 81 `i `uc ]
 [e = *U + _g * -> -> 3 `i `x -> -> # *U _g `i `x -> -> 9 `i `uc ]
-"135
-[; ;oled.c: 135:                 g[4]=0x06;
-[e = *U + _g * -> -> 4 `i `x -> -> # *U _g `i `x -> -> 6 `i `uc ]
 "136
-[; ;oled.c: 136:                 break;
+[; ;oled.c: 136:                 g[4]=0x06;
+[e = *U + _g * -> -> 4 `i `x -> -> # *U _g `i `x -> -> 6 `i `uc ]
+"137
+[; ;oled.c: 137:                 break;
 [e $U 1806  ]
-"138
-[; ;oled.c: 138:             default:
-[e :U 1816 ]
 "139
-[; ;oled.c: 139:                 break;
-[e $U 1806  ]
+[; ;oled.c: 139:             default:
+[e :U 1816 ]
 "140
-[; ;oled.c: 140:         }
+[; ;oled.c: 140:                 break;
+[e $U 1806  ]
+"141
+[; ;oled.c: 141:         }
 }
 [e $U 1806  ]
 [e :U 1807 ]
@@ -2201,879 +2201,879 @@ Version 4.0 HI-TECH Software Intermediate Code
  , $ -> -> 63 `ui `i 1815
  1816 ]
 [e :U 1806 ]
-"142
-[; ;oled.c: 142:         return;
-[e $UE 1797  ]
 "143
-[; ;oled.c: 143:     }
+[; ;oled.c: 143:         return;
+[e $UE 1797  ]
+"144
+[; ;oled.c: 144:     }
 }
 [e :U 1802 ]
 [e :U 1800 ]
-"145
-[; ;oled.c: 145:     for (i = 0; i < 5U; i++)
+"146
+[; ;oled.c: 146:     for (i = 0; i < 5U; i++)
 {
 [e = _i -> -> 0 `i `uc ]
 [e $ < -> _i `ui -> 5 `ui 1817  ]
 [e $U 1818  ]
 [e :U 1817 ]
-"146
-[; ;oled.c: 146:     {
-{
 "147
-[; ;oled.c: 147:         g[i] = fuente[indice][i];
-[e = *U + _g * -> _i `ux -> -> # *U _g `ui `ux *U + &U *U + &U _fuente * -> _indice `ux -> * -> # *U &U *U &U _fuente `ui -> -> 5 `i `ui `ux * -> _i `ux -> -> # *U &U *U + &U _fuente * -> _indice `ux -> * -> # *U &U *U &U _fuente `ui -> -> 5 `i `ui `ux `ui `ux ]
+[; ;oled.c: 147:     {
+{
 "148
-[; ;oled.c: 148:     }
+[; ;oled.c: 148:         g[i] = fuente[indice][i];
+[e = *U + _g * -> _i `ux -> -> # *U _g `ui `ux *U + &U *U + &U _fuente * -> _indice `ux -> * -> # *U &U *U &U _fuente `ui -> -> 5 `i `ui `ux * -> _i `ux -> -> # *U &U *U + &U _fuente * -> _indice `ux -> * -> # *U &U *U &U _fuente `ui -> -> 5 `i `ui `ux `ui `ux ]
+"149
+[; ;oled.c: 149:     }
 }
 [e ++ _i -> -> 1 `i `uc ]
 [e $ < -> _i `ui -> 5 `ui 1817  ]
 [e :U 1818 ]
 }
-"149
-[; ;oled.c: 149: }
+"150
+[; ;oled.c: 150: }
 [e :UE 1797 ]
 }
-"155
-[; ;oled.c: 155: static _Bool OLED_EnviarComando(uint8_t comando)
-[v _OLED_EnviarComando `(a ~T0 @X0 1 sf1`uc ]
 "156
-[; ;oled.c: 156: {
+[; ;oled.c: 156: static _Bool OLED_EnviarComando(uint8_t comando)
+[v _OLED_EnviarComando `(a ~T0 @X0 1 sf1`uc ]
+"157
+[; ;oled.c: 157: {
 {
 [e :U _OLED_EnviarComando ]
-"155
-[; ;oled.c: 155: static _Bool OLED_EnviarComando(uint8_t comando)
-[v _comando `uc ~T0 @X0 1 r1 ]
 "156
-[; ;oled.c: 156: {
-[f ]
+[; ;oled.c: 156: static _Bool OLED_EnviarComando(uint8_t comando)
+[v _comando `uc ~T0 @X0 1 r1 ]
 "157
-[; ;oled.c: 157:     _Bool ok = 0;
+[; ;oled.c: 157: {
+[f ]
+"158
+[; ;oled.c: 158:     _Bool ok = 0;
 [v _ok `a ~T0 @X0 1 a ]
 [e = _ok -> -> 0 `i `a ]
-"159
-[; ;oled.c: 159:     I2C1_Start();
+"160
+[; ;oled.c: 160:     I2C1_Start();
 [e ( _I2C1_Start ..  ]
-"161
-[; ;oled.c: 161:     if (I2C1_WriteByte(0x78U))
-[e $ ! != -> ( _I2C1_WriteByte (1 -> -> 120 `ui `uc `i -> 0 `i 1821  ]
 "162
-[; ;oled.c: 162:     {
-{
+[; ;oled.c: 162:     if (I2C1_WriteByte(0x78U))
+[e $ ! != -> ( _I2C1_WriteByte (1 -> -> 120 `ui `uc `i -> 0 `i 1821  ]
 "163
-[; ;oled.c: 163:         if (I2C1_WriteByte(0x00))
-[e $ ! != -> ( _I2C1_WriteByte (1 -> -> 0 `i `uc `i -> 0 `i 1822  ]
-"164
-[; ;oled.c: 164:         {
+[; ;oled.c: 163:     {
 {
+"164
+[; ;oled.c: 164:         if (I2C1_WriteByte(0x00))
+[e $ ! != -> ( _I2C1_WriteByte (1 -> -> 0 `i `uc `i -> 0 `i 1822  ]
 "165
-[; ;oled.c: 165:             ok = I2C1_WriteByte(comando);
-[e = _ok ( _I2C1_WriteByte (1 _comando ]
+[; ;oled.c: 165:         {
+{
 "166
-[; ;oled.c: 166:         }
+[; ;oled.c: 166:             ok = I2C1_WriteByte(comando);
+[e = _ok ( _I2C1_WriteByte (1 _comando ]
+"167
+[; ;oled.c: 167:         }
 }
 [e :U 1822 ]
-"167
-[; ;oled.c: 167:     }
+"168
+[; ;oled.c: 168:     }
 }
 [e :U 1821 ]
-"169
-[; ;oled.c: 169:     I2C1_Stop();
+"170
+[; ;oled.c: 170:     I2C1_Stop();
 [e ( _I2C1_Stop ..  ]
-"171
-[; ;oled.c: 171:     return ok;
+"172
+[; ;oled.c: 172:     return ok;
 [e ) _ok ]
 [e $UE 1820  ]
-"172
-[; ;oled.c: 172: }
+"173
+[; ;oled.c: 173: }
 [e :UE 1820 ]
 }
-"178
-[; ;oled.c: 178: static _Bool OLED_EnviarDatos(const uint8_t *datos, uint8_t cantidad)
-[v _OLED_EnviarDatos `(a ~T0 @X0 1 sf2`*Cuc`uc ]
 "179
-[; ;oled.c: 179: {
+[; ;oled.c: 179: static _Bool OLED_EnviarDatos(const uint8_t *datos, uint8_t cantidad)
+[v _OLED_EnviarDatos `(a ~T0 @X0 1 sf2`*Cuc`uc ]
+"180
+[; ;oled.c: 180: {
 {
 [e :U _OLED_EnviarDatos ]
-"178
-[; ;oled.c: 178: static _Bool OLED_EnviarDatos(const uint8_t *datos, uint8_t cantidad)
+"179
+[; ;oled.c: 179: static _Bool OLED_EnviarDatos(const uint8_t *datos, uint8_t cantidad)
 [v _datos `*Cuc ~T0 @X0 1 r1 ]
 [v _cantidad `uc ~T0 @X0 1 r2 ]
-"179
-[; ;oled.c: 179: {
-[f ]
 "180
-[; ;oled.c: 180:     uint8_t i;
-[v _i `uc ~T0 @X0 1 a ]
+[; ;oled.c: 180: {
+[f ]
 "181
-[; ;oled.c: 181:     _Bool ok = 1;
+[; ;oled.c: 181:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"182
+[; ;oled.c: 182:     _Bool ok = 1;
 [v _ok `a ~T0 @X0 1 a ]
 [e = _ok -> -> 1 `i `a ]
-"183
-[; ;oled.c: 183:     I2C1_Start();
+"184
+[; ;oled.c: 184:     I2C1_Start();
 [e ( _I2C1_Start ..  ]
-"185
-[; ;oled.c: 185:     if (!I2C1_WriteByte(0x78U))
-[e $ ! ! != -> ( _I2C1_WriteByte (1 -> -> 120 `ui `uc `i -> 0 `i 1824  ]
 "186
-[; ;oled.c: 186:     {
-{
+[; ;oled.c: 186:     if (!I2C1_WriteByte(0x78U))
+[e $ ! ! != -> ( _I2C1_WriteByte (1 -> -> 120 `ui `uc `i -> 0 `i 1824  ]
 "187
-[; ;oled.c: 187:         ok = 0;
-[e = _ok -> -> 0 `i `a ]
+[; ;oled.c: 187:     {
+{
 "188
-[; ;oled.c: 188:     }
+[; ;oled.c: 188:         ok = 0;
+[e = _ok -> -> 0 `i `a ]
+"189
+[; ;oled.c: 189:     }
 }
 [e :U 1824 ]
-"190
-[; ;oled.c: 190:     if (ok && !I2C1_WriteByte(0x40))
-[e $ ! && != -> _ok `i -> 0 `i ! != -> ( _I2C1_WriteByte (1 -> -> 64 `i `uc `i -> 0 `i 1825  ]
 "191
-[; ;oled.c: 191:     {
-{
+[; ;oled.c: 191:     if (ok && !I2C1_WriteByte(0x40))
+[e $ ! && != -> _ok `i -> 0 `i ! != -> ( _I2C1_WriteByte (1 -> -> 64 `i `uc `i -> 0 `i 1825  ]
 "192
-[; ;oled.c: 192:         ok = 0;
-[e = _ok -> -> 0 `i `a ]
+[; ;oled.c: 192:     {
+{
 "193
-[; ;oled.c: 193:     }
+[; ;oled.c: 193:         ok = 0;
+[e = _ok -> -> 0 `i `a ]
+"194
+[; ;oled.c: 194:     }
 }
 [e :U 1825 ]
-"195
-[; ;oled.c: 195:     for (i = 0; (i < cantidad) && ok; i++)
+"196
+[; ;oled.c: 196:     for (i = 0; (i < cantidad) && ok; i++)
 {
 [e = _i -> -> 0 `i `uc ]
 [e $U 1829  ]
 [e :U 1826 ]
-"196
-[; ;oled.c: 196:     {
-{
 "197
-[; ;oled.c: 197:         if (!I2C1_WriteByte(datos[i]))
-[e $ ! ! != -> ( _I2C1_WriteByte (1 *U + _datos * -> _i `ux -> -> # *U _datos `ui `ux `i -> 0 `i 1830  ]
-"198
-[; ;oled.c: 198:         {
+[; ;oled.c: 197:     {
 {
+"198
+[; ;oled.c: 198:         if (!I2C1_WriteByte(datos[i]))
+[e $ ! ! != -> ( _I2C1_WriteByte (1 *U + _datos * -> _i `ux -> -> # *U _datos `ui `ux `i -> 0 `i 1830  ]
 "199
-[; ;oled.c: 199:             ok = 0;
-[e = _ok -> -> 0 `i `a ]
+[; ;oled.c: 199:         {
+{
 "200
-[; ;oled.c: 200:         }
+[; ;oled.c: 200:             ok = 0;
+[e = _ok -> -> 0 `i `a ]
+"201
+[; ;oled.c: 201:         }
 }
 [e :U 1830 ]
-"201
-[; ;oled.c: 201:     }
+"202
+[; ;oled.c: 202:     }
 }
 [e ++ _i -> -> 1 `i `uc ]
 [e :U 1829 ]
 [e $ && < -> _i `i -> _cantidad `i != -> _ok `i -> 0 `i 1826  ]
 [e :U 1827 ]
 }
-"203
-[; ;oled.c: 203:     I2C1_Stop();
+"204
+[; ;oled.c: 204:     I2C1_Stop();
 [e ( _I2C1_Stop ..  ]
-"205
-[; ;oled.c: 205:     return ok;
+"206
+[; ;oled.c: 206:     return ok;
 [e ) _ok ]
 [e $UE 1823  ]
-"206
-[; ;oled.c: 206: }
+"207
+[; ;oled.c: 207: }
 [e :UE 1823 ]
 }
-"212
-[; ;oled.c: 212: _Bool OLED_Detectar(void)
-[v _OLED_Detectar `(a ~T0 @X0 1 ef ]
 "213
-[; ;oled.c: 213: {
+[; ;oled.c: 213: _Bool OLED_Detectar(void)
+[v _OLED_Detectar `(a ~T0 @X0 1 ef ]
+"214
+[; ;oled.c: 214: {
 {
 [e :U _OLED_Detectar ]
 [f ]
-"214
-[; ;oled.c: 214:     _Bool ack;
+"215
+[; ;oled.c: 215:     _Bool ack;
 [v _ack `a ~T0 @X0 1 a ]
-"216
-[; ;oled.c: 216:     I2C1_Start();
-[e ( _I2C1_Start ..  ]
 "217
-[; ;oled.c: 217:     ack = I2C1_WriteByte(0x78U);
-[e = _ack ( _I2C1_WriteByte (1 -> -> 120 `ui `uc ]
+[; ;oled.c: 217:     I2C1_Start();
+[e ( _I2C1_Start ..  ]
 "218
-[; ;oled.c: 218:     I2C1_Stop();
+[; ;oled.c: 218:     ack = I2C1_WriteByte(0x78U);
+[e = _ack ( _I2C1_WriteByte (1 -> -> 120 `ui `uc ]
+"219
+[; ;oled.c: 219:     I2C1_Stop();
 [e ( _I2C1_Stop ..  ]
-"220
-[; ;oled.c: 220:     return ack;
+"221
+[; ;oled.c: 221:     return ack;
 [e ) _ack ]
 [e $UE 1831  ]
-"221
-[; ;oled.c: 221: }
+"222
+[; ;oled.c: 222: }
 [e :UE 1831 ]
 }
-"227
-[; ;oled.c: 227: void OLED_Posicion(uint8_t columna, uint8_t pagina)
-[v _OLED_Posicion `(v ~T0 @X0 1 ef2`uc`uc ]
 "228
-[; ;oled.c: 228: {
+[; ;oled.c: 228: void OLED_Posicion(uint8_t columna, uint8_t pagina)
+[v _OLED_Posicion `(v ~T0 @X0 1 ef2`uc`uc ]
+"229
+[; ;oled.c: 229: {
 {
 [e :U _OLED_Posicion ]
-"227
-[; ;oled.c: 227: void OLED_Posicion(uint8_t columna, uint8_t pagina)
+"228
+[; ;oled.c: 228: void OLED_Posicion(uint8_t columna, uint8_t pagina)
 [v _columna `uc ~T0 @X0 1 r1 ]
 [v _pagina `uc ~T0 @X0 1 r2 ]
-"228
-[; ;oled.c: 228: {
-[f ]
 "229
-[; ;oled.c: 229:     if (columna >= 128U || pagina >= 8U)
-[e $ ! || >= -> _columna `ui -> 128 `ui >= -> _pagina `ui -> 8 `ui 1833  ]
+[; ;oled.c: 229: {
+[f ]
 "230
-[; ;oled.c: 230:     {
-{
+[; ;oled.c: 230:     if (columna >= 128U || pagina >= 8U)
+[e $ ! || >= -> _columna `ui -> 128 `ui >= -> _pagina `ui -> 8 `ui 1833  ]
 "231
-[; ;oled.c: 231:         return;
-[e $UE 1832  ]
+[; ;oled.c: 231:     {
+{
 "232
-[; ;oled.c: 232:     }
+[; ;oled.c: 232:         return;
+[e $UE 1832  ]
+"233
+[; ;oled.c: 233:     }
 }
 [e :U 1833 ]
-"234
-[; ;oled.c: 234:     OLED_EnviarComando((uint8_t)(0xB0U | pagina));
-[e ( _OLED_EnviarComando (1 -> | -> 176 `ui -> _pagina `ui `uc ]
 "235
-[; ;oled.c: 235:     OLED_EnviarComando((uint8_t)(columna & 0x0FU));
-[e ( _OLED_EnviarComando (1 -> & -> _columna `ui -> 15 `ui `uc ]
+[; ;oled.c: 235:     OLED_EnviarComando((uint8_t)(0xB0U | pagina));
+[e ( _OLED_EnviarComando (1 -> | -> 176 `ui -> _pagina `ui `uc ]
 "236
-[; ;oled.c: 236:     OLED_EnviarComando((uint8_t)(0x10U | (columna >> 4)));
-[e ( _OLED_EnviarComando (1 -> | -> 16 `ui -> >> -> _columna `i -> 4 `i `ui `uc ]
+[; ;oled.c: 236:     OLED_EnviarComando((uint8_t)(columna & 0x0FU));
+[e ( _OLED_EnviarComando (1 -> & -> _columna `ui -> 15 `ui `uc ]
 "237
-[; ;oled.c: 237: }
+[; ;oled.c: 237:     OLED_EnviarComando((uint8_t)(0x10U | (columna >> 4)));
+[e ( _OLED_EnviarComando (1 -> | -> 16 `ui -> >> -> _columna `i -> 4 `i `ui `uc ]
+"238
+[; ;oled.c: 238: }
 [e :UE 1832 ]
 }
-"243
-[; ;oled.c: 243: void OLED_LimpiarFB(void)
-[v _OLED_LimpiarFB `(v ~T0 @X0 1 ef ]
 "244
-[; ;oled.c: 244: {
+[; ;oled.c: 244: void OLED_LimpiarFB(void)
+[v _OLED_LimpiarFB `(v ~T0 @X0 1 ef ]
+"245
+[; ;oled.c: 245: {
 {
 [e :U _OLED_LimpiarFB ]
 [f ]
-"245
-[; ;oled.c: 245:     memset(framebuffer, 0, sizeof(framebuffer));
-[e ( _memset (3 , , -> &U _framebuffer `*v -> 0 `i -> # _framebuffer `ui ]
 "246
-[; ;oled.c: 246: }
+[; ;oled.c: 246:     memset(framebuffer, 0, sizeof(framebuffer));
+[e ( _memset (3 , , -> &U _framebuffer `*v -> 0 `i -> # _framebuffer `ui ]
+"247
+[; ;oled.c: 247: }
 [e :UE 1834 ]
 }
-"252
-[; ;oled.c: 252: void OLED_Pixel(uint8_t x, uint8_t y, _Bool encendido)
-[v _OLED_Pixel `(v ~T0 @X0 1 ef3`uc`uc`a ]
 "253
-[; ;oled.c: 253: {
+[; ;oled.c: 253: void OLED_Pixel(uint8_t x, uint8_t y, _Bool encendido)
+[v _OLED_Pixel `(v ~T0 @X0 1 ef3`uc`uc`a ]
+"254
+[; ;oled.c: 254: {
 {
 [e :U _OLED_Pixel ]
-"252
-[; ;oled.c: 252: void OLED_Pixel(uint8_t x, uint8_t y, _Bool encendido)
+"253
+[; ;oled.c: 253: void OLED_Pixel(uint8_t x, uint8_t y, _Bool encendido)
 [v _x `uc ~T0 @X0 1 r1 ]
 [v _y `uc ~T0 @X0 1 r2 ]
 [v _encendido `a ~T0 @X0 1 r3 ]
-"253
-[; ;oled.c: 253: {
-[f ]
 "254
-[; ;oled.c: 254:     uint8_t pagina;
-[v _pagina `uc ~T0 @X0 1 a ]
+[; ;oled.c: 254: {
+[f ]
 "255
-[; ;oled.c: 255:     uint8_t mascara;
+[; ;oled.c: 255:     uint8_t pagina;
+[v _pagina `uc ~T0 @X0 1 a ]
+"256
+[; ;oled.c: 256:     uint8_t mascara;
 [v _mascara `uc ~T0 @X0 1 a ]
-"257
-[; ;oled.c: 257:     if (x >= 128U || y >= 64U)
-[e $ ! || >= -> _x `ui -> 128 `ui >= -> _y `ui -> 64 `ui 1836  ]
 "258
-[; ;oled.c: 258:     {
-{
+[; ;oled.c: 258:     if (x >= 128U || y >= 64U)
+[e $ ! || >= -> _x `ui -> 128 `ui >= -> _y `ui -> 64 `ui 1836  ]
 "259
-[; ;oled.c: 259:         return;
-[e $UE 1835  ]
+[; ;oled.c: 259:     {
+{
 "260
-[; ;oled.c: 260:     }
+[; ;oled.c: 260:         return;
+[e $UE 1835  ]
+"261
+[; ;oled.c: 261:     }
 }
 [e :U 1836 ]
-"262
-[; ;oled.c: 262:     pagina = y / 8U;
-[e = _pagina -> / -> _y `ui -> 8 `ui `uc ]
 "263
-[; ;oled.c: 263:     mascara = (uint8_t)(1U << (y % 8U));
+[; ;oled.c: 263:     pagina = y / 8U;
+[e = _pagina -> / -> _y `ui -> 8 `ui `uc ]
+"264
+[; ;oled.c: 264:     mascara = (uint8_t)(1U << (y % 8U));
 [e = _mascara -> << -> 1 `ui % -> _y `ui -> 8 `ui `uc ]
-"265
-[; ;oled.c: 265:     if (encendido)
-[e $ ! != -> _encendido `i -> 0 `i 1837  ]
 "266
-[; ;oled.c: 266:     {
-{
+[; ;oled.c: 266:     if (encendido)
+[e $ ! != -> _encendido `i -> 0 `i 1837  ]
 "267
-[; ;oled.c: 267:         framebuffer[pagina][x] |= mascara;
-[e =| *U + &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux * -> _x `ux -> -> # *U &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux `ui `ux -> _mascara `uc ]
+[; ;oled.c: 267:     {
+{
 "268
-[; ;oled.c: 268:     }
+[; ;oled.c: 268:         framebuffer[pagina][x] |= mascara;
+[e =| *U + &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux * -> _x `ux -> -> # *U &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux `ui `ux -> _mascara `uc ]
+"269
+[; ;oled.c: 269:     }
 }
 [e $U 1838  ]
-"269
-[; ;oled.c: 269:     else
-[e :U 1837 ]
 "270
-[; ;oled.c: 270:     {
-{
+[; ;oled.c: 270:     else
+[e :U 1837 ]
 "271
-[; ;oled.c: 271:         framebuffer[pagina][x] &= (uint8_t)(~mascara);
-[e =& *U + &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux * -> _x `ux -> -> # *U &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux `ui `ux -> -> ~ -> _mascara `i `uc `uc ]
+[; ;oled.c: 271:     {
+{
 "272
-[; ;oled.c: 272:     }
+[; ;oled.c: 272:         framebuffer[pagina][x] &= (uint8_t)(~mascara);
+[e =& *U + &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux * -> _x `ux -> -> # *U &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux `ui `ux -> -> ~ -> _mascara `i `uc `uc ]
+"273
+[; ;oled.c: 273:     }
 }
 [e :U 1838 ]
-"273
-[; ;oled.c: 273: }
+"274
+[; ;oled.c: 274: }
 [e :UE 1835 ]
 }
-"279
-[; ;oled.c: 279: void OLED_FB_Texto(uint8_t x, uint8_t y, const char *texto)
-[v _OLED_FB_Texto `(v ~T0 @X0 1 ef3`uc`uc`*Cuc ]
 "280
-[; ;oled.c: 280: {
+[; ;oled.c: 280: void OLED_FB_Texto(uint8_t x, uint8_t y, const char *texto)
+[v _OLED_FB_Texto `(v ~T0 @X0 1 ef3`uc`uc`*Cuc ]
+"281
+[; ;oled.c: 281: {
 {
 [e :U _OLED_FB_Texto ]
-"279
-[; ;oled.c: 279: void OLED_FB_Texto(uint8_t x, uint8_t y, const char *texto)
+"280
+[; ;oled.c: 280: void OLED_FB_Texto(uint8_t x, uint8_t y, const char *texto)
 [v _x `uc ~T0 @X0 1 r1 ]
 [v _y `uc ~T0 @X0 1 r2 ]
 [v _texto `*Cuc ~T0 @X0 1 r3 ]
-"280
-[; ;oled.c: 280: {
-[f ]
 "281
-[; ;oled.c: 281:     uint8_t glifo[5];
-[v _glifo `uc ~T0 @X0 -> 5 `i a ]
+[; ;oled.c: 281: {
+[f ]
 "282
-[; ;oled.c: 282:     uint8_t columna;
-[v _columna `uc ~T0 @X0 1 a ]
+[; ;oled.c: 282:     uint8_t glifo[5];
+[v _glifo `uc ~T0 @X0 -> 5 `i a ]
 "283
-[; ;oled.c: 283:     uint8_t fila;
+[; ;oled.c: 283:     uint8_t columna;
+[v _columna `uc ~T0 @X0 1 a ]
+"284
+[; ;oled.c: 284:     uint8_t fila;
 [v _fila `uc ~T0 @X0 1 a ]
-"285
-[; ;oled.c: 285:     if (texto == 0)
-[e $ ! == _texto -> -> 0 `i `*Cuc 1840  ]
 "286
-[; ;oled.c: 286:     {
-{
+[; ;oled.c: 286:     if (texto == 0)
+[e $ ! == _texto -> -> 0 `i `*Cuc 1840  ]
 "287
-[; ;oled.c: 287:         return;
-[e $UE 1839  ]
+[; ;oled.c: 287:     {
+{
 "288
-[; ;oled.c: 288:     }
+[; ;oled.c: 288:         return;
+[e $UE 1839  ]
+"289
+[; ;oled.c: 289:     }
 }
 [e :U 1840 ]
-"290
-[; ;oled.c: 290:     while (*texto && (x < (128U - 5U)))
+"291
+[; ;oled.c: 291:     while (*texto && (x < (128U - 5U)))
 [e $U 1841  ]
 [e :U 1842 ]
-"291
-[; ;oled.c: 291:     {
-{
 "292
-[; ;oled.c: 292:         OLED_ObtenerGlifo(*texto++, glifo);
+[; ;oled.c: 292:     {
+{
+"293
+[; ;oled.c: 293:         OLED_ObtenerGlifo(*texto++, glifo);
 [e ( _OLED_ObtenerGlifo (2 , *U ++ _texto * -> -> 1 `i `x -> -> # *U _texto `i `x &U _glifo ]
-"294
-[; ;oled.c: 294:         for (columna = 0; columna < 5U; columna++)
+"295
+[; ;oled.c: 295:         for (columna = 0; columna < 5U; columna++)
 {
 [e = _columna -> -> 0 `i `uc ]
 [e $ < -> _columna `ui -> 5 `ui 1844  ]
 [e $U 1845  ]
 [e :U 1844 ]
-"295
-[; ;oled.c: 295:         {
-{
 "296
-[; ;oled.c: 296:             for (fila = 0; fila < 7U; fila++)
+[; ;oled.c: 296:         {
+{
+"297
+[; ;oled.c: 297:             for (fila = 0; fila < 7U; fila++)
 {
 [e = _fila -> -> 0 `i `uc ]
 [e $ < -> _fila `ui -> 7 `ui 1847  ]
 [e $U 1848  ]
 [e :U 1847 ]
-"297
-[; ;oled.c: 297:             {
-{
 "298
-[; ;oled.c: 298:                 OLED_Pixel(
+[; ;oled.c: 298:             {
+{
+"299
+[; ;oled.c: 299:                 OLED_Pixel(
 [e ( _OLED_Pixel (3 , , -> + -> _x `i -> _columna `i `uc -> + -> _y `i -> _fila `i `uc -> -> != & -> >> -> *U + &U _glifo * -> _columna `ux -> -> # *U &U _glifo `ui `ux `i -> _fila `i `ui -> 1 `ui -> 0 `ui `i `a ]
-"303
-[; ;oled.c: 303:             }
+"304
+[; ;oled.c: 304:             }
 }
 [e ++ _fila -> -> 1 `i `uc ]
 [e $ < -> _fila `ui -> 7 `ui 1847  ]
 [e :U 1848 ]
 }
-"304
-[; ;oled.c: 304:         }
+"305
+[; ;oled.c: 305:         }
 }
 [e ++ _columna -> -> 1 `i `uc ]
 [e $ < -> _columna `ui -> 5 `ui 1844  ]
 [e :U 1845 ]
 }
-"306
-[; ;oled.c: 306:         x += 6U;
-[e =+ _x -> -> 6 `ui `uc ]
 "307
-[; ;oled.c: 307:     }
+[; ;oled.c: 307:         x += 6U;
+[e =+ _x -> -> 6 `ui `uc ]
+"308
+[; ;oled.c: 308:     }
 }
 [e :U 1841 ]
-"290
-[; ;oled.c: 290:     while (*texto && (x < (128U - 5U)))
+"291
+[; ;oled.c: 291:     while (*texto && (x < (128U - 5U)))
 [e $ && != -> *U _texto `i -> 0 `i < -> _x `ui - -> 128 `ui -> 5 `ui 1842  ]
 [e :U 1843 ]
-"308
-[; ;oled.c: 308: }
+"309
+[; ;oled.c: 309: }
 [e :UE 1839 ]
 }
-"314
-[; ;oled.c: 314: void OLED_Refrescar(void)
-[v _OLED_Refrescar `(v ~T0 @X0 1 ef ]
 "315
-[; ;oled.c: 315: {
+[; ;oled.c: 315: void OLED_Refrescar(void)
+[v _OLED_Refrescar `(v ~T0 @X0 1 ef ]
+"316
+[; ;oled.c: 316: {
 {
 [e :U _OLED_Refrescar ]
 [f ]
-"316
-[; ;oled.c: 316:     uint8_t pagina;
-[v _pagina `uc ~T0 @X0 1 a ]
 "317
-[; ;oled.c: 317:     uint8_t datos[128U];
+[; ;oled.c: 317:     uint8_t pagina;
+[v _pagina `uc ~T0 @X0 1 a ]
+"318
+[; ;oled.c: 318:     uint8_t datos[128U];
 [v _datos `uc ~T0 @X0 -> 128 `i a ]
-"319
-[; ;oled.c: 319:     for (pagina = 0; pagina < 8U; pagina++)
+"320
+[; ;oled.c: 320:     for (pagina = 0; pagina < 8U; pagina++)
 {
 [e = _pagina -> -> 0 `i `uc ]
 [e $ < -> _pagina `ui -> 8 `ui 1851  ]
 [e $U 1852  ]
 [e :U 1851 ]
-"320
-[; ;oled.c: 320:     {
-{
 "321
-[; ;oled.c: 321:         OLED_Posicion(0U, pagina);
-[e ( _OLED_Posicion (2 , -> -> 0 `ui `uc _pagina ]
-"323
-[; ;oled.c: 323:         memcpy(datos, framebuffer[pagina], 128U);
-[e ( _memcpy (3 , , -> &U _datos `*v -> &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux `*Cv -> 128 `ui ]
-"325
-[; ;oled.c: 325:         if (!OLED_EnviarDatos(datos, 128U))
-[e $ ! ! != -> ( _OLED_EnviarDatos (2 , -> &U _datos `*Cuc -> -> 128 `ui `uc `i -> 0 `i 1854  ]
-"326
-[; ;oled.c: 326:         {
+[; ;oled.c: 321:     {
 {
+"322
+[; ;oled.c: 322:         OLED_Posicion(0U, pagina);
+[e ( _OLED_Posicion (2 , -> -> 0 `ui `uc _pagina ]
+"324
+[; ;oled.c: 324:         memcpy(datos, framebuffer[pagina], 128U);
+[e ( _memcpy (3 , , -> &U _datos `*v -> &U *U + &U _framebuffer * -> _pagina `ux -> * -> # *U &U *U &U _framebuffer `ui -> -> 128 `i `ui `ux `*Cv -> 128 `ui ]
+"326
+[; ;oled.c: 326:         if (!OLED_EnviarDatos(datos, 128U))
+[e $ ! ! != -> ( _OLED_EnviarDatos (2 , -> &U _datos `*Cuc -> -> 128 `ui `uc `i -> 0 `i 1854  ]
 "327
-[; ;oled.c: 327:             return;
-[e $UE 1850  ]
+[; ;oled.c: 327:         {
+{
 "328
-[; ;oled.c: 328:         }
+[; ;oled.c: 328:             return;
+[e $UE 1850  ]
+"329
+[; ;oled.c: 329:         }
 }
 [e :U 1854 ]
-"329
-[; ;oled.c: 329:     }
+"330
+[; ;oled.c: 330:     }
 }
 [e ++ _pagina -> -> 1 `i `uc ]
 [e $ < -> _pagina `ui -> 8 `ui 1851  ]
 [e :U 1852 ]
 }
-"330
-[; ;oled.c: 330: }
+"331
+[; ;oled.c: 331: }
 [e :UE 1850 ]
 }
-"336
-[; ;oled.c: 336: void OLED_Texto(uint8_t columna, uint8_t pagina, const char *texto)
-[v _OLED_Texto `(v ~T0 @X0 1 ef3`uc`uc`*Cuc ]
 "337
-[; ;oled.c: 337: {
+[; ;oled.c: 337: void OLED_Texto(uint8_t columna, uint8_t pagina, const char *texto)
+[v _OLED_Texto `(v ~T0 @X0 1 ef3`uc`uc`*Cuc ]
+"338
+[; ;oled.c: 338: {
 {
 [e :U _OLED_Texto ]
-"336
-[; ;oled.c: 336: void OLED_Texto(uint8_t columna, uint8_t pagina, const char *texto)
+"337
+[; ;oled.c: 337: void OLED_Texto(uint8_t columna, uint8_t pagina, const char *texto)
 [v _columna `uc ~T0 @X0 1 r1 ]
 [v _pagina `uc ~T0 @X0 1 r2 ]
 [v _texto `*Cuc ~T0 @X0 1 r3 ]
-"337
-[; ;oled.c: 337: {
-[f ]
 "338
-[; ;oled.c: 338:     if (pagina >= 8U || columna >= 128U)
-[e $ ! || >= -> _pagina `ui -> 8 `ui >= -> _columna `ui -> 128 `ui 1856  ]
+[; ;oled.c: 338: {
+[f ]
 "339
-[; ;oled.c: 339:     {
-{
+[; ;oled.c: 339:     if (pagina >= 8U || columna >= 128U)
+[e $ ! || >= -> _pagina `ui -> 8 `ui >= -> _columna `ui -> 128 `ui 1856  ]
 "340
-[; ;oled.c: 340:         return;
-[e $UE 1855  ]
+[; ;oled.c: 340:     {
+{
 "341
-[; ;oled.c: 341:     }
+[; ;oled.c: 341:         return;
+[e $UE 1855  ]
+"342
+[; ;oled.c: 342:     }
 }
 [e :U 1856 ]
-"343
-[; ;oled.c: 343:     OLED_FB_Texto(
+"344
+[; ;oled.c: 344:     OLED_FB_Texto(
 [e ( _OLED_FB_Texto (3 , , _columna -> * -> _pagina `ui -> 8 `ui `uc _texto ]
-"349
-[; ;oled.c: 349:     OLED_Refrescar();
-[e ( _OLED_Refrescar ..  ]
 "350
-[; ;oled.c: 350: }
+[; ;oled.c: 350:     OLED_Refrescar();
+[e ( _OLED_Refrescar ..  ]
+"351
+[; ;oled.c: 351: }
 [e :UE 1855 ]
 }
-"356
-[; ;oled.c: 356: void OLED_Numero(
+"357
+[; ;oled.c: 357: void OLED_Numero(
 [v _OLED_Numero `(v ~T0 @X0 1 ef4`uc`uc`s`uc ]
-"362
-[; ;oled.c: 362: {
+"363
+[; ;oled.c: 363: {
 {
 [e :U _OLED_Numero ]
-"357
-[; ;oled.c: 357:     uint8_t columna,
-[v _columna `uc ~T0 @X0 1 r1 ]
 "358
-[; ;oled.c: 358:     uint8_t pagina,
-[v _pagina `uc ~T0 @X0 1 r2 ]
+[; ;oled.c: 358:     uint8_t columna,
+[v _columna `uc ~T0 @X0 1 r1 ]
 "359
-[; ;oled.c: 359:     int16_t valor,
-[v _valor `s ~T0 @X0 1 r3 ]
+[; ;oled.c: 359:     uint8_t pagina,
+[v _pagina `uc ~T0 @X0 1 r2 ]
 "360
-[; ;oled.c: 360:     uint8_t digitos
+[; ;oled.c: 360:     int16_t valor,
+[v _valor `s ~T0 @X0 1 r3 ]
+"361
+[; ;oled.c: 361:     uint8_t digitos
 [v _digitos `uc ~T0 @X0 1 r4 ]
-"362
-[; ;oled.c: 362: {
-[f ]
 "363
-[; ;oled.c: 363:     char buffer[8];
-[v _buffer `uc ~T0 @X0 -> 8 `i a ]
+[; ;oled.c: 363: {
+[f ]
 "364
-[; ;oled.c: 364:     uint8_t i = 0;
+[; ;oled.c: 364:     char buffer[8];
+[v _buffer `uc ~T0 @X0 -> 8 `i a ]
+"365
+[; ;oled.c: 365:     uint8_t i = 0;
 [v _i `uc ~T0 @X0 1 a ]
 [e = _i -> -> 0 `i `uc ]
-"365
-[; ;oled.c: 365:     uint16_t magnitud;
+"366
+[; ;oled.c: 366:     uint16_t magnitud;
 [v _magnitud `us ~T0 @X0 1 a ]
-"367
-[; ;oled.c: 367:     if (valor < 0)
-[e $ ! < -> _valor `i -> 0 `i 1858  ]
 "368
-[; ;oled.c: 368:     {
-{
+[; ;oled.c: 368:     if (valor < 0)
+[e $ ! < -> _valor `i -> 0 `i 1858  ]
 "369
-[; ;oled.c: 369:         magnitud = (uint16_t)(-(int32_t)valor);
-[e = _magnitud -> -U -> _valor `l `us ]
+[; ;oled.c: 369:     {
+{
 "370
-[; ;oled.c: 370:     }
+[; ;oled.c: 370:         magnitud = (uint16_t)(-(int32_t)valor);
+[e = _magnitud -> -U -> _valor `l `us ]
+"371
+[; ;oled.c: 371:     }
 }
 [e $U 1859  ]
-"371
-[; ;oled.c: 371:     else
-[e :U 1858 ]
 "372
-[; ;oled.c: 372:     {
-{
+[; ;oled.c: 372:     else
+[e :U 1858 ]
 "373
-[; ;oled.c: 373:         magnitud = (uint16_t)valor;
-[e = _magnitud -> _valor `us ]
+[; ;oled.c: 373:     {
+{
 "374
-[; ;oled.c: 374:     }
+[; ;oled.c: 374:         magnitud = (uint16_t)valor;
+[e = _magnitud -> _valor `us ]
+"375
+[; ;oled.c: 375:     }
 }
 [e :U 1859 ]
-"376
-[; ;oled.c: 376:     if (valor < 0)
-[e $ ! < -> _valor `i -> 0 `i 1860  ]
 "377
-[; ;oled.c: 377:     {
-{
+[; ;oled.c: 377:     if (valor < 0)
+[e $ ! < -> _valor `i -> 0 `i 1860  ]
 "378
-[; ;oled.c: 378:         buffer[i++] = '-';
-[e = *U + &U _buffer * -> ++ _i -> -> 1 `i `uc `ux -> -> # *U &U _buffer `ui `ux -> -> 45 `ui `uc ]
+[; ;oled.c: 378:     {
+{
 "379
-[; ;oled.c: 379:     }
+[; ;oled.c: 379:         buffer[i++] = '-';
+[e = *U + &U _buffer * -> ++ _i -> -> 1 `i `uc `ux -> -> # *U &U _buffer `ui `ux -> -> 45 `ui `uc ]
+"380
+[; ;oled.c: 380:     }
 }
 [e :U 1860 ]
-"381
-[; ;oled.c: 381:     if (digitos > 5U)
-[e $ ! > -> _digitos `ui -> 5 `ui 1861  ]
 "382
-[; ;oled.c: 382:     {
-{
+[; ;oled.c: 382:     if (digitos > 5U)
+[e $ ! > -> _digitos `ui -> 5 `ui 1861  ]
 "383
-[; ;oled.c: 383:         digitos = 5U;
-[e = _digitos -> -> 5 `ui `uc ]
+[; ;oled.c: 383:     {
+{
 "384
-[; ;oled.c: 384:     }
+[; ;oled.c: 384:         digitos = 5U;
+[e = _digitos -> -> 5 `ui `uc ]
+"385
+[; ;oled.c: 385:     }
 }
 [e :U 1861 ]
-"386
-[; ;oled.c: 386:     while (digitos > 0U)
+"387
+[; ;oled.c: 387:     while (digitos > 0U)
 [e $U 1862  ]
 [e :U 1863 ]
-"387
-[; ;oled.c: 387:     {
-{
 "388
-[; ;oled.c: 388:         buffer[i++] = (char)('0' + (magnitud % 10U));
-[e = *U + &U _buffer * -> ++ _i -> -> 1 `i `uc `ux -> -> # *U &U _buffer `ui `ux -> + -> 48 `ui % -> _magnitud `ui -> 10 `ui `uc ]
+[; ;oled.c: 388:     {
+{
 "389
-[; ;oled.c: 389:         magnitud /= 10U;
-[e =/ _magnitud -> 10 `ui ]
+[; ;oled.c: 389:         buffer[i++] = (char)('0' + (magnitud % 10U));
+[e = *U + &U _buffer * -> ++ _i -> -> 1 `i `uc `ux -> -> # *U &U _buffer `ui `ux -> + -> 48 `ui % -> _magnitud `ui -> 10 `ui `uc ]
 "390
-[; ;oled.c: 390:         digitos--;
-[e -- _digitos -> -> 1 `i `uc ]
+[; ;oled.c: 390:         magnitud /= 10U;
+[e =/ _magnitud -> 10 `ui ]
 "391
-[; ;oled.c: 391:     }
+[; ;oled.c: 391:         digitos--;
+[e -- _digitos -> -> 1 `i `uc ]
+"392
+[; ;oled.c: 392:     }
 }
 [e :U 1862 ]
-"386
-[; ;oled.c: 386:     while (digitos > 0U)
+"387
+[; ;oled.c: 387:     while (digitos > 0U)
 [e $ > -> _digitos `ui -> 0 `ui 1863  ]
 [e :U 1864 ]
-"394
-[; ;oled.c: 394:     {
-{
 "395
-[; ;oled.c: 395:         uint8_t inicio = (valor < 0) ? 1U : 0U;
+[; ;oled.c: 395:     {
+{
+"396
+[; ;oled.c: 396:         uint8_t inicio = (valor < 0) ? 1U : 0U;
 [v _inicio `uc ~T0 @X0 1 a ]
 [e = _inicio -> ? < -> _valor `i -> 0 `i : -> 1 `ui -> 0 `ui `uc ]
-"396
-[; ;oled.c: 396:         uint8_t fin = (uint8_t)(i - 1U);
+"397
+[; ;oled.c: 397:         uint8_t fin = (uint8_t)(i - 1U);
 [v _fin `uc ~T0 @X0 1 a ]
 [e = _fin -> - -> _i `ui -> 1 `ui `uc ]
-"398
-[; ;oled.c: 398:         while (inicio < fin)
+"399
+[; ;oled.c: 399:         while (inicio < fin)
 [e $U 1865  ]
 [e :U 1866 ]
-"399
-[; ;oled.c: 399:         {
-{
 "400
-[; ;oled.c: 400:             char temp = buffer[inicio];
+[; ;oled.c: 400:         {
+{
+"401
+[; ;oled.c: 401:             char temp = buffer[inicio];
 [v _temp `uc ~T0 @X0 1 a ]
 [e = _temp *U + &U _buffer * -> _inicio `ux -> -> # *U &U _buffer `ui `ux ]
-"401
-[; ;oled.c: 401:             buffer[inicio] = buffer[fin];
-[e = *U + &U _buffer * -> _inicio `ux -> -> # *U &U _buffer `ui `ux *U + &U _buffer * -> _fin `ux -> -> # *U &U _buffer `ui `ux ]
 "402
-[; ;oled.c: 402:             buffer[fin] = temp;
+[; ;oled.c: 402:             buffer[inicio] = buffer[fin];
+[e = *U + &U _buffer * -> _inicio `ux -> -> # *U &U _buffer `ui `ux *U + &U _buffer * -> _fin `ux -> -> # *U &U _buffer `ui `ux ]
+"403
+[; ;oled.c: 403:             buffer[fin] = temp;
 [e = *U + &U _buffer * -> _fin `ux -> -> # *U &U _buffer `ui `ux _temp ]
-"404
-[; ;oled.c: 404:             inicio++;
-[e ++ _inicio -> -> 1 `i `uc ]
 "405
-[; ;oled.c: 405:             fin--;
-[e -- _fin -> -> 1 `i `uc ]
+[; ;oled.c: 405:             inicio++;
+[e ++ _inicio -> -> 1 `i `uc ]
 "406
-[; ;oled.c: 406:         }
+[; ;oled.c: 406:             fin--;
+[e -- _fin -> -> 1 `i `uc ]
+"407
+[; ;oled.c: 407:         }
 }
 [e :U 1865 ]
-"398
-[; ;oled.c: 398:         while (inicio < fin)
+"399
+[; ;oled.c: 399:         while (inicio < fin)
 [e $ < -> _inicio `i -> _fin `i 1866  ]
 [e :U 1867 ]
-"407
-[; ;oled.c: 407:     }
+"408
+[; ;oled.c: 408:     }
 }
-"409
-[; ;oled.c: 409:     buffer[i] = '\0';
+"410
+[; ;oled.c: 410:     buffer[i] = '\0';
 [e = *U + &U _buffer * -> _i `ux -> -> # *U &U _buffer `ui `ux -> -> 0 `ui `uc ]
-"411
-[; ;oled.c: 411:     OLED_Texto(columna, pagina, buffer);
-[e ( _OLED_Texto (3 , , _columna _pagina -> &U _buffer `*Cuc ]
 "412
-[; ;oled.c: 412: }
+[; ;oled.c: 412:     OLED_Texto(columna, pagina, buffer);
+[e ( _OLED_Texto (3 , , _columna _pagina -> &U _buffer `*Cuc ]
+"413
+[; ;oled.c: 413: }
 [e :UE 1857 ]
 }
-"418
-[; ;oled.c: 418: void OLED_Limpiar(void)
-[v _OLED_Limpiar `(v ~T0 @X0 1 ef ]
 "419
-[; ;oled.c: 419: {
+[; ;oled.c: 419: void OLED_Limpiar(void)
+[v _OLED_Limpiar `(v ~T0 @X0 1 ef ]
+"420
+[; ;oled.c: 420: {
 {
 [e :U _OLED_Limpiar ]
 [f ]
-"420
-[; ;oled.c: 420:     OLED_LimpiarFB();
-[e ( _OLED_LimpiarFB ..  ]
 "421
-[; ;oled.c: 421:     OLED_Refrescar();
-[e ( _OLED_Refrescar ..  ]
+[; ;oled.c: 421:     OLED_LimpiarFB();
+[e ( _OLED_LimpiarFB ..  ]
 "422
-[; ;oled.c: 422: }
+[; ;oled.c: 422:     OLED_Refrescar();
+[e ( _OLED_Refrescar ..  ]
+"423
+[; ;oled.c: 423: }
 [e :UE 1868 ]
 }
-"428
-[; ;oled.c: 428: void OLED_Encender(_Bool estado)
-[v _OLED_Encender `(v ~T0 @X0 1 ef1`a ]
 "429
-[; ;oled.c: 429: {
+[; ;oled.c: 429: void OLED_Encender(_Bool estado)
+[v _OLED_Encender `(v ~T0 @X0 1 ef1`a ]
+"430
+[; ;oled.c: 430: {
 {
 [e :U _OLED_Encender ]
-"428
-[; ;oled.c: 428: void OLED_Encender(_Bool estado)
-[v _estado `a ~T0 @X0 1 r1 ]
 "429
-[; ;oled.c: 429: {
-[f ]
+[; ;oled.c: 429: void OLED_Encender(_Bool estado)
+[v _estado `a ~T0 @X0 1 r1 ]
 "430
-[; ;oled.c: 430:     OLED_EnviarComando(estado ? 0xAFU : 0xAEU);
-[e ( _OLED_EnviarComando (1 -> ? != -> _estado `i -> 0 `i : -> 175 `ui -> 174 `ui `uc ]
+[; ;oled.c: 430: {
+[f ]
 "431
-[; ;oled.c: 431: }
+[; ;oled.c: 431:     OLED_EnviarComando(estado ? 0xAFU : 0xAEU);
+[e ( _OLED_EnviarComando (1 -> ? != -> _estado `i -> 0 `i : -> 175 `ui -> 174 `ui `uc ]
+"432
+[; ;oled.c: 432: }
 [e :UE 1869 ]
 }
-"437
-[; ;oled.c: 437: void OLED_Invertir(_Bool estado)
-[v _OLED_Invertir `(v ~T0 @X0 1 ef1`a ]
 "438
-[; ;oled.c: 438: {
+[; ;oled.c: 438: void OLED_Invertir(_Bool estado)
+[v _OLED_Invertir `(v ~T0 @X0 1 ef1`a ]
+"439
+[; ;oled.c: 439: {
 {
 [e :U _OLED_Invertir ]
-"437
-[; ;oled.c: 437: void OLED_Invertir(_Bool estado)
-[v _estado `a ~T0 @X0 1 r1 ]
 "438
-[; ;oled.c: 438: {
-[f ]
+[; ;oled.c: 438: void OLED_Invertir(_Bool estado)
+[v _estado `a ~T0 @X0 1 r1 ]
 "439
-[; ;oled.c: 439:     OLED_EnviarComando(estado ? 0xA7U : 0xA6U);
-[e ( _OLED_EnviarComando (1 -> ? != -> _estado `i -> 0 `i : -> 167 `ui -> 166 `ui `uc ]
+[; ;oled.c: 439: {
+[f ]
 "440
-[; ;oled.c: 440: }
+[; ;oled.c: 440:     OLED_EnviarComando(estado ? 0xA7U : 0xA6U);
+[e ( _OLED_EnviarComando (1 -> ? != -> _estado `i -> 0 `i : -> 167 `ui -> 166 `ui `uc ]
+"441
+[; ;oled.c: 441: }
 [e :UE 1870 ]
 }
-"446
-[; ;oled.c: 446: void OLED_Contraste(uint8_t nivel)
-[v _OLED_Contraste `(v ~T0 @X0 1 ef1`uc ]
 "447
-[; ;oled.c: 447: {
+[; ;oled.c: 447: void OLED_Contraste(uint8_t nivel)
+[v _OLED_Contraste `(v ~T0 @X0 1 ef1`uc ]
+"448
+[; ;oled.c: 448: {
 {
 [e :U _OLED_Contraste ]
-"446
-[; ;oled.c: 446: void OLED_Contraste(uint8_t nivel)
-[v _nivel `uc ~T0 @X0 1 r1 ]
 "447
-[; ;oled.c: 447: {
-[f ]
+[; ;oled.c: 447: void OLED_Contraste(uint8_t nivel)
+[v _nivel `uc ~T0 @X0 1 r1 ]
 "448
-[; ;oled.c: 448:     OLED_EnviarComando(0x81U);
-[e ( _OLED_EnviarComando (1 -> -> 129 `ui `uc ]
+[; ;oled.c: 448: {
+[f ]
 "449
-[; ;oled.c: 449:     OLED_EnviarComando(nivel);
-[e ( _OLED_EnviarComando (1 _nivel ]
+[; ;oled.c: 449:     OLED_EnviarComando(0x81U);
+[e ( _OLED_EnviarComando (1 -> -> 129 `ui `uc ]
 "450
-[; ;oled.c: 450: }
+[; ;oled.c: 450:     OLED_EnviarComando(nivel);
+[e ( _OLED_EnviarComando (1 _nivel ]
+"451
+[; ;oled.c: 451: }
 [e :UE 1871 ]
 }
-"456
-[; ;oled.c: 456: _Bool OLED_Iniciar(void)
-[v _OLED_Iniciar `(a ~T0 @X0 1 ef ]
 "457
-[; ;oled.c: 457: {
+[; ;oled.c: 457: _Bool OLED_Iniciar(void)
+[v _OLED_Iniciar `(a ~T0 @X0 1 ef ]
+"458
+[; ;oled.c: 458: {
 {
 [e :U _OLED_Iniciar ]
 [f ]
-"458
-[; ;oled.c: 458:     if (!OLED_Detectar())
-[e $ ! ! != -> ( _OLED_Detectar ..  `i -> 0 `i 1873  ]
 "459
-[; ;oled.c: 459:     {
-{
+[; ;oled.c: 459:     if (!OLED_Detectar())
+[e $ ! ! != -> ( _OLED_Detectar ..  `i -> 0 `i 1873  ]
 "460
-[; ;oled.c: 460:         return 0;
+[; ;oled.c: 460:     {
+{
+"461
+[; ;oled.c: 461:         return 0;
 [e ) -> -> 0 `i `a ]
 [e $UE 1872  ]
-"461
-[; ;oled.c: 461:     }
+"462
+[; ;oled.c: 462:     }
 }
 [e :U 1873 ]
-"463
-[; ;oled.c: 463:     OLED_EnviarComando(0xAE);
-[e ( _OLED_EnviarComando (1 -> -> 174 `i `uc ]
 "464
-[; ;oled.c: 464:     OLED_EnviarComando(0xD5);
-[e ( _OLED_EnviarComando (1 -> -> 213 `i `uc ]
+[; ;oled.c: 464:     OLED_EnviarComando(0xAE);
+[e ( _OLED_EnviarComando (1 -> -> 174 `i `uc ]
 "465
-[; ;oled.c: 465:     OLED_EnviarComando(0x80);
-[e ( _OLED_EnviarComando (1 -> -> 128 `i `uc ]
+[; ;oled.c: 465:     OLED_EnviarComando(0xD5);
+[e ( _OLED_EnviarComando (1 -> -> 213 `i `uc ]
 "466
-[; ;oled.c: 466:     OLED_EnviarComando(0xA8);
-[e ( _OLED_EnviarComando (1 -> -> 168 `i `uc ]
+[; ;oled.c: 466:     OLED_EnviarComando(0x80);
+[e ( _OLED_EnviarComando (1 -> -> 128 `i `uc ]
 "467
-[; ;oled.c: 467:     OLED_EnviarComando(0x3F);
-[e ( _OLED_EnviarComando (1 -> -> 63 `i `uc ]
+[; ;oled.c: 467:     OLED_EnviarComando(0xA8);
+[e ( _OLED_EnviarComando (1 -> -> 168 `i `uc ]
 "468
-[; ;oled.c: 468:     OLED_EnviarComando(0xD3);
-[e ( _OLED_EnviarComando (1 -> -> 211 `i `uc ]
+[; ;oled.c: 468:     OLED_EnviarComando(0x3F);
+[e ( _OLED_EnviarComando (1 -> -> 63 `i `uc ]
 "469
-[; ;oled.c: 469:     OLED_EnviarComando(0x00);
-[e ( _OLED_EnviarComando (1 -> -> 0 `i `uc ]
+[; ;oled.c: 469:     OLED_EnviarComando(0xD3);
+[e ( _OLED_EnviarComando (1 -> -> 211 `i `uc ]
 "470
-[; ;oled.c: 470:     OLED_EnviarComando(0x40);
-[e ( _OLED_EnviarComando (1 -> -> 64 `i `uc ]
+[; ;oled.c: 470:     OLED_EnviarComando(0x00);
+[e ( _OLED_EnviarComando (1 -> -> 0 `i `uc ]
 "471
-[; ;oled.c: 471:     OLED_EnviarComando(0x8D);
-[e ( _OLED_EnviarComando (1 -> -> 141 `i `uc ]
-"472
-[; ;oled.c: 472:     OLED_EnviarComando(0x14);
-[e ( _OLED_EnviarComando (1 -> -> 20 `i `uc ]
-"473
-[; ;oled.c: 473:     OLED_EnviarComando(0x20);
-[e ( _OLED_EnviarComando (1 -> -> 32 `i `uc ]
-"474
-[; ;oled.c: 474:     OLED_EnviarComando(0x02);
-[e ( _OLED_EnviarComando (1 -> -> 2 `i `uc ]
-"475
-[; ;oled.c: 475:     OLED_EnviarComando(0xA1);
-[e ( _OLED_EnviarComando (1 -> -> 161 `i `uc ]
-"476
-[; ;oled.c: 476:     OLED_EnviarComando(0xC8);
-[e ( _OLED_EnviarComando (1 -> -> 200 `i `uc ]
-"477
-[; ;oled.c: 477:     OLED_EnviarComando(0xDA);
-[e ( _OLED_EnviarComando (1 -> -> 218 `i `uc ]
-"478
-[; ;oled.c: 478:     OLED_EnviarComando(0x12);
-[e ( _OLED_EnviarComando (1 -> -> 18 `i `uc ]
-"479
-[; ;oled.c: 479:     OLED_EnviarComando(0x81);
-[e ( _OLED_EnviarComando (1 -> -> 129 `i `uc ]
-"480
-[; ;oled.c: 480:     OLED_EnviarComando(0xCF);
-[e ( _OLED_EnviarComando (1 -> -> 207 `i `uc ]
-"481
-[; ;oled.c: 481:     OLED_EnviarComando(0xD9);
-[e ( _OLED_EnviarComando (1 -> -> 217 `i `uc ]
-"482
-[; ;oled.c: 482:     OLED_EnviarComando(0xF1);
-[e ( _OLED_EnviarComando (1 -> -> 241 `i `uc ]
-"483
-[; ;oled.c: 483:     OLED_EnviarComando(0xDB);
-[e ( _OLED_EnviarComando (1 -> -> 219 `i `uc ]
-"484
-[; ;oled.c: 484:     OLED_EnviarComando(0x40);
+[; ;oled.c: 471:     OLED_EnviarComando(0x40);
 [e ( _OLED_EnviarComando (1 -> -> 64 `i `uc ]
+"472
+[; ;oled.c: 472:     OLED_EnviarComando(0x8D);
+[e ( _OLED_EnviarComando (1 -> -> 141 `i `uc ]
+"473
+[; ;oled.c: 473:     OLED_EnviarComando(0x14);
+[e ( _OLED_EnviarComando (1 -> -> 20 `i `uc ]
+"474
+[; ;oled.c: 474:     OLED_EnviarComando(0x20);
+[e ( _OLED_EnviarComando (1 -> -> 32 `i `uc ]
+"475
+[; ;oled.c: 475:     OLED_EnviarComando(0x02);
+[e ( _OLED_EnviarComando (1 -> -> 2 `i `uc ]
+"479
+[; ;oled.c: 479:     OLED_EnviarComando(0xA0);
+[e ( _OLED_EnviarComando (1 -> -> 160 `i `uc ]
+"480
+[; ;oled.c: 480:     OLED_EnviarComando(0xC0);
+[e ( _OLED_EnviarComando (1 -> -> 192 `i `uc ]
+"481
+[; ;oled.c: 481:     OLED_EnviarComando(0xDA);
+[e ( _OLED_EnviarComando (1 -> -> 218 `i `uc ]
+"482
+[; ;oled.c: 482:     OLED_EnviarComando(0x12);
+[e ( _OLED_EnviarComando (1 -> -> 18 `i `uc ]
+"483
+[; ;oled.c: 483:     OLED_EnviarComando(0x81);
+[e ( _OLED_EnviarComando (1 -> -> 129 `i `uc ]
+"484
+[; ;oled.c: 484:     OLED_EnviarComando(0xCF);
+[e ( _OLED_EnviarComando (1 -> -> 207 `i `uc ]
 "485
-[; ;oled.c: 485:     OLED_EnviarComando(0xA4);
-[e ( _OLED_EnviarComando (1 -> -> 164 `i `uc ]
+[; ;oled.c: 485:     OLED_EnviarComando(0xD9);
+[e ( _OLED_EnviarComando (1 -> -> 217 `i `uc ]
 "486
-[; ;oled.c: 486:     OLED_EnviarComando(0xA6);
-[e ( _OLED_EnviarComando (1 -> -> 166 `i `uc ]
+[; ;oled.c: 486:     OLED_EnviarComando(0xF1);
+[e ( _OLED_EnviarComando (1 -> -> 241 `i `uc ]
+"487
+[; ;oled.c: 487:     OLED_EnviarComando(0xDB);
+[e ( _OLED_EnviarComando (1 -> -> 219 `i `uc ]
 "488
-[; ;oled.c: 488:     OLED_LimpiarFB();
-[e ( _OLED_LimpiarFB ..  ]
+[; ;oled.c: 488:     OLED_EnviarComando(0x40);
+[e ( _OLED_EnviarComando (1 -> -> 64 `i `uc ]
+"489
+[; ;oled.c: 489:     OLED_EnviarComando(0xA4);
+[e ( _OLED_EnviarComando (1 -> -> 164 `i `uc ]
 "490
-[; ;oled.c: 490:     OLED_EnviarComando(0xAF);
-[e ( _OLED_EnviarComando (1 -> -> 175 `i `uc ]
+[; ;oled.c: 490:     OLED_EnviarComando(0xA6);
+[e ( _OLED_EnviarComando (1 -> -> 166 `i `uc ]
 "492
-[; ;oled.c: 492:     OLED_Refrescar();
-[e ( _OLED_Refrescar ..  ]
+[; ;oled.c: 492:     OLED_LimpiarFB();
+[e ( _OLED_LimpiarFB ..  ]
 "494
-[; ;oled.c: 494:     return 1;
+[; ;oled.c: 494:     OLED_EnviarComando(0xAF);
+[e ( _OLED_EnviarComando (1 -> -> 175 `i `uc ]
+"496
+[; ;oled.c: 496:     OLED_Refrescar();
+[e ( _OLED_Refrescar ..  ]
+"498
+[; ;oled.c: 498:     return 1;
 [e ) -> -> 1 `i `a ]
 [e $UE 1872  ]
-"495
-[; ;oled.c: 495: }
+"499
+[; ;oled.c: 499: }
 [e :UE 1872 ]
 }

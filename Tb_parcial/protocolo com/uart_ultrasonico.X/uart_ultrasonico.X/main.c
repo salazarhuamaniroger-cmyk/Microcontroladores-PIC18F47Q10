@@ -216,7 +216,6 @@ void main(void) {
     }
 }*/
 
-
 #include "cabecera.h"
 #include <xc.h>
 #include <stdint.h>
@@ -253,6 +252,7 @@ void main(void) {
 #define PERIODO_HEARTBEAT_MS    100UL
 
 #define PERIODO_VL53_MS         500UL
+#define OLED_MOSTRAR_TOF        1U
 
 // =========================================================================
 // COMANDOS
@@ -334,6 +334,87 @@ static void sensores_alta_impedancia(void)
     TRISEbits.TRISE2 = 1;
 }
 
+static void oled_mostrar_pantalla(
+    topico_t topico,
+    uint16_t dist_mm,
+    bool vl53_ok
+)
+{
+    OLED_LimpiarFB();
+
+    /* Distribucion centrada en 128x64 (fuente 5x7 = 6 px/caracter) */
+    OLED_FB_Texto(49, 2, "FORTI");
+    OLED_FB_Texto(22, 16, "DESTINO ACTIVO");
+
+    if (topico == TOPICO_1_IZQ)
+    {
+        OLED_FB_Texto(40, 32, "TOPICO 1");
+    }
+    else if (topico == TOPICO_2_DER)
+    {
+        OLED_FB_Texto(40, 32, "TOPICO 2");
+    }
+    else
+    {
+        OLED_FB_Texto(34, 32, "SIN TOPICO");
+    }
+
+#if OLED_MOSTRAR_TOF
+    if (!vl53_ok || (dist_mm == VL53L0X_ERROR))
+    {
+        OLED_FB_Texto(34, 52, "TOF: ERROR");
+    }
+    else
+    {
+        char buf[16];
+        char digs[5];
+        uint8_t n = 0U;
+        uint8_t idx = 0U;
+        uint8_t ancho;
+        uint8_t x;
+        uint16_t val = dist_mm;
+
+        buf[idx++] = 'T';
+        buf[idx++] = 'O';
+        buf[idx++] = 'F';
+        buf[idx++] = ':';
+        buf[idx++] = ' ';
+
+        if (val == 0U)
+        {
+            digs[n++] = '0';
+        }
+        else
+        {
+            while ((val > 0U) && (n < 5U))
+            {
+                digs[n++] = (char)('0' + (val % 10U));
+                val /= 10U;
+            }
+        }
+
+        while (n > 0U)
+        {
+            buf[idx++] = digs[--n];
+        }
+
+        buf[idx++] = ' ';
+        buf[idx++] = 'M';
+        buf[idx++] = 'M';
+        buf[idx] = '\0';
+
+        ancho = (uint8_t)(idx * 6U - 1U);
+        x = (ancho < OLED_ANCHO)
+          ? (uint8_t)((OLED_ANCHO - ancho) / 2U)
+          : 0U;
+
+        OLED_FB_Texto(x, 52, buf);
+    }
+#endif
+
+    OLED_Refrescar();
+}
+
 // =========================================================================
 // PROGRAMA PRINCIPAL
 // =========================================================================
@@ -376,6 +457,7 @@ void main(void)
 
     bool oled_ok = false;
     bool vl53_ok = false;
+    bool oled_actualizar = false;
 
     // ---------------------------------------------------------------------
     // VARIABLES DE PROCESAMIENTO
@@ -435,21 +517,12 @@ void main(void)
 
     if (oled_ok)
     {
-        OLED_LimpiarFB();
-
-        OLED_FB_Texto(0, 0, "FORTI");
-        OLED_FB_Texto(0, 16, "OLED: OK");
-
         if (vl53_ok)
         {
-            OLED_FB_Texto(0, 32, "VL53: OK");
-        }
-        else
-        {
-            OLED_FB_Texto(0, 32, "VL53: ERROR");
+            distancia_mm = VL53L0X_LeerDistanciaMM();
         }
 
-        OLED_Refrescar();
+        oled_mostrar_pantalla(topico, distancia_mm, vl53_ok);
     }
 
     // ---------------------------------------------------------------------
@@ -573,6 +646,8 @@ void main(void)
                     deb_activo = false;
 
                     Hall_ResetEstado();
+
+                    oled_actualizar = true;
                 }
 
                 // ---------------------------------------------------------
@@ -600,6 +675,7 @@ void main(void)
                     )
                     {
                         topico = TOPICO_1_IZQ;
+                        oled_actualizar = true;
                     }
 
                     // SELECCIONAR TOPICO 2
@@ -610,6 +686,7 @@ void main(void)
                     )
                     {
                         topico = TOPICO_2_DER;
+                        oled_actualizar = true;
                     }
 
                     // INICIAR
@@ -804,39 +881,27 @@ void main(void)
         // SOLO CUANDO EL ROBOT ESTA DETENIDO O EN META
         // =================================================================
 
-        if (vl53_ok &&
-            ((estado == EST_DETENIDO) ||
-             (estado == EST_META_ALCANZADA)))
+        if ((estado == EST_DETENIDO) ||
+            (estado == EST_META_ALCANZADA))
         {
-            if ((tiempo_ms - t_vl53) >= PERIODO_VL53_MS)
+            if (vl53_ok &&
+                ((tiempo_ms - t_vl53) >= PERIODO_VL53_MS))
             {
                 t_vl53 = tiempo_ms;
 
                 distancia_mm = VL53L0X_LeerDistanciaMM();
+                oled_actualizar = true;
+            }
 
-                if (oled_ok)
-                {
-                    OLED_LimpiarFB();
+            if (oled_ok && oled_actualizar)
+            {
+                oled_actualizar = false;
 
-                    OLED_FB_Texto(0, 0, "FORTI");
-                    OLED_FB_Texto(0, 16, "DISTANCIA MM");
-
-                    if (distancia_mm != VL53L0X_ERROR)
-                    {
-                        OLED_Numero(
-                            0,
-                            32,
-                            (int16_t)distancia_mm,
-                            5
-                        );
-                    }
-                    else
-                    {
-                        OLED_FB_Texto(0, 32, "ERROR VL53");
-                    }
-
-                    OLED_Refrescar();
-                }
+                oled_mostrar_pantalla(
+                    topico,
+                    distancia_mm,
+                    vl53_ok
+                );
             }
         }
 
