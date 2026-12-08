@@ -7,7 +7,7 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "main.c" 2
-# 219 "main.c"
+# 220 "main.c"
 # 1 "./cabecera.h" 1
 
 
@@ -22180,11 +22180,11 @@ unsigned char __t1rd16on(void);
 unsigned char __t3rd16on(void);
 # 34 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
 # 70 "./cabecera.h" 2
-# 220 "main.c" 2
+# 221 "main.c" 2
 
 
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
-# 223 "main.c" 2
+# 224 "main.c" 2
 
 # 1 "./pwm.h" 1
 # 43 "./pwm.h"
@@ -22204,7 +22204,7 @@ void Mecanum_LateralIzquierda(uint8_t velocidad);
 void Mecanum_GirarDerecha(uint8_t velocidad);
 void Mecanum_GirarIzquierda(uint8_t velocidad);
 void Motor_Init(void);
-# 225 "main.c" 2
+# 226 "main.c" 2
 # 1 "./hall.h" 1
 # 45 "./hall.h"
 void Hall_Init(void);
@@ -22219,7 +22219,7 @@ _Bool Hall_ImanPresente(void);
 
 
 void Hall_ResetEstado(void);
-# 226 "main.c" 2
+# 227 "main.c" 2
 # 1 "./uart2_com.h" 1
 
 
@@ -22249,7 +22249,7 @@ void UART2C_FlushRx(void);
 void UART2C_Recover(void);
 
 void UART2C_GetStats(UART2C_Stats *stats);
-# 227 "main.c" 2
+# 228 "main.c" 2
 # 1 "./protocolo_com.h" 1
 # 24 "./protocolo_com.h"
 typedef struct {
@@ -22281,7 +22281,7 @@ _Bool PROTO_EncodeFrame(
 _Bool PROTO_PushByte(uint8_t data, PROTO_Frame *received_frame);
 
 void PROTO_GetStats(PROTO_Stats *stats);
-# 228 "main.c" 2
+# 229 "main.c" 2
 # 1 "./enlace_pic.h" 1
 
 
@@ -22308,7 +22308,7 @@ void LINK_SendHeartbeat(
     uint32_t uptime_ms,
     uint8_t link_state
 );
-# 229 "main.c" 2
+# 230 "main.c" 2
 # 1 "./tiempo.h" 1
 
 
@@ -22322,7 +22322,7 @@ void Tiempo_Init(void);
 void Tiempo_ISR(void);
 uint32_t Tiempo_Millis(void);
 _Bool Tiempo_Transcurrido(uint32_t inicio_ms, uint32_t duracion_ms);
-# 230 "main.c" 2
+# 231 "main.c" 2
 # 1 "./hcsr04.h" 1
 
 
@@ -22330,16 +22330,89 @@ _Bool Tiempo_Transcurrido(uint32_t inicio_ms, uint32_t duracion_ms);
 
 
 
-
 void HCSR04_Init(void);
+void HCSR04_Task(void);
 
 
 
-uint16_t HSR04_derecho(void);
-uint16_t HSR04_delantero(void);
-uint16_t HSR04_izquierdo(void);
-# 231 "main.c" 2
-# 265 "main.c"
+void HCSR04_IOC_ISR(void);
+
+uint16_t HCSR04_Derecho_Get(void);
+uint8_t HCSR04_Derecho_Valido(void);
+
+uint16_t HCSR04_Delantero_Get(void);
+uint8_t HCSR04_Delantero_Valido(void);
+
+uint16_t HCSR04_Izquierdo_Get(void);
+uint8_t HCSR04_Izquierdo_Valido(void);
+# 232 "main.c" 2
+
+# 1 "./i2c1.h" 1
+# 17 "./i2c1.h"
+void I2C1_Init(void);
+
+
+void I2C1_Start(void);
+void I2C1_RepeatedStart(void);
+void I2C1_Stop(void);
+
+
+_Bool I2C1_WriteByte(uint8_t data);
+uint8_t I2C1_ReadByte(_Bool ack);
+# 234 "main.c" 2
+# 1 "./oled.h" 1
+# 29 "./oled.h"
+_Bool OLED_Detectar(void);
+_Bool OLED_Iniciar(void);
+
+
+
+
+
+void OLED_Encender(_Bool estado);
+void OLED_Invertir(_Bool estado);
+void OLED_Contraste(uint8_t nivel);
+void OLED_Limpiar(void);
+
+
+
+
+
+void OLED_Posicion(uint8_t columna, uint8_t pagina);
+void OLED_Texto(uint8_t columna, uint8_t pagina, const char *texto);
+void OLED_Numero(uint8_t columna, uint8_t pagina,
+                 int16_t valor, uint8_t digitos);
+
+
+
+
+
+void OLED_LimpiarFB(void);
+void OLED_Pixel(uint8_t x, uint8_t y, _Bool encendido);
+void OLED_FB_Texto(uint8_t x, uint8_t y, const char *texto);
+void OLED_Refrescar(void);
+# 235 "main.c" 2
+# 1 "./vl53l0x.h" 1
+# 28 "./vl53l0x.h"
+_Bool VL53L0X_Detectar(void);
+
+
+
+_Bool VL53L0X_Init(void);
+
+
+
+
+
+
+
+uint16_t VL53L0X_LeerDistanciaMM(void);
+
+
+
+uint16_t VL53L0X_LeerDistanciaCM(void);
+# 236 "main.c" 2
+# 272 "main.c"
 typedef enum {
     EST_DETENIDO = 0U,
     EST_AVANZANDO = 1U,
@@ -22437,6 +22510,29 @@ void main(void)
 
     uint32_t t_tel = 0UL;
     uint32_t t_heartbeat = 0UL;
+    uint32_t t_vl53 = 0UL;
+
+
+
+
+
+    uint16_t distancia_mm = 0xFFFFU;
+
+    _Bool oled_ok = 0;
+    _Bool vl53_ok = 0;
+
+
+
+
+
+    _Bool enviar_ya = 0;
+    _Bool nuevo_iman = 0;
+    _Bool en_movimiento = 0;
+
+    _Bool comando_nuevo = 0;
+    _Bool estop_recibido = 0;
+
+    char cmd_normal = 0;
 
 
 
@@ -22445,30 +22541,94 @@ void main(void)
     init_clock();
 
 
+
+
+
     UART2C_Init();
-
-
     LINK_Init();
 
 
-    Motor_Init();
 
-    Motor_Stop_All();
 
 
     sensores_alta_impedancia();
 
 
+
+
+
+
+
+    I2C1_Init();
+
+
+
+
+
+    oled_ok = OLED_Iniciar();
+
+
+
+
+
+    vl53_ok = VL53L0X_Init();
+
+
+
+
+
+    if (oled_ok)
+    {
+        OLED_LimpiarFB();
+
+        OLED_FB_Texto(0, 0, "FORTI");
+        OLED_FB_Texto(0, 16, "OLED: OK");
+
+        if (vl53_ok)
+        {
+            OLED_FB_Texto(0, 32, "VL53: OK");
+        }
+        else
+        {
+            OLED_FB_Texto(0, 32, "VL53: ERROR");
+        }
+
+        OLED_Refrescar();
+    }
+
+
+
+
+
+    Motor_Init();
+    Motor_Stop_All();
+
+
+
+
+
     Hall_Init();
 
 
-    HCSR04_Init();
+
+
 
     Tiempo_Init();
 
 
 
+
+
+    HCSR04_Init();
+
+
+
+
+
     UART2C_EnableRxInterrupt();
+
+
+
 
 
     LINK_SendStatus(
@@ -22488,17 +22648,23 @@ void main(void)
     while (1)
     {
         tiempo_ms = Tiempo_Millis();
-        _Bool enviar_ya = 0;
+
+        enviar_ya = 0;
 
 
 
 
 
-        char cmd_normal = 0;
+        HCSR04_Task();
 
-        _Bool comando_nuevo = LINK_ReadCommand(&cmd_normal);
 
-        _Bool estop_recibido = 0;
+
+
+
+        cmd_normal = 0;
+        comando_nuevo = LINK_ReadCommand(&cmd_normal);
+
+        estop_recibido = 0;
 
         if (comando_nuevo)
         {
@@ -22671,9 +22837,9 @@ void main(void)
 
 
 
-        _Bool nuevo_iman = Hall_Actualizar();
+        nuevo_iman = Hall_Actualizar();
 
-        _Bool en_movimiento =
+        en_movimiento =
             (estado == EST_AVANZANDO) ||
             (estado == EST_DESVIO_IZQ) ||
             (estado == EST_DESVIO_DER);
@@ -22781,8 +22947,47 @@ void main(void)
 
 
 
+
+        if (vl53_ok &&
+            ((estado == EST_DETENIDO) ||
+             (estado == EST_META_ALCANZADA)))
+        {
+            if ((tiempo_ms - t_vl53) >= 500UL)
+            {
+                t_vl53 = tiempo_ms;
+
+                distancia_mm = VL53L0X_LeerDistanciaMM();
+
+                if (oled_ok)
+                {
+                    OLED_LimpiarFB();
+
+                    OLED_FB_Texto(0, 0, "FORTI");
+                    OLED_FB_Texto(0, 16, "DISTANCIA MM");
+
+                    if (distancia_mm != 0xFFFFU)
+                    {
+                        OLED_Numero(
+                            0,
+                            32,
+                            (int16_t)distancia_mm,
+                            5
+                        );
+                    }
+                    else
+                    {
+                        OLED_FB_Texto(0, 32, "ERROR VL53");
+                    }
+
+                    OLED_Refrescar();
+                }
+            }
+        }
+
+
+
+
+
         _delay((unsigned long)((5)*(4000000UL/4000.0)));
-
-
     }
 }

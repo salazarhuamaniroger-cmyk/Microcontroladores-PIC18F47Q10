@@ -12,6 +12,9 @@
       <itemPath>enlace_pic.h</itemPath>
       <itemPath>tiempo.h</itemPath>
       <itemPath>hcsr04.h</itemPath>
+      <itemPath>i2c1.h</itemPath>
+      <itemPath>oled.h</itemPath>
+      <itemPath>vl53l0x.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
@@ -33,6 +36,9 @@
       <itemPath>enlace_pic.c</itemPath>
       <itemPath>tiempo.c</itemPath>
       <itemPath>hcsr04.c</itemPath>
+      <itemPath>i2c1.c</itemPath>
+      <itemPath>oled.c</itemPath>
+      <itemPath>vl53l0x.c</itemPath>
     </logicalFolder>
   </logicalFolder>
   <projectmakefile>Makefile</projectmakefile>

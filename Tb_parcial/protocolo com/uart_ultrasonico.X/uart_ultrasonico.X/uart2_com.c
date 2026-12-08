@@ -2,6 +2,7 @@
 #include "uart2_com.h"
 #include "cabecera.h"
 #include "tiempo.h"
+#include "hcsr04.h"
 
 /* =========================================================
    UART2 - PIC18F47Q10
@@ -64,11 +65,15 @@ void UART2C_Recover(void)
    de esta interrupcion.
    ========================================================= */
 
+
 void __interrupt() UART2C_ISR(void)
 {
+    /* =====================================================
+       1. RECEPCION UART2
+       ===================================================== */
+
     if (PIE3bits.RC2IE && PIR3bits.RC2IF)
     {
-        /* Detectar desbordamiento del hardware */
         if (RC2STAbits.OERR)
         {
             rx_overrun_errors++;
@@ -77,15 +82,12 @@ void __interrupt() UART2C_ISR(void)
             RC2STAbits.CREN = 1;
         }
 
-        /* Vaciar todos los caracteres disponibles */
         while (PIR3bits.RC2IF)
         {
             uint8_t error_trama;
             uint8_t dato;
 
-            /* FERR debe consultarse antes de RC2REG */
             error_trama = RC2STAbits.FERR;
-
             dato = RC2REG;
 
             if (error_trama)
@@ -109,12 +111,10 @@ void __interrupt() UART2C_ISR(void)
                 }
                 else
                 {
-                    /* Buffer de software lleno */
                     rx_buffer_overflows++;
                 }
             }
 
-            /* Recuperacion adicional si aparece OERR */
             if (RC2STAbits.OERR)
             {
                 rx_overrun_errors++;
@@ -124,10 +124,24 @@ void __interrupt() UART2C_ISR(void)
             }
         }
     }
+
+    /* =====================================================
+       2. INTERRUPCION IOC - HC-SR04 DERECHO (RC6)
+       ===================================================== */
+
+    if (PIE0bits.IOCIE && PIR0bits.IOCIF)
+    {
+        HCSR04_IOC_ISR();
+    }
+
+    /* =====================================================
+       3. TIMER0 - BASE DE TIEMPO
+       ===================================================== */
+
     if (PIE0bits.TMR0IE && PIR0bits.TMR0IF)
-{
-    Tiempo_ISR();
-}
+    {
+        Tiempo_ISR();
+    }
 }
 
 

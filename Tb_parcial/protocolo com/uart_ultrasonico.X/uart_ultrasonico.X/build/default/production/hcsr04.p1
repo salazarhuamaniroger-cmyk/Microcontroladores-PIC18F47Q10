@@ -1,7 +1,81 @@
 Version 4.0 HI-TECH Software Intermediate Code
-"36645 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 36645: extern volatile unsigned char TMR1CLK __attribute__((address(0xFD1)));
-[v _TMR1CLK `Vuc ~T0 @X0 0 e@4049 ]
+"41 hcsr04.c
+[; ;hcsr04.c: 41: static HCSR04_Estado estado = HCSR04_IDLE;
+[c E13169 0 1 2 .. ]
+[n E13169 . HCSR04_IDLE HCSR04_WAIT_RISE HCSR04_WAIT_FALL  ]
+"38208 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38208:     struct {
+[s S1745 :1 `uc 1 :1 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1745 . INT0EDG INT1EDG INT2EDG . IPEN PEIE_GIEL GIE_GIEH ]
+"38217
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38217:     struct {
+[s S1746 :6 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1746 . . PEIE GIE ]
+"38222
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38222:     struct {
+[s S1747 :6 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1747 . . GIEL GIEH ]
+"38207
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38207: typedef union {
+[u S1744 `S1745 1 `S1746 1 `S1747 1 ]
+[n S1744 . . . . ]
+"38228
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38228: extern volatile INTCONbits_t INTCONbits __attribute__((address(0xFF2)));
+[v _INTCONbits `VS1744 ~T0 @X0 0 e@4082 ]
+"35726
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 35726: extern volatile unsigned char TMR1L __attribute__((address(0xFCC)));
+[v _TMR1L `Vuc ~T0 @X0 0 e@4044 ]
+"35846
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 35846: extern volatile unsigned char TMR1H __attribute__((address(0xFCD)));
+[v _TMR1H `Vuc ~T0 @X0 0 e@4045 ]
+"28434
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28434:     struct {
+[s S1233 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1233 . RC0 RC1 RC2 RC3 RC4 RC5 RC6 RC7 ]
+"28433
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28433: typedef union {
+[u S1232 `S1233 1 ]
+[n S1232 . . ]
+"28445
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28445: extern volatile PORTCbits_t PORTCbits __attribute__((address(0xF8E)));
+[v _PORTCbits `VS1232 ~T0 @X0 0 e@3982 ]
+"28496
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28496:     struct {
+[s S1235 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1235 . RD0 RD1 RD2 RD3 RD4 RD5 RD6 RD7 ]
+"28495
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28495: typedef union {
+[u S1234 `S1235 1 ]
+[n S1234 . . ]
+"28507
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28507: extern volatile PORTDbits_t PORTDbits __attribute__((address(0xF8F)));
+[v _PORTDbits `VS1234 ~T0 @X0 0 e@3983 ]
+"27728
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27728:     struct {
+[s S1207 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1207 . LATE0 LATE1 LATE2 ]
+"27727
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27727: typedef union {
+[u S1206 `S1207 1 ]
+[n S1206 . . ]
+"27734
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27734: extern volatile LATEbits_t LATEbits __attribute__((address(0xF86)));
+[v _LATEbits `VS1206 ~T0 @X0 0 e@3974 ]
+[v F205 `(v ~T0 @X0 1 tf1`ul ]
+"20 C:\Program Files\Microchip\xc8\v3.10\pic\include/builtins.h
+[v __delay `JF205 ~T0 @X0 0 e ]
+[p i __delay ]
+"27666 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27666:     struct {
+[s S1205 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1205 . LATD0 LATD1 LATD2 LATD3 LATD4 LATD5 LATD6 LATD7 ]
+"27665
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27665: typedef union {
+[u S1204 `S1205 1 ]
+[n S1204 . . ]
+"27677
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27677: extern volatile LATDbits_t LATDbits __attribute__((address(0xF85)));
+[v _LATDbits `VS1204 ~T0 @X0 0 e@3973 ]
 "35977
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 35977:     struct {
 [s S1612 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :2 `uc 1 ]
@@ -29,6 +103,9 @@ Version 4.0 HI-TECH Software Intermediate Code
 "36008
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 36008: extern volatile T1CONbits_t T1CONbits __attribute__((address(0xFCE)));
 [v _T1CONbits `VS1611 ~T0 @X0 0 e@4046 ]
+"36645
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 36645: extern volatile unsigned char TMR1CLK __attribute__((address(0xFD1)));
+[v _TMR1CLK `Vuc ~T0 @X0 0 e@4049 ]
 "35719
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 35719: extern volatile unsigned short TMR1 __attribute__((address(0xFCC)));
 [v _TMR1 `Vus ~T0 @X0 0 e@4044 ]
@@ -54,17 +131,6 @@ Version 4.0 HI-TECH Software Intermediate Code
 "21082
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 21082: extern volatile ANSELEbits_t ANSELEbits __attribute__((address(0xF29)));
 [v _ANSELEbits `VS904 ~T0 @X0 0 e@3881 ]
-"27728
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27728:     struct {
-[s S1207 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1207 . LATE0 LATE1 LATE2 ]
-"27727
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27727: typedef union {
-[u S1206 `S1207 1 ]
-[n S1206 . . ]
-"27734
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27734: extern volatile LATEbits_t LATEbits __attribute__((address(0xF86)));
-[v _LATEbits `VS1206 ~T0 @X0 0 e@3974 ]
 "28009
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28009:     struct {
 [s S1217 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
@@ -109,47 +175,53 @@ Version 4.0 HI-TECH Software Intermediate Code
 "20822
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20822: extern volatile ANSELDbits_t ANSELDbits __attribute__((address(0xF21)));
 [v _ANSELDbits `VS888 ~T0 @X0 0 e@3873 ]
-"27666
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27666:     struct {
-[s S1205 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1205 . LATD0 LATD1 LATD2 LATD3 LATD4 LATD5 LATD6 LATD7 ]
-"27665
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27665: typedef union {
-[u S1204 `S1205 1 ]
-[n S1204 . . ]
-"27677
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 27677: extern volatile LATDbits_t LATDbits __attribute__((address(0xF85)));
-[v _LATDbits `VS1204 ~T0 @X0 0 e@3973 ]
-"81 hcsr04.c
-[; ;hcsr04.c: 81: static uint8_t HCSR04_LeerEcho(HCSR04_Canal canal)
-[c E13158 0 1 2 .. ]
-[n E13158 . SENSOR_DERECHO SENSOR_DELANTERO SENSOR_IZQUIERDO  ]
-"28434 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28434:     struct {
-[s S1233 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1233 . RC0 RC1 RC2 RC3 RC4 RC5 RC6 RC7 ]
-"28433
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28433: typedef union {
-[u S1232 `S1233 1 ]
-[n S1232 . . ]
-"28445
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28445: extern volatile PORTCbits_t PORTCbits __attribute__((address(0xF8E)));
-[v _PORTCbits `VS1232 ~T0 @X0 0 e@3982 ]
-"28496
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28496:     struct {
-[s S1235 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S1235 . RD0 RD1 RD2 RD3 RD4 RD5 RD6 RD7 ]
-"28495
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28495: typedef union {
-[u S1234 `S1235 1 ]
-[n S1234 . . ]
-"28507
-[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 28507: extern volatile PORTDbits_t PORTDbits __attribute__((address(0xF8F)));
-[v _PORTDbits `VS1234 ~T0 @X0 0 e@3983 ]
-[v F205 `(v ~T0 @X0 1 tf1`ul ]
-"20 C:\Program Files\Microchip\xc8\v3.10\pic\include/builtins.h
-[v __delay `JF205 ~T0 @X0 0 e ]
-[p i __delay ]
+"20191
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20191:     struct {
+[s S869 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S869 . IOCCP0 IOCCP1 IOCCP2 IOCCP3 IOCCP4 IOCCP5 IOCCP6 IOCCP7 ]
+"20190
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20190: typedef union {
+[u S868 `S869 1 ]
+[n S868 . . ]
+"20202
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20202: extern volatile IOCCPbits_t IOCCPbits __attribute__((address(0xF17)));
+[v _IOCCPbits `VS868 ~T0 @X0 0 e@3863 ]
+"20129
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20129:     struct {
+[s S867 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S867 . IOCCN0 IOCCN1 IOCCN2 IOCCN3 IOCCN4 IOCCN5 IOCCN6 IOCCN7 ]
+"20128
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20128: typedef union {
+[u S866 `S867 1 ]
+[n S866 . . ]
+"20140
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20140: extern volatile IOCCNbits_t IOCCNbits __attribute__((address(0xF16)));
+[v _IOCCNbits `VS866 ~T0 @X0 0 e@3862 ]
+"20067
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20067:     struct {
+[s S865 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S865 . IOCCF0 IOCCF1 IOCCF2 IOCCF3 IOCCF4 IOCCF5 IOCCF6 IOCCF7 ]
+"20066
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20066: typedef union {
+[u S864 `S865 1 ]
+[n S864 . . ]
+"20078
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 20078: extern volatile IOCCFbits_t IOCCFbits __attribute__((address(0xF15)));
+[v _IOCCFbits `VS864 ~T0 @X0 0 e@3861 ]
+"11 ./tiempo.h
+[; ;./tiempo.h: 11: uint32_t Tiempo_Millis(void);
+[v _Tiempo_Millis `(ul ~T0 @X0 0 ef ]
+"15205 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 15205:     struct {
+[s S658 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S658 . INT0IE INT1IE INT2IE . IOCIE TMR0IE ]
+"15204
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 15204: typedef union {
+[u S657 `S658 1 ]
+[n S657 . . ]
+"15214
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 15214: extern volatile PIE0bits_t PIE0bits __attribute__((address(0xEBD)));
+[v _PIE0bits `VS657 ~T0 @X0 0 e@3773 ]
 "38 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38: __asm("CLCIN0PPS equ 0E1Fh");
 [; <" CLCIN0PPS equ 0E1Fh ;# ">
@@ -1854,398 +1926,1130 @@ Version 4.0 HI-TECH Software Intermediate Code
 "38635
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 38635: __asm("TOSU equ 0FFFh");
 [; <" TOSU equ 0FFFh ;# ">
-"23 hcsr04.c
-[; ;hcsr04.c: 23: void HCSR04_Init(void)
+"30 hcsr04.c
+[; ;hcsr04.c: 30: static volatile uint8_t echo_derecho_activo = 0U;
+[v _echo_derecho_activo `Vuc ~T0 @X0 1 s ]
+[i _echo_derecho_activo
+-> -> 0 `ui `uc
+]
+"31
+[; ;hcsr04.c: 31: static volatile uint8_t echo_derecho_subida = 0U;
+[v _echo_derecho_subida `Vuc ~T0 @X0 1 s ]
+[i _echo_derecho_subida
+-> -> 0 `ui `uc
+]
+"32
+[; ;hcsr04.c: 32: static volatile uint8_t echo_derecho_completo = 0U;
+[v _echo_derecho_completo `Vuc ~T0 @X0 1 s ]
+[i _echo_derecho_completo
+-> -> 0 `ui `uc
+]
+"34
+[; ;hcsr04.c: 34: static volatile uint16_t echo_derecho_inicio = 0U;
+[v _echo_derecho_inicio `Vus ~T0 @X0 1 s ]
+[i _echo_derecho_inicio
+-> -> 0 `ui `us
+]
+"35
+[; ;hcsr04.c: 35: static volatile uint16_t echo_derecho_fin = 0U;
+[v _echo_derecho_fin `Vus ~T0 @X0 1 s ]
+[i _echo_derecho_fin
+-> -> 0 `ui `us
+]
+"41
+[; ;hcsr04.c: 41: static HCSR04_Estado estado = HCSR04_IDLE;
+[v _estado `E13169 ~T0 @X0 1 s ]
+[i _estado
+. `E13169 0
+]
+"43
+[; ;hcsr04.c: 43: static uint8_t sensor_actual = 0U;
+[v _sensor_actual `uc ~T0 @X0 1 s ]
+[i _sensor_actual
+-> -> 0 `ui `uc
+]
+"45
+[; ;hcsr04.c: 45: static uint32_t tiempo_disparo_ms = 0UL;
+[v _tiempo_disparo_ms `ul ~T0 @X0 1 s ]
+[i _tiempo_disparo_ms
+-> 0 `ul
+]
+"46
+[; ;hcsr04.c: 46: static uint32_t ultimo_disparo_ms = 0UL;
+[v _ultimo_disparo_ms `ul ~T0 @X0 1 s ]
+[i _ultimo_disparo_ms
+-> 0 `ul
+]
+"48
+[; ;hcsr04.c: 48: static uint16_t distancia_derecha_cm = 0U;
+[v _distancia_derecha_cm `us ~T0 @X0 1 s ]
+[i _distancia_derecha_cm
+-> -> 0 `ui `us
+]
+"49
+[; ;hcsr04.c: 49: static uint16_t distancia_delantera_cm = 0U;
+[v _distancia_delantera_cm `us ~T0 @X0 1 s ]
+[i _distancia_delantera_cm
+-> -> 0 `ui `us
+]
+"50
+[; ;hcsr04.c: 50: static uint16_t distancia_izquierda_cm = 0U;
+[v _distancia_izquierda_cm `us ~T0 @X0 1 s ]
+[i _distancia_izquierda_cm
+-> -> 0 `ui `us
+]
+"52
+[; ;hcsr04.c: 52: static uint8_t distancia_derecha_valida = 0U;
+[v _distancia_derecha_valida `uc ~T0 @X0 1 s ]
+[i _distancia_derecha_valida
+-> -> 0 `ui `uc
+]
+"53
+[; ;hcsr04.c: 53: static uint8_t distancia_delantera_valida = 0U;
+[v _distancia_delantera_valida `uc ~T0 @X0 1 s ]
+[i _distancia_delantera_valida
+-> -> 0 `ui `uc
+]
+"54
+[; ;hcsr04.c: 54: static uint8_t distancia_izquierda_valida = 0U;
+[v _distancia_izquierda_valida `uc ~T0 @X0 1 s ]
+[i _distancia_izquierda_valida
+-> -> 0 `ui `uc
+]
+"60
+[; ;hcsr04.c: 60: static uint8_t HCSR04_EnterCritical(void)
+[v _HCSR04_EnterCritical `(uc ~T0 @X0 1 sf ]
+"61
+[; ;hcsr04.c: 61: {
+{
+[e :U _HCSR04_EnterCritical ]
+[f ]
+"62
+[; ;hcsr04.c: 62:     uint8_t gie_anterior;
+[v _gie_anterior `uc ~T0 @X0 1 a ]
+"64
+[; ;hcsr04.c: 64:     gie_anterior = INTCONbits.GIE;
+[e = _gie_anterior . . _INTCONbits 1 2 ]
+"65
+[; ;hcsr04.c: 65:     INTCONbits.GIE = 0;
+[e = . . _INTCONbits 1 2 -> -> 0 `i `uc ]
+"67
+[; ;hcsr04.c: 67:     return gie_anterior;
+[e ) _gie_anterior ]
+[e $UE 1796  ]
+"68
+[; ;hcsr04.c: 68: }
+[e :UE 1796 ]
+}
+"70
+[; ;hcsr04.c: 70: static void HCSR04_ExitCritical(uint8_t gie_anterior)
+[v _HCSR04_ExitCritical `(v ~T0 @X0 1 sf1`uc ]
+"71
+[; ;hcsr04.c: 71: {
+{
+[e :U _HCSR04_ExitCritical ]
+"70
+[; ;hcsr04.c: 70: static void HCSR04_ExitCritical(uint8_t gie_anterior)
+[v _gie_anterior `uc ~T0 @X0 1 r1 ]
+"71
+[; ;hcsr04.c: 71: {
+[f ]
+"72
+[; ;hcsr04.c: 72:     INTCONbits.GIE = gie_anterior;
+[e = . . _INTCONbits 1 2 _gie_anterior ]
+"73
+[; ;hcsr04.c: 73: }
+[e :UE 1797 ]
+}
+"80
+[; ;hcsr04.c: 80: static uint16_t HCSR04_Timer1_Read(void)
+[v _HCSR04_Timer1_Read `(us ~T0 @X0 1 sf ]
+"81
+[; ;hcsr04.c: 81: {
+{
+[e :U _HCSR04_Timer1_Read ]
+[f ]
+"82
+[; ;hcsr04.c: 82:     uint8_t low;
+[v _low `uc ~T0 @X0 1 a ]
+"83
+[; ;hcsr04.c: 83:     uint8_t high;
+[v _high `uc ~T0 @X0 1 a ]
+"85
+[; ;hcsr04.c: 85:     low = TMR1L;
+[e = _low _TMR1L ]
+"86
+[; ;hcsr04.c: 86:     high = TMR1H;
+[e = _high _TMR1H ]
+"88
+[; ;hcsr04.c: 88:     return ((uint16_t)high << 8) | low;
+[e ) -> | << -> -> _high `us `ui -> 8 `i -> _low `ui `us ]
+[e $UE 1798  ]
+"89
+[; ;hcsr04.c: 89: }
+[e :UE 1798 ]
+}
+"95
+[; ;hcsr04.c: 95: static uint8_t HCSR04_Echo_Read(void)
+[v _HCSR04_Echo_Read `(uc ~T0 @X0 1 sf ]
+"96
+[; ;hcsr04.c: 96: {
+{
+[e :U _HCSR04_Echo_Read ]
+[f ]
+"97
+[; ;hcsr04.c: 97:     switch (sensor_actual)
+[e $U 1801  ]
+"98
+[; ;hcsr04.c: 98:     {
+{
+"99
+[; ;hcsr04.c: 99:         case 0U:
+[e :U 1802 ]
+"100
+[; ;hcsr04.c: 100:             return PORTCbits.RC6;
+[e ) . . _PORTCbits 0 6 ]
+[e $UE 1799  ]
+"102
+[; ;hcsr04.c: 102:         case 1U:
+[e :U 1803 ]
+"103
+[; ;hcsr04.c: 103:             return PORTDbits.RD5;
+[e ) . . _PORTDbits 0 5 ]
+[e $UE 1799  ]
+"105
+[; ;hcsr04.c: 105:         case 2U:
+[e :U 1804 ]
+"106
+[; ;hcsr04.c: 106:             return PORTDbits.RD3;
+[e ) . . _PORTDbits 0 3 ]
+[e $UE 1799  ]
+"108
+[; ;hcsr04.c: 108:         default:
+[e :U 1805 ]
+"109
+[; ;hcsr04.c: 109:             return 0U;
+[e ) -> -> 0 `ui `uc ]
+[e $UE 1799  ]
+"110
+[; ;hcsr04.c: 110:     }
+}
+[e $U 1800  ]
+[e :U 1801 ]
+[e [\ _sensor_actual , $ -> -> 0 `ui `i 1802
+ , $ -> -> 1 `ui `i 1803
+ , $ -> -> 2 `ui `i 1804
+ 1805 ]
+[e :U 1800 ]
+"111
+[; ;hcsr04.c: 111: }
+[e :UE 1799 ]
+}
+"117
+[; ;hcsr04.c: 117: static void HCSR04_Disparar(void)
+[v _HCSR04_Disparar `(v ~T0 @X0 1 sf ]
+"118
+[; ;hcsr04.c: 118: {
+{
+[e :U _HCSR04_Disparar ]
+[f ]
+"119
+[; ;hcsr04.c: 119:     switch (sensor_actual)
+[e $U 1808  ]
+"120
+[; ;hcsr04.c: 120:     {
+{
+"121
+[; ;hcsr04.c: 121:         case 0U:
+[e :U 1809 ]
+"123
+[; ;hcsr04.c: 123:             LATEbits.LATE1 = 0;
+[e = . . _LATEbits 0 1 -> -> 0 `i `uc ]
+"124
+[; ;hcsr04.c: 124:             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
+[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
+"126
+[; ;hcsr04.c: 126:             LATEbits.LATE1 = 1;
+[e = . . _LATEbits 0 1 -> -> 1 `i `uc ]
+"127
+[; ;hcsr04.c: 127:             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
+"129
+[; ;hcsr04.c: 129:             LATEbits.LATE1 = 0;
+[e = . . _LATEbits 0 1 -> -> 0 `i `uc ]
+"131
+[; ;hcsr04.c: 131:             break;
+[e $U 1807  ]
+"133
+[; ;hcsr04.c: 133:         case 1U:
+[e :U 1810 ]
+"135
+[; ;hcsr04.c: 135:             LATDbits.LATD4 = 0;
+[e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
+"136
+[; ;hcsr04.c: 136:             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
+[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
+"138
+[; ;hcsr04.c: 138:             LATDbits.LATD4 = 1;
+[e = . . _LATDbits 0 4 -> -> 1 `i `uc ]
+"139
+[; ;hcsr04.c: 139:             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
+"141
+[; ;hcsr04.c: 141:             LATDbits.LATD4 = 0;
+[e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
+"143
+[; ;hcsr04.c: 143:             break;
+[e $U 1807  ]
+"145
+[; ;hcsr04.c: 145:         case 2U:
+[e :U 1811 ]
+"147
+[; ;hcsr04.c: 147:             LATDbits.LATD6 = 0;
+[e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
+"148
+[; ;hcsr04.c: 148:             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
+[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
+"150
+[; ;hcsr04.c: 150:             LATDbits.LATD6 = 1;
+[e = . . _LATDbits 0 6 -> -> 1 `i `uc ]
+"151
+[; ;hcsr04.c: 151:             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
+[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
+"153
+[; ;hcsr04.c: 153:             LATDbits.LATD6 = 0;
+[e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
+"155
+[; ;hcsr04.c: 155:             break;
+[e $U 1807  ]
+"157
+[; ;hcsr04.c: 157:         default:
+[e :U 1812 ]
+"158
+[; ;hcsr04.c: 158:             break;
+[e $U 1807  ]
+"159
+[; ;hcsr04.c: 159:     }
+}
+[e $U 1807  ]
+[e :U 1808 ]
+[e [\ _sensor_actual , $ -> -> 0 `ui `i 1809
+ , $ -> -> 1 `ui `i 1810
+ , $ -> -> 2 `ui `i 1811
+ 1812 ]
+[e :U 1807 ]
+"160
+[; ;hcsr04.c: 160: }
+[e :UE 1806 ]
+}
+"166
+[; ;hcsr04.c: 166: static void HCSR04_GuardarResultado(uint16_t duracion_us)
+[v _HCSR04_GuardarResultado `(v ~T0 @X0 1 sf1`us ]
+"167
+[; ;hcsr04.c: 167: {
+{
+[e :U _HCSR04_GuardarResultado ]
+"166
+[; ;hcsr04.c: 166: static void HCSR04_GuardarResultado(uint16_t duracion_us)
+[v _duracion_us `us ~T0 @X0 1 r1 ]
+"167
+[; ;hcsr04.c: 167: {
+[f ]
+"168
+[; ;hcsr04.c: 168:     uint16_t distancia_cm;
+[v _distancia_cm `us ~T0 @X0 1 a ]
+"170
+[; ;hcsr04.c: 170:     distancia_cm = duracion_us / 58U;
+[e = _distancia_cm -> / -> _duracion_us `ui -> 58 `ui `us ]
+"172
+[; ;hcsr04.c: 172:     switch (sensor_actual)
+[e $U 1815  ]
+"173
+[; ;hcsr04.c: 173:     {
+{
+"174
+[; ;hcsr04.c: 174:         case 0U:
+[e :U 1816 ]
+"175
+[; ;hcsr04.c: 175:             distancia_derecha_cm = distancia_cm;
+[e = _distancia_derecha_cm _distancia_cm ]
+"176
+[; ;hcsr04.c: 176:             distancia_derecha_valida = 1U;
+[e = _distancia_derecha_valida -> -> 1 `ui `uc ]
+"177
+[; ;hcsr04.c: 177:             break;
+[e $U 1814  ]
+"179
+[; ;hcsr04.c: 179:         case 1U:
+[e :U 1817 ]
+"180
+[; ;hcsr04.c: 180:             distancia_delantera_cm = distancia_cm;
+[e = _distancia_delantera_cm _distancia_cm ]
+"181
+[; ;hcsr04.c: 181:             distancia_delantera_valida = 1U;
+[e = _distancia_delantera_valida -> -> 1 `ui `uc ]
+"182
+[; ;hcsr04.c: 182:             break;
+[e $U 1814  ]
+"184
+[; ;hcsr04.c: 184:         case 2U:
+[e :U 1818 ]
+"185
+[; ;hcsr04.c: 185:             distancia_izquierda_cm = distancia_cm;
+[e = _distancia_izquierda_cm _distancia_cm ]
+"186
+[; ;hcsr04.c: 186:             distancia_izquierda_valida = 1U;
+[e = _distancia_izquierda_valida -> -> 1 `ui `uc ]
+"187
+[; ;hcsr04.c: 187:             break;
+[e $U 1814  ]
+"189
+[; ;hcsr04.c: 189:         default:
+[e :U 1819 ]
+"190
+[; ;hcsr04.c: 190:             break;
+[e $U 1814  ]
+"191
+[; ;hcsr04.c: 191:     }
+}
+[e $U 1814  ]
+[e :U 1815 ]
+[e [\ _sensor_actual , $ -> -> 0 `ui `i 1816
+ , $ -> -> 1 `ui `i 1817
+ , $ -> -> 2 `ui `i 1818
+ 1819 ]
+[e :U 1814 ]
+"192
+[; ;hcsr04.c: 192: }
+[e :UE 1813 ]
+}
+"198
+[; ;hcsr04.c: 198: static void HCSR04_InvalidarResultado(void)
+[v _HCSR04_InvalidarResultado `(v ~T0 @X0 1 sf ]
+"199
+[; ;hcsr04.c: 199: {
+{
+[e :U _HCSR04_InvalidarResultado ]
+[f ]
+"200
+[; ;hcsr04.c: 200:     switch (sensor_actual)
+[e $U 1822  ]
+"201
+[; ;hcsr04.c: 201:     {
+{
+"202
+[; ;hcsr04.c: 202:         case 0U:
+[e :U 1823 ]
+"203
+[; ;hcsr04.c: 203:             distancia_derecha_cm = 0U;
+[e = _distancia_derecha_cm -> -> 0 `ui `us ]
+"204
+[; ;hcsr04.c: 204:             distancia_derecha_valida = 0U;
+[e = _distancia_derecha_valida -> -> 0 `ui `uc ]
+"205
+[; ;hcsr04.c: 205:             break;
+[e $U 1821  ]
+"207
+[; ;hcsr04.c: 207:         case 1U:
+[e :U 1824 ]
+"208
+[; ;hcsr04.c: 208:             distancia_delantera_cm = 0U;
+[e = _distancia_delantera_cm -> -> 0 `ui `us ]
+"209
+[; ;hcsr04.c: 209:             distancia_delantera_valida = 0U;
+[e = _distancia_delantera_valida -> -> 0 `ui `uc ]
+"210
+[; ;hcsr04.c: 210:             break;
+[e $U 1821  ]
+"212
+[; ;hcsr04.c: 212:         case 2U:
+[e :U 1825 ]
+"213
+[; ;hcsr04.c: 213:             distancia_izquierda_cm = 0U;
+[e = _distancia_izquierda_cm -> -> 0 `ui `us ]
+"214
+[; ;hcsr04.c: 214:             distancia_izquierda_valida = 0U;
+[e = _distancia_izquierda_valida -> -> 0 `ui `uc ]
+"215
+[; ;hcsr04.c: 215:             break;
+[e $U 1821  ]
+"217
+[; ;hcsr04.c: 217:         default:
+[e :U 1826 ]
+"218
+[; ;hcsr04.c: 218:             break;
+[e $U 1821  ]
+"219
+[; ;hcsr04.c: 219:     }
+}
+[e $U 1821  ]
+[e :U 1822 ]
+[e [\ _sensor_actual , $ -> -> 0 `ui `i 1823
+ , $ -> -> 1 `ui `i 1824
+ , $ -> -> 2 `ui `i 1825
+ 1826 ]
+[e :U 1821 ]
+"220
+[; ;hcsr04.c: 220: }
+[e :UE 1820 ]
+}
+"226
+[; ;hcsr04.c: 226: static void HCSR04_SiguienteSensor(void)
+[v _HCSR04_SiguienteSensor `(v ~T0 @X0 1 sf ]
+"227
+[; ;hcsr04.c: 227: {
+{
+[e :U _HCSR04_SiguienteSensor ]
+[f ]
+"228
+[; ;hcsr04.c: 228:     sensor_actual++;
+[e ++ _sensor_actual -> -> 1 `i `uc ]
+"230
+[; ;hcsr04.c: 230:     if (sensor_actual > 2U)
+[e $ ! > -> _sensor_actual `ui -> 2 `ui 1828  ]
+"231
+[; ;hcsr04.c: 231:     {
+{
+"232
+[; ;hcsr04.c: 232:         sensor_actual = 0U;
+[e = _sensor_actual -> -> 0 `ui `uc ]
+"233
+[; ;hcsr04.c: 233:     }
+}
+[e :U 1828 ]
+"234
+[; ;hcsr04.c: 234: }
+[e :UE 1827 ]
+}
+"240
+[; ;hcsr04.c: 240: void HCSR04_Init(void)
 [v _HCSR04_Init `(v ~T0 @X0 1 ef ]
-"24
-[; ;hcsr04.c: 24: {
+"241
+[; ;hcsr04.c: 241: {
 {
 [e :U _HCSR04_Init ]
 [f ]
-"29
-[; ;hcsr04.c: 29:     TMR1CLK = 0x01;
+"242
+[; ;hcsr04.c: 242:     uint8_t gie_anterior;
+[v _gie_anterior `uc ~T0 @X0 1 a ]
+"244
+[; ;hcsr04.c: 244:     gie_anterior = HCSR04_EnterCritical();
+[e = _gie_anterior ( _HCSR04_EnterCritical ..  ]
+"247
+[; ;hcsr04.c: 247:     T1CONbits.ON = 0;
+[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
+"249
+[; ;hcsr04.c: 249:     TMR1CLK = 0x01;
 [e = _TMR1CLK -> -> 1 `i `uc ]
-"31
-[; ;hcsr04.c: 31:     T1CONbits.CKPS = 0b00;
+"250
+[; ;hcsr04.c: 250:     T1CONbits.CKPS = 0b00;
 [e = . . _T1CONbits 0 4 -> -> 0 `i `uc ]
-"32
-[; ;hcsr04.c: 32:     T1CONbits.RD16 = 1;
+"251
+[; ;hcsr04.c: 251:     T1CONbits.RD16 = 1;
 [e = . . _T1CONbits 0 1 -> -> 1 `i `uc ]
-"33
-[; ;hcsr04.c: 33:     T1CONbits.ON = 0;
-[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
-"35
-[; ;hcsr04.c: 35:     TMR1 = 0;
+"253
+[; ;hcsr04.c: 253:     TMR1 = 0;
 [e = _TMR1 -> -> 0 `i `us ]
-"43
-[; ;hcsr04.c: 43:     TRISEbits.TRISE1 = 0;
+"256
+[; ;hcsr04.c: 256:     TRISEbits.TRISE1 = 0;
 [e = . . _TRISEbits 0 1 -> -> 0 `i `uc ]
-"44
-[; ;hcsr04.c: 44:     ANSELEbits.ANSELE1 = 0;
+"257
+[; ;hcsr04.c: 257:     ANSELEbits.ANSELE1 = 0;
 [e = . . _ANSELEbits 0 1 -> -> 0 `i `uc ]
-"45
-[; ;hcsr04.c: 45:     LATEbits.LATE1 = 0;
+"258
+[; ;hcsr04.c: 258:     LATEbits.LATE1 = 0;
 [e = . . _LATEbits 0 1 -> -> 0 `i `uc ]
-"47
-[; ;hcsr04.c: 47:     TRISCbits.TRISC6 = 1;
+"260
+[; ;hcsr04.c: 260:     TRISCbits.TRISC6 = 1;
 [e = . . _TRISCbits 0 6 -> -> 1 `i `uc ]
-"48
-[; ;hcsr04.c: 48:     ANSELCbits.ANSELC6 = 0;
+"261
+[; ;hcsr04.c: 261:     ANSELCbits.ANSELC6 = 0;
 [e = . . _ANSELCbits 0 6 -> -> 0 `i `uc ]
-"56
-[; ;hcsr04.c: 56:     TRISDbits.TRISD4 = 0;
+"264
+[; ;hcsr04.c: 264:     TRISDbits.TRISD4 = 0;
 [e = . . _TRISDbits 0 4 -> -> 0 `i `uc ]
-"57
-[; ;hcsr04.c: 57:     ANSELDbits.ANSELD4 = 0;
+"265
+[; ;hcsr04.c: 265:     ANSELDbits.ANSELD4 = 0;
 [e = . . _ANSELDbits 0 4 -> -> 0 `i `uc ]
-"58
-[; ;hcsr04.c: 58:     LATDbits.LATD4 = 0;
+"266
+[; ;hcsr04.c: 266:     LATDbits.LATD4 = 0;
 [e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
-"60
-[; ;hcsr04.c: 60:     TRISDbits.TRISD5 = 1;
+"268
+[; ;hcsr04.c: 268:     TRISDbits.TRISD5 = 1;
 [e = . . _TRISDbits 0 5 -> -> 1 `i `uc ]
-"61
-[; ;hcsr04.c: 61:     ANSELDbits.ANSELD5 = 0;
+"269
+[; ;hcsr04.c: 269:     ANSELDbits.ANSELD5 = 0;
 [e = . . _ANSELDbits 0 5 -> -> 0 `i `uc ]
-"69
-[; ;hcsr04.c: 69:     TRISDbits.TRISD6 = 0;
+"272
+[; ;hcsr04.c: 272:     TRISDbits.TRISD6 = 0;
 [e = . . _TRISDbits 0 6 -> -> 0 `i `uc ]
-"70
-[; ;hcsr04.c: 70:     ANSELDbits.ANSELD6 = 0;
+"273
+[; ;hcsr04.c: 273:     ANSELDbits.ANSELD6 = 0;
 [e = . . _ANSELDbits 0 6 -> -> 0 `i `uc ]
-"71
-[; ;hcsr04.c: 71:     LATDbits.LATD6 = 0;
+"274
+[; ;hcsr04.c: 274:     LATDbits.LATD6 = 0;
 [e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
-"73
-[; ;hcsr04.c: 73:     TRISDbits.TRISD3 = 1;
+"276
+[; ;hcsr04.c: 276:     TRISDbits.TRISD3 = 1;
 [e = . . _TRISDbits 0 3 -> -> 1 `i `uc ]
-"74
-[; ;hcsr04.c: 74:     ANSELDbits.ANSELD3 = 0;
+"277
+[; ;hcsr04.c: 277:     ANSELDbits.ANSELD3 = 0;
 [e = . . _ANSELDbits 0 3 -> -> 0 `i `uc ]
-"75
-[; ;hcsr04.c: 75: }
-[e :UE 1796 ]
+"280
+[; ;hcsr04.c: 280:     IOCCPbits.IOCCP6 = 1;
+[e = . . _IOCCPbits 0 6 -> -> 1 `i `uc ]
+"281
+[; ;hcsr04.c: 281:     IOCCNbits.IOCCN6 = 1;
+[e = . . _IOCCNbits 0 6 -> -> 1 `i `uc ]
+"282
+[; ;hcsr04.c: 282:     IOCCFbits.IOCCF6 = 0;
+[e = . . _IOCCFbits 0 6 -> -> 0 `i `uc ]
+"284
+[; ;hcsr04.c: 284:     echo_derecho_activo = 0U;
+[e = _echo_derecho_activo -> -> 0 `ui `uc ]
+"285
+[; ;hcsr04.c: 285:     echo_derecho_subida = 0U;
+[e = _echo_derecho_subida -> -> 0 `ui `uc ]
+"286
+[; ;hcsr04.c: 286:     echo_derecho_completo = 0U;
+[e = _echo_derecho_completo -> -> 0 `ui `uc ]
+"288
+[; ;hcsr04.c: 288:     echo_derecho_inicio = 0U;
+[e = _echo_derecho_inicio -> -> 0 `ui `us ]
+"289
+[; ;hcsr04.c: 289:     echo_derecho_fin = 0U;
+[e = _echo_derecho_fin -> -> 0 `ui `us ]
+"291
+[; ;hcsr04.c: 291:     distancia_derecha_cm = 0U;
+[e = _distancia_derecha_cm -> -> 0 `ui `us ]
+"292
+[; ;hcsr04.c: 292:     distancia_delantera_cm = 0U;
+[e = _distancia_delantera_cm -> -> 0 `ui `us ]
+"293
+[; ;hcsr04.c: 293:     distancia_izquierda_cm = 0U;
+[e = _distancia_izquierda_cm -> -> 0 `ui `us ]
+"295
+[; ;hcsr04.c: 295:     distancia_derecha_valida = 0U;
+[e = _distancia_derecha_valida -> -> 0 `ui `uc ]
+"296
+[; ;hcsr04.c: 296:     distancia_delantera_valida = 0U;
+[e = _distancia_delantera_valida -> -> 0 `ui `uc ]
+"297
+[; ;hcsr04.c: 297:     distancia_izquierda_valida = 0U;
+[e = _distancia_izquierda_valida -> -> 0 `ui `uc ]
+"299
+[; ;hcsr04.c: 299:     estado = HCSR04_IDLE;
+[e = _estado . `E13169 0 ]
+"300
+[; ;hcsr04.c: 300:     sensor_actual = 0U;
+[e = _sensor_actual -> -> 0 `ui `uc ]
+"302
+[; ;hcsr04.c: 302:     tiempo_disparo_ms = 0UL;
+[e = _tiempo_disparo_ms -> 0 `ul ]
+"303
+[; ;hcsr04.c: 303:     ultimo_disparo_ms = Tiempo_Millis() - 70UL;
+[e = _ultimo_disparo_ms - ( _Tiempo_Millis ..  -> 70 `ul ]
+"305
+[; ;hcsr04.c: 305:     PIE0bits.IOCIE = 1;
+[e = . . _PIE0bits 0 4 -> -> 1 `i `uc ]
+"307
+[; ;hcsr04.c: 307:     HCSR04_ExitCritical(gie_anterior);
+[e ( _HCSR04_ExitCritical (1 _gie_anterior ]
+"308
+[; ;hcsr04.c: 308: }
+[e :UE 1829 ]
 }
-"81
-[; ;hcsr04.c: 81: static uint8_t HCSR04_LeerEcho(HCSR04_Canal canal)
-[v _HCSR04_LeerEcho `(uc ~T0 @X0 1 sf1`E13158 ]
-"82
-[; ;hcsr04.c: 82: {
+"315
+[; ;hcsr04.c: 315: void HCSR04_IOC_ISR(void)
+[v _HCSR04_IOC_ISR `(v ~T0 @X0 1 ef ]
+"316
+[; ;hcsr04.c: 316: {
 {
-[e :U _HCSR04_LeerEcho ]
-"81
-[; ;hcsr04.c: 81: static uint8_t HCSR04_LeerEcho(HCSR04_Canal canal)
-[v _canal `E13158 ~T0 @X0 1 r1 ]
-"82
-[; ;hcsr04.c: 82: {
+[e :U _HCSR04_IOC_ISR ]
 [f ]
-"83
-[; ;hcsr04.c: 83:     switch (canal)
-[e $U 1799  ]
-"84
-[; ;hcsr04.c: 84:     {
+"317
+[; ;hcsr04.c: 317:     if (IOCCFbits.IOCCF6)
+[e $ ! != -> . . _IOCCFbits 0 6 `i -> 0 `i 1831  ]
+"318
+[; ;hcsr04.c: 318:     {
 {
-"85
-[; ;hcsr04.c: 85:         case SENSOR_DERECHO:
-[e :U 1800 ]
-"86
-[; ;hcsr04.c: 86:             return PORTCbits.RC6;
-[e ) . . _PORTCbits 0 6 ]
-[e $UE 1797  ]
-"88
-[; ;hcsr04.c: 88:         case SENSOR_DELANTERO:
-[e :U 1801 ]
-"89
-[; ;hcsr04.c: 89:             return PORTDbits.RD5;
-[e ) . . _PORTDbits 0 5 ]
-[e $UE 1797  ]
-"91
-[; ;hcsr04.c: 91:         case SENSOR_IZQUIERDO:
-[e :U 1802 ]
-"92
-[; ;hcsr04.c: 92:             return PORTDbits.RD3;
-[e ) . . _PORTDbits 0 3 ]
-[e $UE 1797  ]
-"94
-[; ;hcsr04.c: 94:         default:
-[e :U 1803 ]
-"95
-[; ;hcsr04.c: 95:             return 0U;
-[e ) -> -> 0 `ui `uc ]
-[e $UE 1797  ]
-"96
-[; ;hcsr04.c: 96:     }
-}
-[e $U 1798  ]
-[e :U 1799 ]
-[e [\ -> _canal `ui , $ -> . `E13158 0 `ui 1800
- , $ -> . `E13158 1 `ui 1801
- , $ -> . `E13158 2 `ui 1802
- 1803 ]
-[e :U 1798 ]
-"97
-[; ;hcsr04.c: 97: }
-[e :UE 1797 ]
-}
-"103
-[; ;hcsr04.c: 103: static void HCSR04_Disparar(HCSR04_Canal canal)
-[v _HCSR04_Disparar `(v ~T0 @X0 1 sf1`E13158 ]
-"104
-[; ;hcsr04.c: 104: {
+"319
+[; ;hcsr04.c: 319:         if (echo_derecho_activo &&
+[e $ ! && != -> _echo_derecho_activo `i -> 0 `i == -> _sensor_actual `ui -> 0 `ui 1832  ]
+"321
+[; ;hcsr04.c: 321:         {
 {
-[e :U _HCSR04_Disparar ]
-"103
-[; ;hcsr04.c: 103: static void HCSR04_Disparar(HCSR04_Canal canal)
-[v _canal `E13158 ~T0 @X0 1 r1 ]
-"104
-[; ;hcsr04.c: 104: {
+"322
+[; ;hcsr04.c: 322:             if (PORTCbits.RC6)
+[e $ ! != -> . . _PORTCbits 0 6 `i -> 0 `i 1833  ]
+"323
+[; ;hcsr04.c: 323:             {
+{
+"324
+[; ;hcsr04.c: 324:                 if (!echo_derecho_subida)
+[e $ ! ! != -> _echo_derecho_subida `i -> 0 `i 1834  ]
+"325
+[; ;hcsr04.c: 325:                 {
+{
+"326
+[; ;hcsr04.c: 326:                     echo_derecho_inicio = HCSR04_Timer1_Read();
+[e = _echo_derecho_inicio ( _HCSR04_Timer1_Read ..  ]
+"327
+[; ;hcsr04.c: 327:                     echo_derecho_subida = 1U;
+[e = _echo_derecho_subida -> -> 1 `ui `uc ]
+"328
+[; ;hcsr04.c: 328:                 }
+}
+[e :U 1834 ]
+"329
+[; ;hcsr04.c: 329:             }
+}
+[e $U 1835  ]
+"330
+[; ;hcsr04.c: 330:             else
+[e :U 1833 ]
+"331
+[; ;hcsr04.c: 331:             {
+{
+"332
+[; ;hcsr04.c: 332:                 if (echo_derecho_subida)
+[e $ ! != -> _echo_derecho_subida `i -> 0 `i 1836  ]
+"333
+[; ;hcsr04.c: 333:                 {
+{
+"334
+[; ;hcsr04.c: 334:                     echo_derecho_fin = HCSR04_Timer1_Read();
+[e = _echo_derecho_fin ( _HCSR04_Timer1_Read ..  ]
+"336
+[; ;hcsr04.c: 336:                     T1CONbits.ON = 0;
+[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
+"338
+[; ;hcsr04.c: 338:                     echo_derecho_activo = 0U;
+[e = _echo_derecho_activo -> -> 0 `ui `uc ]
+"339
+[; ;hcsr04.c: 339:                     echo_derecho_completo = 1U;
+[e = _echo_derecho_completo -> -> 1 `ui `uc ]
+"340
+[; ;hcsr04.c: 340:                 }
+}
+[e :U 1836 ]
+"341
+[; ;hcsr04.c: 341:             }
+}
+[e :U 1835 ]
+"342
+[; ;hcsr04.c: 342:         }
+}
+[e :U 1832 ]
+"344
+[; ;hcsr04.c: 344:         IOCCFbits.IOCCF6 = 0;
+[e = . . _IOCCFbits 0 6 -> -> 0 `i `uc ]
+"345
+[; ;hcsr04.c: 345:     }
+}
+[e :U 1831 ]
+"346
+[; ;hcsr04.c: 346: }
+[e :UE 1830 ]
+}
+"353
+[; ;hcsr04.c: 353: void HCSR04_Task(void)
+[v _HCSR04_Task `(v ~T0 @X0 1 ef ]
+"354
+[; ;hcsr04.c: 354: {
+{
+[e :U _HCSR04_Task ]
 [f ]
-"105
-[; ;hcsr04.c: 105:     switch (canal)
-[e $U 1806  ]
-"106
-[; ;hcsr04.c: 106:     {
-{
-"107
-[; ;hcsr04.c: 107:         case SENSOR_DERECHO:
-[e :U 1807 ]
-"109
-[; ;hcsr04.c: 109:             LATEbits.LATE1 = 0;
-[e = . . _LATEbits 0 1 -> -> 0 `i `uc ]
-"110
-[; ;hcsr04.c: 110:             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
-[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
-"112
-[; ;hcsr04.c: 112:             LATEbits.LATE1 = 1;
-[e = . . _LATEbits 0 1 -> -> 1 `i `uc ]
-"113
-[; ;hcsr04.c: 113:             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
-[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
-"115
-[; ;hcsr04.c: 115:             LATEbits.LATE1 = 0;
-[e = . . _LATEbits 0 1 -> -> 0 `i `uc ]
-"116
-[; ;hcsr04.c: 116:             break;
-[e $U 1805  ]
-"118
-[; ;hcsr04.c: 118:         case SENSOR_DELANTERO:
-[e :U 1808 ]
-"120
-[; ;hcsr04.c: 120:             LATDbits.LATD4 = 0;
-[e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
-"121
-[; ;hcsr04.c: 121:             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
-[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
-"123
-[; ;hcsr04.c: 123:             LATDbits.LATD4 = 1;
-[e = . . _LATDbits 0 4 -> -> 1 `i `uc ]
-"124
-[; ;hcsr04.c: 124:             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
-[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
-"126
-[; ;hcsr04.c: 126:             LATDbits.LATD4 = 0;
-[e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
-"127
-[; ;hcsr04.c: 127:             break;
-[e $U 1805  ]
-"129
-[; ;hcsr04.c: 129:         case SENSOR_IZQUIERDO:
-[e :U 1809 ]
-"131
-[; ;hcsr04.c: 131:             LATDbits.LATD6 = 0;
-[e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
-"132
-[; ;hcsr04.c: 132:             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
-[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
-"134
-[; ;hcsr04.c: 134:             LATDbits.LATD6 = 1;
-[e = . . _LATDbits 0 6 -> -> 1 `i `uc ]
-"135
-[; ;hcsr04.c: 135:             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
-[e ( __delay (1 -> * -> -> 10 `i `d / -> -> 4000000 `ul `d .4000000.0 `ul ]
-"137
-[; ;hcsr04.c: 137:             LATDbits.LATD6 = 0;
-[e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
-"138
-[; ;hcsr04.c: 138:             break;
-[e $U 1805  ]
-"140
-[; ;hcsr04.c: 140:         default:
-[e :U 1810 ]
-"141
-[; ;hcsr04.c: 141:             break;
-[e $U 1805  ]
-"142
-[; ;hcsr04.c: 142:     }
-}
-[e $U 1805  ]
-[e :U 1806 ]
-[e [\ -> _canal `ui , $ -> . `E13158 0 `ui 1807
- , $ -> . `E13158 1 `ui 1808
- , $ -> . `E13158 2 `ui 1809
- 1810 ]
-[e :U 1805 ]
-"143
-[; ;hcsr04.c: 143: }
-[e :UE 1804 ]
-}
-"149
-[; ;hcsr04.c: 149: static uint16_t HCSR04_MedirDistancia(HCSR04_Canal canal)
-[v _HCSR04_MedirDistancia `(us ~T0 @X0 1 sf1`E13158 ]
-"150
-[; ;hcsr04.c: 150: {
-{
-[e :U _HCSR04_MedirDistancia ]
-"149
-[; ;hcsr04.c: 149: static uint16_t HCSR04_MedirDistancia(HCSR04_Canal canal)
-[v _canal `E13158 ~T0 @X0 1 r1 ]
-"150
-[; ;hcsr04.c: 150: {
-[f ]
-"151
-[; ;hcsr04.c: 151:     uint16_t duracion_us;
+"355
+[; ;hcsr04.c: 355:     uint32_t ahora_ms;
+[v _ahora_ms `ul ~T0 @X0 1 a ]
+"357
+[; ;hcsr04.c: 357:     uint16_t inicio;
+[v _inicio `us ~T0 @X0 1 a ]
+"358
+[; ;hcsr04.c: 358:     uint16_t fin;
+[v _fin `us ~T0 @X0 1 a ]
+"359
+[; ;hcsr04.c: 359:     uint16_t duracion_us;
 [v _duracion_us `us ~T0 @X0 1 a ]
-"153
-[; ;hcsr04.c: 153:     HCSR04_Disparar(canal);
-[e ( _HCSR04_Disparar (1 _canal ]
-"157
-[; ;hcsr04.c: 157:     TMR1 = 0;
+"361
+[; ;hcsr04.c: 361:     uint8_t gie_anterior;
+[v _gie_anterior `uc ~T0 @X0 1 a ]
+"362
+[; ;hcsr04.c: 362:     uint8_t medicion_terminada = 0U;
+[v _medicion_terminada `uc ~T0 @X0 1 a ]
+[e = _medicion_terminada -> -> 0 `ui `uc ]
+"363
+[; ;hcsr04.c: 363:     uint8_t timeout = 0U;
+[v _timeout `uc ~T0 @X0 1 a ]
+[e = _timeout -> -> 0 `ui `uc ]
+"365
+[; ;hcsr04.c: 365:     ahora_ms = Tiempo_Millis();
+[e = _ahora_ms ( _Tiempo_Millis ..  ]
+"371
+[; ;hcsr04.c: 371:     gie_anterior = HCSR04_EnterCritical();
+[e = _gie_anterior ( _HCSR04_EnterCritical ..  ]
+"373
+[; ;hcsr04.c: 373:     if (echo_derecho_completo)
+[e $ ! != -> _echo_derecho_completo `i -> 0 `i 1838  ]
+"374
+[; ;hcsr04.c: 374:     {
+{
+"375
+[; ;hcsr04.c: 375:         inicio = echo_derecho_inicio;
+[e = _inicio _echo_derecho_inicio ]
+"376
+[; ;hcsr04.c: 376:         fin = echo_derecho_fin;
+[e = _fin _echo_derecho_fin ]
+"378
+[; ;hcsr04.c: 378:         echo_derecho_completo = 0U;
+[e = _echo_derecho_completo -> -> 0 `ui `uc ]
+"380
+[; ;hcsr04.c: 380:         estado = HCSR04_IDLE;
+[e = _estado . `E13169 0 ]
+"381
+[; ;hcsr04.c: 381:         medicion_terminada = 1U;
+[e = _medicion_terminada -> -> 1 `ui `uc ]
+"382
+[; ;hcsr04.c: 382:     }
+}
+[e :U 1838 ]
+"384
+[; ;hcsr04.c: 384:     HCSR04_ExitCritical(gie_anterior);
+[e ( _HCSR04_ExitCritical (1 _gie_anterior ]
+"386
+[; ;hcsr04.c: 386:     if (medicion_terminada)
+[e $ ! != -> _medicion_terminada `i -> 0 `i 1839  ]
+"387
+[; ;hcsr04.c: 387:     {
+{
+"388
+[; ;hcsr04.c: 388:         duracion_us = (uint16_t)(fin - inicio);
+[e = _duracion_us -> - -> _fin `ui -> _inicio `ui `us ]
+"390
+[; ;hcsr04.c: 390:         HCSR04_GuardarResultado(duracion_us);
+[e ( _HCSR04_GuardarResultado (1 _duracion_us ]
+"391
+[; ;hcsr04.c: 391:         HCSR04_SiguienteSensor();
+[e ( _HCSR04_SiguienteSensor ..  ]
+"392
+[; ;hcsr04.c: 392:     }
+}
+[e :U 1839 ]
+"398
+[; ;hcsr04.c: 398:     if ((estado == HCSR04_WAIT_RISE) ||
+[e $ ! || == -> _estado `ui -> . `E13169 1 `ui == -> _estado `ui -> . `E13169 2 `ui 1840  ]
+"400
+[; ;hcsr04.c: 400:     {
+{
+"401
+[; ;hcsr04.c: 401:         if (sensor_actual != 0U)
+[e $ ! != -> _sensor_actual `ui -> 0 `ui 1841  ]
+"402
+[; ;hcsr04.c: 402:         {
+{
+"403
+[; ;hcsr04.c: 403:             uint8_t echo_actual;
+[v _echo_actual `uc ~T0 @X0 1 a ]
+"405
+[; ;hcsr04.c: 405:             echo_actual = HCSR04_Echo_Read();
+[e = _echo_actual ( _HCSR04_Echo_Read ..  ]
+"407
+[; ;hcsr04.c: 407:             if ((estado == HCSR04_WAIT_RISE) && echo_actual)
+[e $ ! && == -> _estado `ui -> . `E13169 1 `ui != -> _echo_actual `i -> 0 `i 1842  ]
+"408
+[; ;hcsr04.c: 408:             {
+{
+"409
+[; ;hcsr04.c: 409:                 inicio = HCSR04_Timer1_Read();
+[e = _inicio ( _HCSR04_Timer1_Read ..  ]
+"411
+[; ;hcsr04.c: 411:                 estado = HCSR04_WAIT_FALL;
+[e = _estado . `E13169 2 ]
+"412
+[; ;hcsr04.c: 412:             }
+}
+[e $U 1843  ]
+"413
+[; ;hcsr04.c: 413:             else if ((estado == HCSR04_WAIT_FALL) && !echo_actual)
+[e :U 1842 ]
+[e $ ! && == -> _estado `ui -> . `E13169 2 `ui ! != -> _echo_actual `i -> 0 `i 1844  ]
+"414
+[; ;hcsr04.c: 414:             {
+{
+"415
+[; ;hcsr04.c: 415:                 fin = HCSR04_Timer1_Read();
+[e = _fin ( _HCSR04_Timer1_Read ..  ]
+"417
+[; ;hcsr04.c: 417:                 T1CONbits.ON = 0;
+[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
+"419
+[; ;hcsr04.c: 419:                 duracion_us = (uint16_t)(fin - inicio);
+[e = _duracion_us -> - -> _fin `ui -> _inicio `ui `us ]
+"421
+[; ;hcsr04.c: 421:                 HCSR04_GuardarResultado(duracion_us);
+[e ( _HCSR04_GuardarResultado (1 _duracion_us ]
+"423
+[; ;hcsr04.c: 423:                 estado = HCSR04_IDLE;
+[e = _estado . `E13169 0 ]
+"425
+[; ;hcsr04.c: 425:                 HCSR04_SiguienteSensor();
+[e ( _HCSR04_SiguienteSensor ..  ]
+"426
+[; ;hcsr04.c: 426:             }
+}
+[e :U 1844 ]
+[e :U 1843 ]
+"427
+[; ;hcsr04.c: 427:         }
+}
+[e :U 1841 ]
+"428
+[; ;hcsr04.c: 428:     }
+}
+[e :U 1840 ]
+"434
+[; ;hcsr04.c: 434:     if ((estado == HCSR04_WAIT_RISE) ||
+[e $ ! || == -> _estado `ui -> . `E13169 1 `ui == -> _estado `ui -> . `E13169 2 `ui 1845  ]
+"436
+[; ;hcsr04.c: 436:     {
+{
+"437
+[; ;hcsr04.c: 437:         if ((ahora_ms - tiempo_disparo_ms) >= 30UL)
+[e $ ! >= - _ahora_ms _tiempo_disparo_ms -> 30 `ul 1846  ]
+"438
+[; ;hcsr04.c: 438:         {
+{
+"439
+[; ;hcsr04.c: 439:             gie_anterior = HCSR04_EnterCritical();
+[e = _gie_anterior ( _HCSR04_EnterCritical ..  ]
+"441
+[; ;hcsr04.c: 441:             if ((estado == HCSR04_WAIT_RISE) ||
+[e $ ! || == -> _estado `ui -> . `E13169 1 `ui == -> _estado `ui -> . `E13169 2 `ui 1847  ]
+"443
+[; ;hcsr04.c: 443:             {
+{
+"444
+[; ;hcsr04.c: 444:                 echo_derecho_activo = 0U;
+[e = _echo_derecho_activo -> -> 0 `ui `uc ]
+"445
+[; ;hcsr04.c: 445:                 echo_derecho_subida = 0U;
+[e = _echo_derecho_subida -> -> 0 `ui `uc ]
+"446
+[; ;hcsr04.c: 446:                 echo_derecho_completo = 0U;
+[e = _echo_derecho_completo -> -> 0 `ui `uc ]
+"448
+[; ;hcsr04.c: 448:                 T1CONbits.ON = 0;
+[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
+"450
+[; ;hcsr04.c: 450:                 IOCCFbits.IOCCF6 = 0;
+[e = . . _IOCCFbits 0 6 -> -> 0 `i `uc ]
+"452
+[; ;hcsr04.c: 452:                 estado = HCSR04_IDLE;
+[e = _estado . `E13169 0 ]
+"454
+[; ;hcsr04.c: 454:                 timeout = 1U;
+[e = _timeout -> -> 1 `ui `uc ]
+"455
+[; ;hcsr04.c: 455:             }
+}
+[e :U 1847 ]
+"457
+[; ;hcsr04.c: 457:             HCSR04_ExitCritical(gie_anterior);
+[e ( _HCSR04_ExitCritical (1 _gie_anterior ]
+"459
+[; ;hcsr04.c: 459:             if (timeout)
+[e $ ! != -> _timeout `i -> 0 `i 1848  ]
+"460
+[; ;hcsr04.c: 460:             {
+{
+"461
+[; ;hcsr04.c: 461:                 HCSR04_InvalidarResultado();
+[e ( _HCSR04_InvalidarResultado ..  ]
+"462
+[; ;hcsr04.c: 462:                 HCSR04_SiguienteSensor();
+[e ( _HCSR04_SiguienteSensor ..  ]
+"463
+[; ;hcsr04.c: 463:             }
+}
+[e :U 1848 ]
+"464
+[; ;hcsr04.c: 464:         }
+}
+[e :U 1846 ]
+"465
+[; ;hcsr04.c: 465:     }
+}
+[e :U 1845 ]
+"471
+[; ;hcsr04.c: 471:     if (estado == HCSR04_IDLE)
+[e $ ! == -> _estado `ui -> . `E13169 0 `ui 1849  ]
+"472
+[; ;hcsr04.c: 472:     {
+{
+"473
+[; ;hcsr04.c: 473:         if ((ahora_ms - ultimo_disparo_ms) >= 70UL)
+[e $ ! >= - _ahora_ms _ultimo_disparo_ms -> 70 `ul 1850  ]
+"474
+[; ;hcsr04.c: 474:         {
+{
+"475
+[; ;hcsr04.c: 475:             gie_anterior = HCSR04_EnterCritical();
+[e = _gie_anterior ( _HCSR04_EnterCritical ..  ]
+"477
+[; ;hcsr04.c: 477:             echo_derecho_activo = 0U;
+[e = _echo_derecho_activo -> -> 0 `ui `uc ]
+"478
+[; ;hcsr04.c: 478:             echo_derecho_subida = 0U;
+[e = _echo_derecho_subida -> -> 0 `ui `uc ]
+"479
+[; ;hcsr04.c: 479:             echo_derecho_completo = 0U;
+[e = _echo_derecho_completo -> -> 0 `ui `uc ]
+"481
+[; ;hcsr04.c: 481:             IOCCFbits.IOCCF6 = 0;
+[e = . . _IOCCFbits 0 6 -> -> 0 `i `uc ]
+"483
+[; ;hcsr04.c: 483:             T1CONbits.ON = 0;
+[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
+"484
+[; ;hcsr04.c: 484:             TMR1 = 0;
 [e = _TMR1 -> -> 0 `i `us ]
-"158
-[; ;hcsr04.c: 158:     T1CONbits.ON = 1;
+"486
+[; ;hcsr04.c: 486:             tiempo_disparo_ms = ahora_ms;
+[e = _tiempo_disparo_ms _ahora_ms ]
+"487
+[; ;hcsr04.c: 487:             ultimo_disparo_ms = ahora_ms;
+[e = _ultimo_disparo_ms _ahora_ms ]
+"489
+[; ;hcsr04.c: 489:             estado = HCSR04_WAIT_RISE;
+[e = _estado . `E13169 1 ]
+"491
+[; ;hcsr04.c: 491:             if (sensor_actual == 0U)
+[e $ ! == -> _sensor_actual `ui -> 0 `ui 1851  ]
+"492
+[; ;hcsr04.c: 492:             {
+{
+"493
+[; ;hcsr04.c: 493:                 echo_derecho_activo = 1U;
+[e = _echo_derecho_activo -> -> 1 `ui `uc ]
+"494
+[; ;hcsr04.c: 494:             }
+}
+[e :U 1851 ]
+"496
+[; ;hcsr04.c: 496:             T1CONbits.ON = 1;
 [e = . . _T1CONbits 0 0 -> -> 1 `i `uc ]
-"160
-[; ;hcsr04.c: 160:     while (HCSR04_LeerEcho(canal) == 0U)
-[e $U 1812  ]
-[e :U 1813 ]
-"161
-[; ;hcsr04.c: 161:     {
-{
-"162
-[; ;hcsr04.c: 162:         if (TMR1 >= 30000U)
-[e $ ! >= -> _TMR1 `ui -> 30000 `ui 1815  ]
-"163
-[; ;hcsr04.c: 163:         {
-{
-"164
-[; ;hcsr04.c: 164:             T1CONbits.ON = 0;
-[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
-"165
-[; ;hcsr04.c: 165:             return 0U;
-[e ) -> -> 0 `ui `us ]
-[e $UE 1811  ]
-"166
-[; ;hcsr04.c: 166:         }
+"498
+[; ;hcsr04.c: 498:             HCSR04_ExitCritical(gie_anterior);
+[e ( _HCSR04_ExitCritical (1 _gie_anterior ]
+"500
+[; ;hcsr04.c: 500:             HCSR04_Disparar();
+[e ( _HCSR04_Disparar ..  ]
+"501
+[; ;hcsr04.c: 501:         }
 }
-[e :U 1815 ]
-"167
-[; ;hcsr04.c: 167:     }
+[e :U 1850 ]
+"502
+[; ;hcsr04.c: 502:     }
 }
-[e :U 1812 ]
-"160
-[; ;hcsr04.c: 160:     while (HCSR04_LeerEcho(canal) == 0U)
-[e $ == -> ( _HCSR04_LeerEcho (1 _canal `ui -> 0 `ui 1813  ]
-[e :U 1814 ]
-"171
-[; ;hcsr04.c: 171:     T1CONbits.ON = 0;
-[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
-"172
-[; ;hcsr04.c: 172:     TMR1 = 0;
-[e = _TMR1 -> -> 0 `i `us ]
-"173
-[; ;hcsr04.c: 173:     T1CONbits.ON = 1;
-[e = . . _T1CONbits 0 0 -> -> 1 `i `uc ]
-"175
-[; ;hcsr04.c: 175:     while (HCSR04_LeerEcho(canal) == 1U)
-[e $U 1816  ]
-[e :U 1817 ]
-"176
-[; ;hcsr04.c: 176:     {
+[e :U 1849 ]
+"503
+[; ;hcsr04.c: 503: }
+[e :UE 1837 ]
+}
+"509
+[; ;hcsr04.c: 509: uint16_t HCSR04_Derecho_Get(void)
+[v _HCSR04_Derecho_Get `(us ~T0 @X0 1 ef ]
+"510
+[; ;hcsr04.c: 510: {
 {
-"177
-[; ;hcsr04.c: 177:         if (TMR1 >= 30000U)
-[e $ ! >= -> _TMR1 `ui -> 30000 `ui 1819  ]
-"178
-[; ;hcsr04.c: 178:         {
-{
-"179
-[; ;hcsr04.c: 179:             T1CONbits.ON = 0;
-[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
-"180
-[; ;hcsr04.c: 180:             return 0U;
-[e ) -> -> 0 `ui `us ]
-[e $UE 1811  ]
-"181
-[; ;hcsr04.c: 181:         }
-}
-[e :U 1819 ]
-"182
-[; ;hcsr04.c: 182:     }
-}
-[e :U 1816 ]
-"175
-[; ;hcsr04.c: 175:     while (HCSR04_LeerEcho(canal) == 1U)
-[e $ == -> ( _HCSR04_LeerEcho (1 _canal `ui -> 1 `ui 1817  ]
-[e :U 1818 ]
-"184
-[; ;hcsr04.c: 184:     T1CONbits.ON = 0;
-[e = . . _T1CONbits 0 0 -> -> 0 `i `uc ]
-"186
-[; ;hcsr04.c: 186:     duracion_us = TMR1;
-[e = _duracion_us _TMR1 ]
-"190
-[; ;hcsr04.c: 190:     return duracion_us / 58U;
-[e ) -> / -> _duracion_us `ui -> 58 `ui `us ]
-[e $UE 1811  ]
-"191
-[; ;hcsr04.c: 191: }
-[e :UE 1811 ]
-}
-"197
-[; ;hcsr04.c: 197: uint16_t HSR04_derecho(void)
-[v _HSR04_derecho `(us ~T0 @X0 1 ef ]
-"198
-[; ;hcsr04.c: 198: {
-{
-[e :U _HSR04_derecho ]
+[e :U _HCSR04_Derecho_Get ]
 [f ]
-"199
-[; ;hcsr04.c: 199:     return HCSR04_MedirDistancia(SENSOR_DERECHO);
-[e ) ( _HCSR04_MedirDistancia (1 . `E13158 0 ]
-[e $UE 1820  ]
-"200
-[; ;hcsr04.c: 200: }
-[e :UE 1820 ]
+"511
+[; ;hcsr04.c: 511:     return distancia_derecha_cm;
+[e ) _distancia_derecha_cm ]
+[e $UE 1852  ]
+"512
+[; ;hcsr04.c: 512: }
+[e :UE 1852 ]
 }
-"202
-[; ;hcsr04.c: 202: uint16_t HSR04_delantero(void)
-[v _HSR04_delantero `(us ~T0 @X0 1 ef ]
-"203
-[; ;hcsr04.c: 203: {
+"514
+[; ;hcsr04.c: 514: uint8_t HCSR04_Derecho_Valido(void)
+[v _HCSR04_Derecho_Valido `(uc ~T0 @X0 1 ef ]
+"515
+[; ;hcsr04.c: 515: {
 {
-[e :U _HSR04_delantero ]
+[e :U _HCSR04_Derecho_Valido ]
 [f ]
-"204
-[; ;hcsr04.c: 204:     return HCSR04_MedirDistancia(SENSOR_DELANTERO);
-[e ) ( _HCSR04_MedirDistancia (1 . `E13158 1 ]
-[e $UE 1821  ]
-"205
-[; ;hcsr04.c: 205: }
-[e :UE 1821 ]
+"516
+[; ;hcsr04.c: 516:     return distancia_derecha_valida;
+[e ) _distancia_derecha_valida ]
+[e $UE 1853  ]
+"517
+[; ;hcsr04.c: 517: }
+[e :UE 1853 ]
 }
-"207
-[; ;hcsr04.c: 207: uint16_t HSR04_izquierdo(void)
-[v _HSR04_izquierdo `(us ~T0 @X0 1 ef ]
-"208
-[; ;hcsr04.c: 208: {
+"519
+[; ;hcsr04.c: 519: uint16_t HCSR04_Delantero_Get(void)
+[v _HCSR04_Delantero_Get `(us ~T0 @X0 1 ef ]
+"520
+[; ;hcsr04.c: 520: {
 {
-[e :U _HSR04_izquierdo ]
+[e :U _HCSR04_Delantero_Get ]
 [f ]
-"209
-[; ;hcsr04.c: 209:     return HCSR04_MedirDistancia(SENSOR_IZQUIERDO);
-[e ) ( _HCSR04_MedirDistancia (1 . `E13158 2 ]
-[e $UE 1822  ]
-"210
-[; ;hcsr04.c: 210: }
-[e :UE 1822 ]
+"521
+[; ;hcsr04.c: 521:     return distancia_delantera_cm;
+[e ) _distancia_delantera_cm ]
+[e $UE 1854  ]
+"522
+[; ;hcsr04.c: 522: }
+[e :UE 1854 ]
+}
+"524
+[; ;hcsr04.c: 524: uint8_t HCSR04_Delantero_Valido(void)
+[v _HCSR04_Delantero_Valido `(uc ~T0 @X0 1 ef ]
+"525
+[; ;hcsr04.c: 525: {
+{
+[e :U _HCSR04_Delantero_Valido ]
+[f ]
+"526
+[; ;hcsr04.c: 526:     return distancia_delantera_valida;
+[e ) _distancia_delantera_valida ]
+[e $UE 1855  ]
+"527
+[; ;hcsr04.c: 527: }
+[e :UE 1855 ]
+}
+"529
+[; ;hcsr04.c: 529: uint16_t HCSR04_Izquierdo_Get(void)
+[v _HCSR04_Izquierdo_Get `(us ~T0 @X0 1 ef ]
+"530
+[; ;hcsr04.c: 530: {
+{
+[e :U _HCSR04_Izquierdo_Get ]
+[f ]
+"531
+[; ;hcsr04.c: 531:     return distancia_izquierda_cm;
+[e ) _distancia_izquierda_cm ]
+[e $UE 1856  ]
+"532
+[; ;hcsr04.c: 532: }
+[e :UE 1856 ]
+}
+"534
+[; ;hcsr04.c: 534: uint8_t HCSR04_Izquierdo_Valido(void)
+[v _HCSR04_Izquierdo_Valido `(uc ~T0 @X0 1 ef ]
+"535
+[; ;hcsr04.c: 535: {
+{
+[e :U _HCSR04_Izquierdo_Valido ]
+[f ]
+"536
+[; ;hcsr04.c: 536:     return distancia_izquierda_valida;
+[e ) _distancia_izquierda_valida ]
+[e $UE 1857  ]
+"537
+[; ;hcsr04.c: 537: }
+[e :UE 1857 ]
 }

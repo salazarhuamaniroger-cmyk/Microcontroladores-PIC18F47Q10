@@ -7,4 +7,7 @@ uart2_com.h  \
 protocolo_com.h  \
 enlace_pic.h  \
 tiempo.h  \
-hcsr04.h 
+hcsr04.h  \
+i2c1.h  \
+oled.h  \
+vl53l0x.h 

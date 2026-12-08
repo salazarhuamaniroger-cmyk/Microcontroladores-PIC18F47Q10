@@ -67,6 +67,9 @@ Version 4.0 HI-TECH Software Intermediate Code
 "15631
 [; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f47q10.h: 15631: extern volatile PIR0bits_t PIR0bits __attribute__((address(0xEC5)));
 [v _PIR0bits `VS675 ~T0 @X0 0 e@3781 ]
+"12 ./hcsr04.h
+[; ;./hcsr04.h: 12: void HCSR04_IOC_ISR(void);
+[v _HCSR04_IOC_ISR `(v ~T0 @X0 0 ef ]
 "10 ./tiempo.h
 [; ;./tiempo.h: 10: void Tiempo_ISR(void);
 [v _Tiempo_ISR `(v ~T0 @X0 0 ef ]
@@ -1968,185 +1971,185 @@ Version 4.0 HI-TECH Software Intermediate Code
 [p x EBTR7  =  OFF ]
 "67
 [p x EBTRB  =  OFF ]
-"30 uart2_com.c
-[; ;uart2_com.c: 30: static volatile uint8_t rx_buffer[64U];
+"31 uart2_com.c
+[; ;uart2_com.c: 31: static volatile uint8_t rx_buffer[64U];
 [v _rx_buffer `Vuc ~T0 @X0 -> 64 `i s ]
-"32
-[; ;uart2_com.c: 32: static volatile uint8_t rx_head = 0U;
+"33
+[; ;uart2_com.c: 33: static volatile uint8_t rx_head = 0U;
 [v _rx_head `Vuc ~T0 @X0 1 s ]
 [i _rx_head
 -> -> 0 `ui `uc
 ]
-"33
-[; ;uart2_com.c: 33: static volatile uint8_t rx_tail = 0U;
+"34
+[; ;uart2_com.c: 34: static volatile uint8_t rx_tail = 0U;
 [v _rx_tail `Vuc ~T0 @X0 1 s ]
 [i _rx_tail
 -> -> 0 `ui `uc
 ]
-"36
-[; ;uart2_com.c: 36: static volatile uint16_t rx_overrun_errors = 0U;
+"37
+[; ;uart2_com.c: 37: static volatile uint16_t rx_overrun_errors = 0U;
 [v _rx_overrun_errors `Vus ~T0 @X0 1 s ]
 [i _rx_overrun_errors
 -> -> 0 `ui `us
 ]
-"37
-[; ;uart2_com.c: 37: static volatile uint16_t rx_framing_errors = 0U;
+"38
+[; ;uart2_com.c: 38: static volatile uint16_t rx_framing_errors = 0U;
 [v _rx_framing_errors `Vus ~T0 @X0 1 s ]
 [i _rx_framing_errors
 -> -> 0 `ui `us
 ]
-"38
-[; ;uart2_com.c: 38: static volatile uint16_t rx_buffer_overflows = 0U;
+"39
+[; ;uart2_com.c: 39: static volatile uint16_t rx_buffer_overflows = 0U;
 [v _rx_buffer_overflows `Vus ~T0 @X0 1 s ]
 [i _rx_buffer_overflows
 -> -> 0 `ui `us
 ]
-"39
-[; ;uart2_com.c: 39: static volatile uint16_t rx_received_bytes = 0U;
+"40
+[; ;uart2_com.c: 40: static volatile uint16_t rx_received_bytes = 0U;
 [v _rx_received_bytes `Vus ~T0 @X0 1 s ]
 [i _rx_received_bytes
 -> -> 0 `ui `us
 ]
-"46
-[; ;uart2_com.c: 46: void UART2C_Recover(void)
-[v _UART2C_Recover `(v ~T0 @X0 1 ef ]
 "47
-[; ;uart2_com.c: 47: {
+[; ;uart2_com.c: 47: void UART2C_Recover(void)
+[v _UART2C_Recover `(v ~T0 @X0 1 ef ]
+"48
+[; ;uart2_com.c: 48: {
 {
 [e :U _UART2C_Recover ]
 [f ]
-"48
-[; ;uart2_com.c: 48:     if (RC2STAbits.OERR)
-[e $ ! != -> . . _RC2STAbits 0 1 `i -> 0 `i 1798  ]
 "49
-[; ;uart2_com.c: 49:     {
-{
+[; ;uart2_com.c: 49:     if (RC2STAbits.OERR)
+[e $ ! != -> . . _RC2STAbits 0 1 `i -> 0 `i 1798  ]
 "50
-[; ;uart2_com.c: 50:         RC2STAbits.CREN = 0;
-[e = . . _RC2STAbits 0 4 -> -> 0 `i `uc ]
+[; ;uart2_com.c: 50:     {
+{
 "51
-[; ;uart2_com.c: 51:         RC2STAbits.CREN = 1;
-[e = . . _RC2STAbits 0 4 -> -> 1 `i `uc ]
+[; ;uart2_com.c: 51:         RC2STAbits.CREN = 0;
+[e = . . _RC2STAbits 0 4 -> -> 0 `i `uc ]
 "52
-[; ;uart2_com.c: 52:     }
+[; ;uart2_com.c: 52:         RC2STAbits.CREN = 1;
+[e = . . _RC2STAbits 0 4 -> -> 1 `i `uc ]
+"53
+[; ;uart2_com.c: 53:     }
 }
 [e :U 1798 ]
-"53
-[; ;uart2_com.c: 53: }
+"54
+[; ;uart2_com.c: 54: }
 [e :UE 1797 ]
 }
 [v $root$_UART2C_ISR `(v ~T0 @X0 0 e ]
-"67
-[; ;uart2_com.c: 67: void __attribute__((picinterrupt(("")))) UART2C_ISR(void)
+"69
+[; ;uart2_com.c: 69: void __attribute__((picinterrupt(("")))) UART2C_ISR(void)
 [v _UART2C_ISR `(v ~T1 @X0 1 ef ]
-"68
-[; ;uart2_com.c: 68: {
+"70
+[; ;uart2_com.c: 70: {
 {
 [e :U _UART2C_ISR ]
 [f ]
-"69
-[; ;uart2_com.c: 69:     if (PIE3bits.RC2IE && PIR3bits.RC2IF)
+"75
+[; ;uart2_com.c: 75:     if (PIE3bits.RC2IE && PIR3bits.RC2IF)
 [e $ ! && != -> . . _PIE3bits 0 7 `i -> 0 `i != -> . . _PIR3bits 0 7 `i -> 0 `i 1800  ]
-"70
-[; ;uart2_com.c: 70:     {
-{
-"72
-[; ;uart2_com.c: 72:         if (RC2STAbits.OERR)
-[e $ ! != -> . . _RC2STAbits 0 1 `i -> 0 `i 1801  ]
-"73
-[; ;uart2_com.c: 73:         {
-{
-"74
-[; ;uart2_com.c: 74:             rx_overrun_errors++;
-[e ++ _rx_overrun_errors -> -> 1 `i `Vus ]
 "76
-[; ;uart2_com.c: 76:             RC2STAbits.CREN = 0;
-[e = . . _RC2STAbits 0 4 -> -> 0 `i `uc ]
+[; ;uart2_com.c: 76:     {
+{
 "77
-[; ;uart2_com.c: 77:             RC2STAbits.CREN = 1;
-[e = . . _RC2STAbits 0 4 -> -> 1 `i `uc ]
+[; ;uart2_com.c: 77:         if (RC2STAbits.OERR)
+[e $ ! != -> . . _RC2STAbits 0 1 `i -> 0 `i 1801  ]
 "78
-[; ;uart2_com.c: 78:         }
+[; ;uart2_com.c: 78:         {
+{
+"79
+[; ;uart2_com.c: 79:             rx_overrun_errors++;
+[e ++ _rx_overrun_errors -> -> 1 `i `Vus ]
+"81
+[; ;uart2_com.c: 81:             RC2STAbits.CREN = 0;
+[e = . . _RC2STAbits 0 4 -> -> 0 `i `uc ]
+"82
+[; ;uart2_com.c: 82:             RC2STAbits.CREN = 1;
+[e = . . _RC2STAbits 0 4 -> -> 1 `i `uc ]
+"83
+[; ;uart2_com.c: 83:         }
 }
 [e :U 1801 ]
-"81
-[; ;uart2_com.c: 81:         while (PIR3bits.RC2IF)
+"85
+[; ;uart2_com.c: 85:         while (PIR3bits.RC2IF)
 [e $U 1802  ]
 [e :U 1803 ]
-"82
-[; ;uart2_com.c: 82:         {
+"86
+[; ;uart2_com.c: 86:         {
 {
-"83
-[; ;uart2_com.c: 83:             uint8_t error_trama;
-[v _error_trama `uc ~T0 @X0 1 a ]
-"84
-[; ;uart2_com.c: 84:             uint8_t dato;
-[v _dato `uc ~T0 @X0 1 a ]
 "87
-[; ;uart2_com.c: 87:             error_trama = RC2STAbits.FERR;
+[; ;uart2_com.c: 87:             uint8_t error_trama;
+[v _error_trama `uc ~T0 @X0 1 a ]
+"88
+[; ;uart2_com.c: 88:             uint8_t dato;
+[v _dato `uc ~T0 @X0 1 a ]
+"90
+[; ;uart2_com.c: 90:             error_trama = RC2STAbits.FERR;
 [e = _error_trama . . _RC2STAbits 0 2 ]
-"89
-[; ;uart2_com.c: 89:             dato = RC2REG;
-[e = _dato _RC2REG ]
 "91
-[; ;uart2_com.c: 91:             if (error_trama)
-[e $ ! != -> _error_trama `i -> 0 `i 1805  ]
-"92
-[; ;uart2_com.c: 92:             {
-{
+[; ;uart2_com.c: 91:             dato = RC2REG;
+[e = _dato _RC2REG ]
 "93
-[; ;uart2_com.c: 93:                 rx_framing_errors++;
-[e ++ _rx_framing_errors -> -> 1 `i `Vus ]
+[; ;uart2_com.c: 93:             if (error_trama)
+[e $ ! != -> _error_trama `i -> 0 `i 1805  ]
 "94
-[; ;uart2_com.c: 94:             }
+[; ;uart2_com.c: 94:             {
+{
+"95
+[; ;uart2_com.c: 95:                 rx_framing_errors++;
+[e ++ _rx_framing_errors -> -> 1 `i `Vus ]
+"96
+[; ;uart2_com.c: 96:             }
 }
 [e $U 1806  ]
-"95
-[; ;uart2_com.c: 95:             else
-[e :U 1805 ]
-"96
-[; ;uart2_com.c: 96:             {
-{
 "97
-[; ;uart2_com.c: 97:                 uint8_t siguiente;
-[v _siguiente `uc ~T0 @X0 1 a ]
-"99
-[; ;uart2_com.c: 99:                 siguiente =
-[e = _siguiente -> & + -> _rx_head `ui -> 1 `ui - -> 64 `ui -> 1 `ui `uc ]
-"103
-[; ;uart2_com.c: 103:                 if (siguiente != rx_tail)
-[e $ ! != -> _siguiente `i -> _rx_tail `i 1807  ]
-"104
-[; ;uart2_com.c: 104:                 {
+[; ;uart2_com.c: 97:             else
+[e :U 1805 ]
+"98
+[; ;uart2_com.c: 98:             {
 {
+"99
+[; ;uart2_com.c: 99:                 uint8_t siguiente;
+[v _siguiente `uc ~T0 @X0 1 a ]
+"101
+[; ;uart2_com.c: 101:                 siguiente =
+[e = _siguiente -> & + -> _rx_head `ui -> 1 `ui - -> 64 `ui -> 1 `ui `uc ]
 "105
-[; ;uart2_com.c: 105:                     rx_buffer[rx_head] = dato;
-[e = *U + &U _rx_buffer * -> _rx_head `ux -> -> # *U &U _rx_buffer `ui `ux _dato ]
+[; ;uart2_com.c: 105:                 if (siguiente != rx_tail)
+[e $ ! != -> _siguiente `i -> _rx_tail `i 1807  ]
 "106
-[; ;uart2_com.c: 106:                     rx_head = siguiente;
-[e = _rx_head _siguiente ]
+[; ;uart2_com.c: 106:                 {
+{
+"107
+[; ;uart2_com.c: 107:                     rx_buffer[rx_head] = dato;
+[e = *U + &U _rx_buffer * -> _rx_head `ux -> -> # *U &U _rx_buffer `ui `ux _dato ]
 "108
-[; ;uart2_com.c: 108:                     rx_received_bytes++;
+[; ;uart2_com.c: 108:                     rx_head = siguiente;
+[e = _rx_head _siguiente ]
+"110
+[; ;uart2_com.c: 110:                     rx_received_bytes++;
 [e ++ _rx_received_bytes -> -> 1 `i `Vus ]
-"109
-[; ;uart2_com.c: 109:                 }
+"111
+[; ;uart2_com.c: 111:                 }
 }
 [e $U 1808  ]
-"110
-[; ;uart2_com.c: 110:                 else
+"112
+[; ;uart2_com.c: 112:                 else
 [e :U 1807 ]
-"111
-[; ;uart2_com.c: 111:                 {
-{
 "113
-[; ;uart2_com.c: 113:                     rx_buffer_overflows++;
-[e ++ _rx_buffer_overflows -> -> 1 `i `Vus ]
+[; ;uart2_com.c: 113:                 {
+{
 "114
-[; ;uart2_com.c: 114:                 }
+[; ;uart2_com.c: 114:                     rx_buffer_overflows++;
+[e ++ _rx_buffer_overflows -> -> 1 `i `Vus ]
+"115
+[; ;uart2_com.c: 115:                 }
 }
 [e :U 1808 ]
-"115
-[; ;uart2_com.c: 115:             }
+"116
+[; ;uart2_com.c: 116:             }
 }
 [e :U 1806 ]
 "118
@@ -2172,408 +2175,421 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;uart2_com.c: 125:         }
 }
 [e :U 1802 ]
-"81
-[; ;uart2_com.c: 81:         while (PIR3bits.RC2IF)
+"85
+[; ;uart2_com.c: 85:         while (PIR3bits.RC2IF)
 [e $ != -> . . _PIR3bits 0 7 `i -> 0 `i 1803  ]
 [e :U 1804 ]
 "126
 [; ;uart2_com.c: 126:     }
 }
 [e :U 1800 ]
-"127
-[; ;uart2_com.c: 127:     if (PIE0bits.TMR0IE && PIR0bits.TMR0IF)
-[e $ ! && != -> . . _PIE0bits 0 5 `i -> 0 `i != -> . . _PIR0bits 0 5 `i -> 0 `i 1810  ]
-"128
-[; ;uart2_com.c: 128: {
+"132
+[; ;uart2_com.c: 132:     if (PIE0bits.IOCIE && PIR0bits.IOCIF)
+[e $ ! && != -> . . _PIE0bits 0 4 `i -> 0 `i != -> . . _PIR0bits 0 4 `i -> 0 `i 1810  ]
+"133
+[; ;uart2_com.c: 133:     {
 {
-"129
-[; ;uart2_com.c: 129:     Tiempo_ISR();
-[e ( _Tiempo_ISR ..  ]
-"130
-[; ;uart2_com.c: 130: }
+"134
+[; ;uart2_com.c: 134:         HCSR04_IOC_ISR();
+[e ( _HCSR04_IOC_ISR ..  ]
+"135
+[; ;uart2_com.c: 135:     }
 }
 [e :U 1810 ]
-"131
-[; ;uart2_com.c: 131: }
+"141
+[; ;uart2_com.c: 141:     if (PIE0bits.TMR0IE && PIR0bits.TMR0IF)
+[e $ ! && != -> . . _PIE0bits 0 5 `i -> 0 `i != -> . . _PIR0bits 0 5 `i -> 0 `i 1811  ]
+"142
+[; ;uart2_com.c: 142:     {
+{
+"143
+[; ;uart2_com.c: 143:         Tiempo_ISR();
+[e ( _Tiempo_ISR ..  ]
+"144
+[; ;uart2_com.c: 144:     }
+}
+[e :U 1811 ]
+"145
+[; ;uart2_com.c: 145: }
 [e :UE 1799 ]
 }
-"138
-[; ;uart2_com.c: 138: void UART2C_Init(void)
+"152
+[; ;uart2_com.c: 152: void UART2C_Init(void)
 [v _UART2C_Init `(v ~T0 @X0 1 ef ]
-"139
-[; ;uart2_com.c: 139: {
+"153
+[; ;uart2_com.c: 153: {
 {
 [e :U _UART2C_Init ]
 [f ]
-"141
-[; ;uart2_com.c: 141:     PIE3bits.RC2IE = 0;
-[e = . . _PIE3bits 0 7 -> -> 0 `i `uc ]
-"144
-[; ;uart2_com.c: 144:     ANSELDbits.ANSELD0 = 0;
-[e = . . _ANSELDbits 0 0 -> -> 0 `i `uc ]
-"145
-[; ;uart2_com.c: 145:     ANSELDbits.ANSELD1 = 0;
-[e = . . _ANSELDbits 0 1 -> -> 0 `i `uc ]
-"148
-[; ;uart2_com.c: 148:     INLVLDbits.INLVLD1 = 0;
-[e = . . _INLVLDbits 0 1 -> -> 0 `i `uc ]
-"151
-[; ;uart2_com.c: 151:     TRISDbits.TRISD0 = 0;
-[e = . . _TRISDbits 0 0 -> -> 0 `i `uc ]
-"152
-[; ;uart2_com.c: 152:     TRISDbits.TRISD1 = 1;
-[e = . . _TRISDbits 0 1 -> -> 1 `i `uc ]
 "155
-[; ;uart2_com.c: 155:     uint8_t gie_estado = INTCONbits.GIE;
+[; ;uart2_com.c: 155:     PIE3bits.RC2IE = 0;
+[e = . . _PIE3bits 0 7 -> -> 0 `i `uc ]
+"158
+[; ;uart2_com.c: 158:     ANSELDbits.ANSELD0 = 0;
+[e = . . _ANSELDbits 0 0 -> -> 0 `i `uc ]
+"159
+[; ;uart2_com.c: 159:     ANSELDbits.ANSELD1 = 0;
+[e = . . _ANSELDbits 0 1 -> -> 0 `i `uc ]
+"162
+[; ;uart2_com.c: 162:     INLVLDbits.INLVLD1 = 0;
+[e = . . _INLVLDbits 0 1 -> -> 0 `i `uc ]
+"165
+[; ;uart2_com.c: 165:     TRISDbits.TRISD0 = 0;
+[e = . . _TRISDbits 0 0 -> -> 0 `i `uc ]
+"166
+[; ;uart2_com.c: 166:     TRISDbits.TRISD1 = 1;
+[e = . . _TRISDbits 0 1 -> -> 1 `i `uc ]
+"169
+[; ;uart2_com.c: 169:     uint8_t gie_estado = INTCONbits.GIE;
 [v _gie_estado `uc ~T0 @X0 1 a ]
 [e = _gie_estado . . _INTCONbits 1 2 ]
-"157
-[; ;uart2_com.c: 157:     INTCONbits.GIE = 0;
-[e = . . _INTCONbits 1 2 -> -> 0 `i `uc ]
-"160
-[; ;uart2_com.c: 160:     PPSLOCK = 0x55;
-[e = _PPSLOCK -> -> 85 `i `uc ]
-"161
-[; ;uart2_com.c: 161:     PPSLOCK = 0xAA;
-[e = _PPSLOCK -> -> 170 `i `uc ]
-"162
-[; ;uart2_com.c: 162:     PPSLOCKbits.PPSLOCKED = 0;
-[e = . . _PPSLOCKbits 0 0 -> -> 0 `i `uc ]
-"165
-[; ;uart2_com.c: 165:     RD0PPS = 0x0B;
-[e = _RD0PPS -> -> 11 `i `uc ]
-"166
-[; ;uart2_com.c: 166:     RX2PPS = 0x19;
-[e = _RX2PPS -> -> 25 `i `uc ]
-"169
-[; ;uart2_com.c: 169:     PPSLOCK = 0x55;
-[e = _PPSLOCK -> -> 85 `i `uc ]
-"170
-[; ;uart2_com.c: 170:     PPSLOCK = 0xAA;
-[e = _PPSLOCK -> -> 170 `i `uc ]
 "171
-[; ;uart2_com.c: 171:     PPSLOCKbits.PPSLOCKED = 1;
-[e = . . _PPSLOCKbits 0 0 -> -> 1 `i `uc ]
+[; ;uart2_com.c: 171:     INTCONbits.GIE = 0;
+[e = . . _INTCONbits 1 2 -> -> 0 `i `uc ]
 "174
-[; ;uart2_com.c: 174:     INTCONbits.GIE = gie_estado;
-[e = . . _INTCONbits 1 2 _gie_estado ]
+[; ;uart2_com.c: 174:     PPSLOCK = 0x55;
+[e = _PPSLOCK -> -> 85 `i `uc ]
+"175
+[; ;uart2_com.c: 175:     PPSLOCK = 0xAA;
+[e = _PPSLOCK -> -> 170 `i `uc ]
+"176
+[; ;uart2_com.c: 176:     PPSLOCKbits.PPSLOCKED = 0;
+[e = . . _PPSLOCKbits 0 0 -> -> 0 `i `uc ]
+"179
+[; ;uart2_com.c: 179:     RD0PPS = 0x0B;
+[e = _RD0PPS -> -> 11 `i `uc ]
+"180
+[; ;uart2_com.c: 180:     RX2PPS = 0x19;
+[e = _RX2PPS -> -> 25 `i `uc ]
+"183
+[; ;uart2_com.c: 183:     PPSLOCK = 0x55;
+[e = _PPSLOCK -> -> 85 `i `uc ]
+"184
+[; ;uart2_com.c: 184:     PPSLOCK = 0xAA;
+[e = _PPSLOCK -> -> 170 `i `uc ]
 "185
-[; ;uart2_com.c: 185:     BAUD2CONbits.BRG16 = 0;
-[e = . . _BAUD2CONbits 0 3 -> -> 0 `i `uc ]
-"187
-[; ;uart2_com.c: 187:     TX2STAbits.BRGH = 1;
-[e = . . _TX2STAbits 0 2 -> -> 1 `i `uc ]
+[; ;uart2_com.c: 185:     PPSLOCKbits.PPSLOCKED = 1;
+[e = . . _PPSLOCKbits 0 0 -> -> 1 `i `uc ]
 "188
-[; ;uart2_com.c: 188:     TX2STAbits.SYNC = 0;
-[e = . . _TX2STAbits 0 4 -> -> 0 `i `uc ]
-"190
-[; ;uart2_com.c: 190:     SP2BRGH = 0;
-[e = _SP2BRGH -> -> 0 `i `uc ]
-"191
-[; ;uart2_com.c: 191:     SP2BRGL = 25;
-[e = _SP2BRGL -> -> 25 `i `uc ]
-"194
-[; ;uart2_com.c: 194:     RC2STAbits.SPEN = 1;
-[e = . . _RC2STAbits 0 7 -> -> 1 `i `uc ]
-"197
-[; ;uart2_com.c: 197:     TX2STAbits.TXEN = 1;
-[e = . . _TX2STAbits 0 5 -> -> 1 `i `uc ]
-"198
-[; ;uart2_com.c: 198:     RC2STAbits.CREN = 1;
-[e = . . _RC2STAbits 0 4 -> -> 1 `i `uc ]
+[; ;uart2_com.c: 188:     INTCONbits.GIE = gie_estado;
+[e = . . _INTCONbits 1 2 _gie_estado ]
+"199
+[; ;uart2_com.c: 199:     BAUD2CONbits.BRG16 = 0;
+[e = . . _BAUD2CONbits 0 3 -> -> 0 `i `uc ]
 "201
-[; ;uart2_com.c: 201:     INTCONbits.IPEN = 0;
-[e = . . _INTCONbits 0 4 -> -> 0 `i `uc ]
+[; ;uart2_com.c: 201:     TX2STAbits.BRGH = 1;
+[e = . . _TX2STAbits 0 2 -> -> 1 `i `uc ]
+"202
+[; ;uart2_com.c: 202:     TX2STAbits.SYNC = 0;
+[e = . . _TX2STAbits 0 4 -> -> 0 `i `uc ]
 "204
-[; ;uart2_com.c: 204:     UART2C_Recover();
-[e ( _UART2C_Recover ..  ]
-"207
-[; ;uart2_com.c: 207:     rx_head = 0U;
-[e = _rx_head -> -> 0 `ui `uc ]
+[; ;uart2_com.c: 204:     SP2BRGH = 0;
+[e = _SP2BRGH -> -> 0 `i `uc ]
+"205
+[; ;uart2_com.c: 205:     SP2BRGL = 25;
+[e = _SP2BRGL -> -> 25 `i `uc ]
 "208
-[; ;uart2_com.c: 208:     rx_tail = 0U;
-[e = _rx_tail -> -> 0 `ui `uc ]
+[; ;uart2_com.c: 208:     RC2STAbits.SPEN = 1;
+[e = . . _RC2STAbits 0 7 -> -> 1 `i `uc ]
 "211
-[; ;uart2_com.c: 211:     rx_overrun_errors = 0U;
-[e = _rx_overrun_errors -> -> 0 `ui `us ]
+[; ;uart2_com.c: 211:     TX2STAbits.TXEN = 1;
+[e = . . _TX2STAbits 0 5 -> -> 1 `i `uc ]
 "212
-[; ;uart2_com.c: 212:     rx_framing_errors = 0U;
-[e = _rx_framing_errors -> -> 0 `ui `us ]
-"213
-[; ;uart2_com.c: 213:     rx_buffer_overflows = 0U;
-[e = _rx_buffer_overflows -> -> 0 `ui `us ]
-"214
-[; ;uart2_com.c: 214:     rx_received_bytes = 0U;
-[e = _rx_received_bytes -> -> 0 `ui `us ]
-"217
-[; ;uart2_com.c: 217:     UART2C_FlushRx();
-[e ( _UART2C_FlushRx ..  ]
+[; ;uart2_com.c: 212:     RC2STAbits.CREN = 1;
+[e = . . _RC2STAbits 0 4 -> -> 1 `i `uc ]
+"215
+[; ;uart2_com.c: 215:     INTCONbits.IPEN = 0;
+[e = . . _INTCONbits 0 4 -> -> 0 `i `uc ]
 "218
-[; ;uart2_com.c: 218: }
-[e :UE 1811 ]
-}
-"230
-[; ;uart2_com.c: 230: void UART2C_EnableRxInterrupt(void)
-[v _UART2C_EnableRxInterrupt `(v ~T0 @X0 1 ef ]
+[; ;uart2_com.c: 218:     UART2C_Recover();
+[e ( _UART2C_Recover ..  ]
+"221
+[; ;uart2_com.c: 221:     rx_head = 0U;
+[e = _rx_head -> -> 0 `ui `uc ]
+"222
+[; ;uart2_com.c: 222:     rx_tail = 0U;
+[e = _rx_tail -> -> 0 `ui `uc ]
+"225
+[; ;uart2_com.c: 225:     rx_overrun_errors = 0U;
+[e = _rx_overrun_errors -> -> 0 `ui `us ]
+"226
+[; ;uart2_com.c: 226:     rx_framing_errors = 0U;
+[e = _rx_framing_errors -> -> 0 `ui `us ]
+"227
+[; ;uart2_com.c: 227:     rx_buffer_overflows = 0U;
+[e = _rx_buffer_overflows -> -> 0 `ui `us ]
+"228
+[; ;uart2_com.c: 228:     rx_received_bytes = 0U;
+[e = _rx_received_bytes -> -> 0 `ui `us ]
 "231
-[; ;uart2_com.c: 231: {
+[; ;uart2_com.c: 231:     UART2C_FlushRx();
+[e ( _UART2C_FlushRx ..  ]
+"232
+[; ;uart2_com.c: 232: }
+[e :UE 1812 ]
+}
+"244
+[; ;uart2_com.c: 244: void UART2C_EnableRxInterrupt(void)
+[v _UART2C_EnableRxInterrupt `(v ~T0 @X0 1 ef ]
+"245
+[; ;uart2_com.c: 245: {
 {
 [e :U _UART2C_EnableRxInterrupt ]
 [f ]
-"233
-[; ;uart2_com.c: 233:     INTCONbits.IPEN = 0;
+"247
+[; ;uart2_com.c: 247:     INTCONbits.IPEN = 0;
 [e = . . _INTCONbits 0 4 -> -> 0 `i `uc ]
-"236
-[; ;uart2_com.c: 236:     UART2C_Recover();
+"250
+[; ;uart2_com.c: 250:     UART2C_Recover();
 [e ( _UART2C_Recover ..  ]
-"239
-[; ;uart2_com.c: 239:     PIE3bits.RC2IE = 1;
+"253
+[; ;uart2_com.c: 253:     PIE3bits.RC2IE = 1;
 [e = . . _PIE3bits 0 7 -> -> 1 `i `uc ]
-"242
-[; ;uart2_com.c: 242:     INTCONbits.PEIE = 1;
+"256
+[; ;uart2_com.c: 256:     INTCONbits.PEIE = 1;
 [e = . . _INTCONbits 1 1 -> -> 1 `i `uc ]
-"245
-[; ;uart2_com.c: 245:     INTCONbits.GIE = 1;
-[e = . . _INTCONbits 1 2 -> -> 1 `i `uc ]
-"246
-[; ;uart2_com.c: 246: }
-[e :UE 1812 ]
-}
-"256
-[; ;uart2_com.c: 256: _Bool UART2C_ReadByte(uint8_t *data)
-[v _UART2C_ReadByte `(a ~T0 @X0 1 ef1`*uc ]
-"257
-[; ;uart2_com.c: 257: {
-{
-[e :U _UART2C_ReadByte ]
-"256
-[; ;uart2_com.c: 256: _Bool UART2C_ReadByte(uint8_t *data)
-[v _data `*uc ~T0 @X0 1 r1 ]
-"257
-[; ;uart2_com.c: 257: {
-[f ]
-"258
-[; ;uart2_com.c: 258:     if (data == 0)
-[e $ ! == _data -> -> 0 `i `*uc 1814  ]
 "259
-[; ;uart2_com.c: 259:         return 0;
-[e ) -> -> 0 `i `a ]
-[e $UE 1813  ]
-[e :U 1814 ]
-"261
-[; ;uart2_com.c: 261:     if (rx_head == rx_tail)
-[e $ ! == -> _rx_head `i -> _rx_tail `i 1815  ]
-"262
-[; ;uart2_com.c: 262:         return 0;
-[e ) -> -> 0 `i `a ]
-[e $UE 1813  ]
-[e :U 1815 ]
-"264
-[; ;uart2_com.c: 264:     *data = rx_buffer[rx_tail];
-[e = *U _data *U + &U _rx_buffer * -> _rx_tail `ux -> -> # *U &U _rx_buffer `ui `ux ]
-"266
-[; ;uart2_com.c: 266:     rx_tail =
-[e = _rx_tail -> & + -> _rx_tail `ui -> 1 `ui - -> 64 `ui -> 1 `ui `uc ]
-"270
-[; ;uart2_com.c: 270:     return 1;
-[e ) -> -> 1 `i `a ]
-[e $UE 1813  ]
-"271
-[; ;uart2_com.c: 271: }
+[; ;uart2_com.c: 259:     INTCONbits.GIE = 1;
+[e = . . _INTCONbits 1 2 -> -> 1 `i `uc ]
+"260
+[; ;uart2_com.c: 260: }
 [e :UE 1813 ]
 }
+"270
+[; ;uart2_com.c: 270: _Bool UART2C_ReadByte(uint8_t *data)
+[v _UART2C_ReadByte `(a ~T0 @X0 1 ef1`*uc ]
+"271
+[; ;uart2_com.c: 271: {
+{
+[e :U _UART2C_ReadByte ]
+"270
+[; ;uart2_com.c: 270: _Bool UART2C_ReadByte(uint8_t *data)
+[v _data `*uc ~T0 @X0 1 r1 ]
+"271
+[; ;uart2_com.c: 271: {
+[f ]
+"272
+[; ;uart2_com.c: 272:     if (data == 0)
+[e $ ! == _data -> -> 0 `i `*uc 1815  ]
+"273
+[; ;uart2_com.c: 273:         return 0;
+[e ) -> -> 0 `i `a ]
+[e $UE 1814  ]
+[e :U 1815 ]
+"275
+[; ;uart2_com.c: 275:     if (rx_head == rx_tail)
+[e $ ! == -> _rx_head `i -> _rx_tail `i 1816  ]
+"276
+[; ;uart2_com.c: 276:         return 0;
+[e ) -> -> 0 `i `a ]
+[e $UE 1814  ]
+[e :U 1816 ]
 "278
-[; ;uart2_com.c: 278: void UART2C_WriteByte(uint8_t data)
+[; ;uart2_com.c: 278:     *data = rx_buffer[rx_tail];
+[e = *U _data *U + &U _rx_buffer * -> _rx_tail `ux -> -> # *U &U _rx_buffer `ui `ux ]
+"280
+[; ;uart2_com.c: 280:     rx_tail =
+[e = _rx_tail -> & + -> _rx_tail `ui -> 1 `ui - -> 64 `ui -> 1 `ui `uc ]
+"284
+[; ;uart2_com.c: 284:     return 1;
+[e ) -> -> 1 `i `a ]
+[e $UE 1814  ]
+"285
+[; ;uart2_com.c: 285: }
+[e :UE 1814 ]
+}
+"292
+[; ;uart2_com.c: 292: void UART2C_WriteByte(uint8_t data)
 [v _UART2C_WriteByte `(v ~T0 @X0 1 ef1`uc ]
-"279
-[; ;uart2_com.c: 279: {
+"293
+[; ;uart2_com.c: 293: {
 {
 [e :U _UART2C_WriteByte ]
-"278
-[; ;uart2_com.c: 278: void UART2C_WriteByte(uint8_t data)
+"292
+[; ;uart2_com.c: 292: void UART2C_WriteByte(uint8_t data)
 [v _data `uc ~T0 @X0 1 r1 ]
-"279
-[; ;uart2_com.c: 279: {
+"293
+[; ;uart2_com.c: 293: {
 [f ]
-"281
-[; ;uart2_com.c: 281:     while (!PIR3bits.TX2IF);
-[e $U 1817  ]
-[e :U 1818 ]
-[e :U 1817 ]
-[e $ ! != -> . . _PIR3bits 0 6 `i -> 0 `i 1818  ]
+"295
+[; ;uart2_com.c: 295:     while (!PIR3bits.TX2IF);
+[e $U 1818  ]
 [e :U 1819 ]
-"283
-[; ;uart2_com.c: 283:     TX2REG = data;
-[e = _TX2REG _data ]
-"286
-[; ;uart2_com.c: 286:     while (!TX2STAbits.TRMT);
-[e $U 1820  ]
-[e :U 1821 ]
+[e :U 1818 ]
+[e $ ! != -> . . _PIR3bits 0 6 `i -> 0 `i 1819  ]
 [e :U 1820 ]
-[e $ ! != -> . . _TX2STAbits 0 1 `i -> 0 `i 1821  ]
+"297
+[; ;uart2_com.c: 297:     TX2REG = data;
+[e = _TX2REG _data ]
+"300
+[; ;uart2_com.c: 300:     while (!TX2STAbits.TRMT);
+[e $U 1821  ]
 [e :U 1822 ]
-"287
-[; ;uart2_com.c: 287: }
-[e :UE 1816 ]
+[e :U 1821 ]
+[e $ ! != -> . . _TX2STAbits 0 1 `i -> 0 `i 1822  ]
+[e :U 1823 ]
+"301
+[; ;uart2_com.c: 301: }
+[e :UE 1817 ]
 }
-"294
-[; ;uart2_com.c: 294: void UART2C_WriteBuffer(
+"308
+[; ;uart2_com.c: 308: void UART2C_WriteBuffer(
 [v _UART2C_WriteBuffer `(v ~T0 @X0 1 ef2`*Cuc`us ]
-"298
-[; ;uart2_com.c: 298: {
+"312
+[; ;uart2_com.c: 312: {
 {
 [e :U _UART2C_WriteBuffer ]
-"295
-[; ;uart2_com.c: 295:     const uint8_t *data,
+"309
+[; ;uart2_com.c: 309:     const uint8_t *data,
 [v _data `*Cuc ~T0 @X0 1 r1 ]
-"296
-[; ;uart2_com.c: 296:     uint16_t length
+"310
+[; ;uart2_com.c: 310:     uint16_t length
 [v _length `us ~T0 @X0 1 r2 ]
-"298
-[; ;uart2_com.c: 298: {
+"312
+[; ;uart2_com.c: 312: {
 [f ]
-"299
-[; ;uart2_com.c: 299:     if (data == 0)
-[e $ ! == _data -> -> 0 `i `*Cuc 1824  ]
-"300
-[; ;uart2_com.c: 300:         return;
-[e $UE 1823  ]
-[e :U 1824 ]
-"302
-[; ;uart2_com.c: 302:     for (uint16_t i = 0U; i < length; i++)
+"313
+[; ;uart2_com.c: 313:     if (data == 0)
+[e $ ! == _data -> -> 0 `i `*Cuc 1825  ]
+"314
+[; ;uart2_com.c: 314:         return;
+[e $UE 1824  ]
+[e :U 1825 ]
+"316
+[; ;uart2_com.c: 316:     for (uint16_t i = 0U; i < length; i++)
 {
 [v _i `us ~T0 @X0 1 a ]
 [e = _i -> -> 0 `ui `us ]
-[e $U 1828  ]
-[e :U 1825 ]
-"303
-[; ;uart2_com.c: 303:     {
-{
-"304
-[; ;uart2_com.c: 304:         while (!PIR3bits.TX2IF);
 [e $U 1829  ]
-[e :U 1830 ]
-[e :U 1829 ]
-[e $ ! != -> . . _PIR3bits 0 6 `i -> 0 `i 1830  ]
+[e :U 1826 ]
+"317
+[; ;uart2_com.c: 317:     {
+{
+"318
+[; ;uart2_com.c: 318:         while (!PIR3bits.TX2IF);
+[e $U 1830  ]
 [e :U 1831 ]
-"306
-[; ;uart2_com.c: 306:         TX2REG = data[i];
+[e :U 1830 ]
+[e $ ! != -> . . _PIR3bits 0 6 `i -> 0 `i 1831  ]
+[e :U 1832 ]
+"320
+[; ;uart2_com.c: 320:         TX2REG = data[i];
 [e = _TX2REG *U + _data * -> _i `ux -> -> # *U _data `ui `ux ]
-"307
-[; ;uart2_com.c: 307:     }
+"321
+[; ;uart2_com.c: 321:     }
 }
 [e ++ _i -> -> 1 `i `us ]
-[e :U 1828 ]
-[e $ < -> _i `ui -> _length `ui 1825  ]
-[e :U 1826 ]
+[e :U 1829 ]
+[e $ < -> _i `ui -> _length `ui 1826  ]
+[e :U 1827 ]
 }
-"310
-[; ;uart2_com.c: 310:     while (!TX2STAbits.TRMT);
-[e $U 1832  ]
-[e :U 1833 ]
-[e :U 1832 ]
-[e $ ! != -> . . _TX2STAbits 0 1 `i -> 0 `i 1833  ]
+"324
+[; ;uart2_com.c: 324:     while (!TX2STAbits.TRMT);
+[e $U 1833  ]
 [e :U 1834 ]
-"311
-[; ;uart2_com.c: 311: }
-[e :UE 1823 ]
+[e :U 1833 ]
+[e $ ! != -> . . _TX2STAbits 0 1 `i -> 0 `i 1834  ]
+[e :U 1835 ]
+"325
+[; ;uart2_com.c: 325: }
+[e :UE 1824 ]
 }
-"318
-[; ;uart2_com.c: 318: void UART2C_FlushRx(void)
+"332
+[; ;uart2_com.c: 332: void UART2C_FlushRx(void)
 [v _UART2C_FlushRx `(v ~T0 @X0 1 ef ]
-"319
-[; ;uart2_com.c: 319: {
+"333
+[; ;uart2_com.c: 333: {
 {
 [e :U _UART2C_FlushRx ]
 [f ]
-"320
-[; ;uart2_com.c: 320:     uint8_t rc2ie_estado = PIE3bits.RC2IE;
+"334
+[; ;uart2_com.c: 334:     uint8_t rc2ie_estado = PIE3bits.RC2IE;
 [v _rc2ie_estado `uc ~T0 @X0 1 a ]
 [e = _rc2ie_estado . . _PIE3bits 0 7 ]
-"323
-[; ;uart2_com.c: 323:     PIE3bits.RC2IE = 0;
+"337
+[; ;uart2_com.c: 337:     PIE3bits.RC2IE = 0;
 [e = . . _PIE3bits 0 7 -> -> 0 `i `uc ]
-"325
-[; ;uart2_com.c: 325:     UART2C_Recover();
+"339
+[; ;uart2_com.c: 339:     UART2C_Recover();
 [e ( _UART2C_Recover ..  ]
-"328
-[; ;uart2_com.c: 328:     while (PIR3bits.RC2IF)
-[e $U 1836  ]
-[e :U 1837 ]
-"329
-[; ;uart2_com.c: 329:     {
+"342
+[; ;uart2_com.c: 342:     while (PIR3bits.RC2IF)
+[e $U 1837  ]
+[e :U 1838 ]
+"343
+[; ;uart2_com.c: 343:     {
 {
-"330
-[; ;uart2_com.c: 330:         volatile uint8_t basura = RC2REG;
+"344
+[; ;uart2_com.c: 344:         volatile uint8_t basura = RC2REG;
 [v _basura `Vuc ~T0 @X0 1 a ]
 [e = _basura _RC2REG ]
-"331
-[; ;uart2_com.c: 331:         (void)basura;
+"345
+[; ;uart2_com.c: 345:         (void)basura;
 [e _basura ]
-"332
-[; ;uart2_com.c: 332:     }
+"346
+[; ;uart2_com.c: 346:     }
 }
-[e :U 1836 ]
-"328
-[; ;uart2_com.c: 328:     while (PIR3bits.RC2IF)
-[e $ != -> . . _PIR3bits 0 7 `i -> 0 `i 1837  ]
-[e :U 1838 ]
-"335
-[; ;uart2_com.c: 335:     rx_head = 0U;
+[e :U 1837 ]
+"342
+[; ;uart2_com.c: 342:     while (PIR3bits.RC2IF)
+[e $ != -> . . _PIR3bits 0 7 `i -> 0 `i 1838  ]
+[e :U 1839 ]
+"349
+[; ;uart2_com.c: 349:     rx_head = 0U;
 [e = _rx_head -> -> 0 `ui `uc ]
-"336
-[; ;uart2_com.c: 336:     rx_tail = 0U;
+"350
+[; ;uart2_com.c: 350:     rx_tail = 0U;
 [e = _rx_tail -> -> 0 `ui `uc ]
-"339
-[; ;uart2_com.c: 339:     PIE3bits.RC2IE = rc2ie_estado;
+"353
+[; ;uart2_com.c: 353:     PIE3bits.RC2IE = rc2ie_estado;
 [e = . . _PIE3bits 0 7 _rc2ie_estado ]
-"340
-[; ;uart2_com.c: 340: }
-[e :UE 1835 ]
+"354
+[; ;uart2_com.c: 354: }
+[e :UE 1836 ]
 }
-"347
-[; ;uart2_com.c: 347: void UART2C_GetStats(UART2C_Stats *stats)
+"361
+[; ;uart2_com.c: 361: void UART2C_GetStats(UART2C_Stats *stats)
 [v _UART2C_GetStats `(v ~T0 @X0 1 ef1`*S1796 ]
-"348
-[; ;uart2_com.c: 348: {
+"362
+[; ;uart2_com.c: 362: {
 {
 [e :U _UART2C_GetStats ]
-"347
-[; ;uart2_com.c: 347: void UART2C_GetStats(UART2C_Stats *stats)
+"361
+[; ;uart2_com.c: 361: void UART2C_GetStats(UART2C_Stats *stats)
 [v _stats `*S1796 ~T0 @X0 1 r1 ]
-"348
-[; ;uart2_com.c: 348: {
+"362
+[; ;uart2_com.c: 362: {
 [f ]
-"349
-[; ;uart2_com.c: 349:     if (stats == 0)
-[e $ ! == _stats -> -> 0 `i `*S1796 1840  ]
-"350
-[; ;uart2_com.c: 350:         return;
-[e $UE 1839  ]
-[e :U 1840 ]
-"352
-[; ;uart2_com.c: 352:     uint8_t gie_estado = INTCONbits.GIE;
+"363
+[; ;uart2_com.c: 363:     if (stats == 0)
+[e $ ! == _stats -> -> 0 `i `*S1796 1841  ]
+"364
+[; ;uart2_com.c: 364:         return;
+[e $UE 1840  ]
+[e :U 1841 ]
+"366
+[; ;uart2_com.c: 366:     uint8_t gie_estado = INTCONbits.GIE;
 [v _gie_estado `uc ~T0 @X0 1 a ]
 [e = _gie_estado . . _INTCONbits 1 2 ]
-"354
-[; ;uart2_com.c: 354:     INTCONbits.GIE = 0;
+"368
+[; ;uart2_com.c: 368:     INTCONbits.GIE = 0;
 [e = . . _INTCONbits 1 2 -> -> 0 `i `uc ]
-"356
-[; ;uart2_com.c: 356:     stats->overrun_errors = rx_overrun_errors;
+"370
+[; ;uart2_com.c: 370:     stats->overrun_errors = rx_overrun_errors;
 [e = . *U _stats 0 _rx_overrun_errors ]
-"357
-[; ;uart2_com.c: 357:     stats->framing_errors = rx_framing_errors;
+"371
+[; ;uart2_com.c: 371:     stats->framing_errors = rx_framing_errors;
 [e = . *U _stats 1 _rx_framing_errors ]
-"358
-[; ;uart2_com.c: 358:     stats->buffer_overflows = rx_buffer_overflows;
+"372
+[; ;uart2_com.c: 372:     stats->buffer_overflows = rx_buffer_overflows;
 [e = . *U _stats 2 _rx_buffer_overflows ]
-"359
-[; ;uart2_com.c: 359:     stats->received_bytes = rx_received_bytes;
+"373
+[; ;uart2_com.c: 373:     stats->received_bytes = rx_received_bytes;
 [e = . *U _stats 3 _rx_received_bytes ]
-"361
-[; ;uart2_com.c: 361:     INTCONbits.GIE = gie_estado;
+"375
+[; ;uart2_com.c: 375:     INTCONbits.GIE = gie_estado;
 [e = . . _INTCONbits 1 2 _gie_estado ]
-"362
-[; ;uart2_com.c: 362: }
-[e :UE 1839 ]
+"376
+[; ;uart2_com.c: 376: }
+[e :UE 1840 ]
 }

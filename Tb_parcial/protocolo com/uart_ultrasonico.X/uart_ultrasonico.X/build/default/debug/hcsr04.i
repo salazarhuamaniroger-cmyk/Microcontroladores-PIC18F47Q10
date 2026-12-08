@@ -22112,6 +22112,7 @@ unsigned char __t3rd16on(void);
 # 34 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
 # 3 "hcsr04.c" 2
 
+
 # 1 "./hcsr04.h" 1
 
 
@@ -22119,102 +22120,125 @@ unsigned char __t3rd16on(void);
 
 
 
-
 void HCSR04_Init(void);
+void HCSR04_Task(void);
 
 
 
-uint16_t HSR04_derecho(void);
-uint16_t HSR04_delantero(void);
-uint16_t HSR04_izquierdo(void);
-# 5 "hcsr04.c" 2
+void HCSR04_IOC_ISR(void);
+
+uint16_t HCSR04_Derecho_Get(void);
+uint8_t HCSR04_Derecho_Valido(void);
+
+uint16_t HCSR04_Delantero_Get(void);
+uint8_t HCSR04_Delantero_Valido(void);
+
+uint16_t HCSR04_Izquierdo_Get(void);
+uint8_t HCSR04_Izquierdo_Valido(void);
+# 6 "hcsr04.c" 2
+# 1 "./tiempo.h" 1
 
 
 
 
 
 
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
+# 8 "./tiempo.h" 2
 
+void Tiempo_Init(void);
+void Tiempo_ISR(void);
+uint32_t Tiempo_Millis(void);
+_Bool Tiempo_Transcurrido(uint32_t inicio_ms, uint32_t duracion_ms);
+# 7 "hcsr04.c" 2
+# 19 "hcsr04.c"
 typedef enum
 {
-    SENSOR_DERECHO = 0,
-    SENSOR_DELANTERO,
-    SENSOR_IZQUIERDO
-} HCSR04_Canal;
+    HCSR04_IDLE = 0,
+    HCSR04_WAIT_RISE,
+    HCSR04_WAIT_FALL
+} HCSR04_Estado;
 
 
 
 
 
-void HCSR04_Init(void)
+static volatile uint8_t echo_derecho_activo = 0U;
+static volatile uint8_t echo_derecho_subida = 0U;
+static volatile uint8_t echo_derecho_completo = 0U;
+
+static volatile uint16_t echo_derecho_inicio = 0U;
+static volatile uint16_t echo_derecho_fin = 0U;
+
+
+
+
+
+static HCSR04_Estado estado = HCSR04_IDLE;
+
+static uint8_t sensor_actual = 0U;
+
+static uint32_t tiempo_disparo_ms = 0UL;
+static uint32_t ultimo_disparo_ms = 0UL;
+
+static uint16_t distancia_derecha_cm = 0U;
+static uint16_t distancia_delantera_cm = 0U;
+static uint16_t distancia_izquierda_cm = 0U;
+
+static uint8_t distancia_derecha_valida = 0U;
+static uint8_t distancia_delantera_valida = 0U;
+static uint8_t distancia_izquierda_valida = 0U;
+
+
+
+
+
+static uint8_t HCSR04_EnterCritical(void)
 {
+    uint8_t gie_anterior;
 
+    gie_anterior = INTCONbits.GIE;
+    INTCONbits.GIE = 0;
 
+    return gie_anterior;
+}
 
-
-    TMR1CLK = 0x01;
-
-    T1CONbits.CKPS = 0b00;
-    T1CONbits.RD16 = 1;
-    T1CONbits.ON = 0;
-
-    TMR1 = 0;
-
-
-
-
-
-
-
-    TRISEbits.TRISE1 = 0;
-    ANSELEbits.ANSELE1 = 0;
-    LATEbits.LATE1 = 0;
-
-    TRISCbits.TRISC6 = 1;
-    ANSELCbits.ANSELC6 = 0;
-
-
-
-
-
-
-
-    TRISDbits.TRISD4 = 0;
-    ANSELDbits.ANSELD4 = 0;
-    LATDbits.LATD4 = 0;
-
-    TRISDbits.TRISD5 = 1;
-    ANSELDbits.ANSELD5 = 0;
-
-
-
-
-
-
-
-    TRISDbits.TRISD6 = 0;
-    ANSELDbits.ANSELD6 = 0;
-    LATDbits.LATD6 = 0;
-
-    TRISDbits.TRISD3 = 1;
-    ANSELDbits.ANSELD3 = 0;
+static void HCSR04_ExitCritical(uint8_t gie_anterior)
+{
+    INTCONbits.GIE = gie_anterior;
 }
 
 
 
 
 
-static uint8_t HCSR04_LeerEcho(HCSR04_Canal canal)
+
+static uint16_t HCSR04_Timer1_Read(void)
 {
-    switch (canal)
+    uint8_t low;
+    uint8_t high;
+
+    low = TMR1L;
+    high = TMR1H;
+
+    return ((uint16_t)high << 8) | low;
+}
+
+
+
+
+
+static uint8_t HCSR04_Echo_Read(void)
+{
+    switch (sensor_actual)
     {
-        case SENSOR_DERECHO:
+        case 0U:
             return PORTCbits.RC6;
 
-        case SENSOR_DELANTERO:
+        case 1U:
             return PORTDbits.RD5;
 
-        case SENSOR_IZQUIERDO:
+        case 2U:
             return PORTDbits.RD3;
 
         default:
@@ -22226,11 +22250,11 @@ static uint8_t HCSR04_LeerEcho(HCSR04_Canal canal)
 
 
 
-static void HCSR04_Disparar(HCSR04_Canal canal)
+static void HCSR04_Disparar(void)
 {
-    switch (canal)
+    switch (sensor_actual)
     {
-        case SENSOR_DERECHO:
+        case 0U:
 
             LATEbits.LATE1 = 0;
             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
@@ -22239,9 +22263,10 @@ static void HCSR04_Disparar(HCSR04_Canal canal)
             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
 
             LATEbits.LATE1 = 0;
+
             break;
 
-        case SENSOR_DELANTERO:
+        case 1U:
 
             LATDbits.LATD4 = 0;
             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
@@ -22250,9 +22275,10 @@ static void HCSR04_Disparar(HCSR04_Canal canal)
             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
 
             LATDbits.LATD4 = 0;
+
             break;
 
-        case SENSOR_IZQUIERDO:
+        case 2U:
 
             LATDbits.LATD6 = 0;
             _delay((unsigned long)((4)*(4000000UL/4000000.0)));
@@ -22261,6 +22287,7 @@ static void HCSR04_Disparar(HCSR04_Canal canal)
             _delay((unsigned long)((10)*(4000000UL/4000000.0)));
 
             LATDbits.LATD6 = 0;
+
             break;
 
         default:
@@ -22272,65 +22299,375 @@ static void HCSR04_Disparar(HCSR04_Canal canal)
 
 
 
-static uint16_t HCSR04_MedirDistancia(HCSR04_Canal canal)
+static void HCSR04_GuardarResultado(uint16_t duracion_us)
 {
+    uint16_t distancia_cm;
+
+    distancia_cm = duracion_us / 58U;
+
+    switch (sensor_actual)
+    {
+        case 0U:
+            distancia_derecha_cm = distancia_cm;
+            distancia_derecha_valida = 1U;
+            break;
+
+        case 1U:
+            distancia_delantera_cm = distancia_cm;
+            distancia_delantera_valida = 1U;
+            break;
+
+        case 2U:
+            distancia_izquierda_cm = distancia_cm;
+            distancia_izquierda_valida = 1U;
+            break;
+
+        default:
+            break;
+    }
+}
+
+
+
+
+
+static void HCSR04_InvalidarResultado(void)
+{
+    switch (sensor_actual)
+    {
+        case 0U:
+            distancia_derecha_cm = 0U;
+            distancia_derecha_valida = 0U;
+            break;
+
+        case 1U:
+            distancia_delantera_cm = 0U;
+            distancia_delantera_valida = 0U;
+            break;
+
+        case 2U:
+            distancia_izquierda_cm = 0U;
+            distancia_izquierda_valida = 0U;
+            break;
+
+        default:
+            break;
+    }
+}
+
+
+
+
+
+static void HCSR04_SiguienteSensor(void)
+{
+    sensor_actual++;
+
+    if (sensor_actual > 2U)
+    {
+        sensor_actual = 0U;
+    }
+}
+
+
+
+
+
+void HCSR04_Init(void)
+{
+    uint8_t gie_anterior;
+
+    gie_anterior = HCSR04_EnterCritical();
+
+
+    T1CONbits.ON = 0;
+
+    TMR1CLK = 0x01;
+    T1CONbits.CKPS = 0b00;
+    T1CONbits.RD16 = 1;
+
+    TMR1 = 0;
+
+
+    TRISEbits.TRISE1 = 0;
+    ANSELEbits.ANSELE1 = 0;
+    LATEbits.LATE1 = 0;
+
+    TRISCbits.TRISC6 = 1;
+    ANSELCbits.ANSELC6 = 0;
+
+
+    TRISDbits.TRISD4 = 0;
+    ANSELDbits.ANSELD4 = 0;
+    LATDbits.LATD4 = 0;
+
+    TRISDbits.TRISD5 = 1;
+    ANSELDbits.ANSELD5 = 0;
+
+
+    TRISDbits.TRISD6 = 0;
+    ANSELDbits.ANSELD6 = 0;
+    LATDbits.LATD6 = 0;
+
+    TRISDbits.TRISD3 = 1;
+    ANSELDbits.ANSELD3 = 0;
+
+
+    IOCCPbits.IOCCP6 = 1;
+    IOCCNbits.IOCCN6 = 1;
+    IOCCFbits.IOCCF6 = 0;
+
+    echo_derecho_activo = 0U;
+    echo_derecho_subida = 0U;
+    echo_derecho_completo = 0U;
+
+    echo_derecho_inicio = 0U;
+    echo_derecho_fin = 0U;
+
+    distancia_derecha_cm = 0U;
+    distancia_delantera_cm = 0U;
+    distancia_izquierda_cm = 0U;
+
+    distancia_derecha_valida = 0U;
+    distancia_delantera_valida = 0U;
+    distancia_izquierda_valida = 0U;
+
+    estado = HCSR04_IDLE;
+    sensor_actual = 0U;
+
+    tiempo_disparo_ms = 0UL;
+    ultimo_disparo_ms = Tiempo_Millis() - 70UL;
+
+    PIE0bits.IOCIE = 1;
+
+    HCSR04_ExitCritical(gie_anterior);
+}
+
+
+
+
+
+
+void HCSR04_IOC_ISR(void)
+{
+    if (IOCCFbits.IOCCF6)
+    {
+        if (echo_derecho_activo &&
+            (sensor_actual == 0U))
+        {
+            if (PORTCbits.RC6)
+            {
+                if (!echo_derecho_subida)
+                {
+                    echo_derecho_inicio = HCSR04_Timer1_Read();
+                    echo_derecho_subida = 1U;
+                }
+            }
+            else
+            {
+                if (echo_derecho_subida)
+                {
+                    echo_derecho_fin = HCSR04_Timer1_Read();
+
+                    T1CONbits.ON = 0;
+
+                    echo_derecho_activo = 0U;
+                    echo_derecho_completo = 1U;
+                }
+            }
+        }
+
+        IOCCFbits.IOCCF6 = 0;
+    }
+}
+
+
+
+
+
+
+void HCSR04_Task(void)
+{
+    uint32_t ahora_ms;
+
+    uint16_t inicio;
+    uint16_t fin;
     uint16_t duracion_us;
 
-    HCSR04_Disparar(canal);
+    uint8_t gie_anterior;
+    uint8_t medicion_terminada = 0U;
+    uint8_t timeout = 0U;
+
+    ahora_ms = Tiempo_Millis();
 
 
 
-    TMR1 = 0;
-    T1CONbits.ON = 1;
 
-    while (HCSR04_LeerEcho(canal) == 0U)
+
+    gie_anterior = HCSR04_EnterCritical();
+
+    if (echo_derecho_completo)
     {
-        if (TMR1 >= 30000U)
+        inicio = echo_derecho_inicio;
+        fin = echo_derecho_fin;
+
+        echo_derecho_completo = 0U;
+
+        estado = HCSR04_IDLE;
+        medicion_terminada = 1U;
+    }
+
+    HCSR04_ExitCritical(gie_anterior);
+
+    if (medicion_terminada)
+    {
+        duracion_us = (uint16_t)(fin - inicio);
+
+        HCSR04_GuardarResultado(duracion_us);
+        HCSR04_SiguienteSensor();
+    }
+
+
+
+
+
+    if ((estado == HCSR04_WAIT_RISE) ||
+        (estado == HCSR04_WAIT_FALL))
+    {
+        if (sensor_actual != 0U)
         {
-            T1CONbits.ON = 0;
-            return 0U;
+            uint8_t echo_actual;
+
+            echo_actual = HCSR04_Echo_Read();
+
+            if ((estado == HCSR04_WAIT_RISE) && echo_actual)
+            {
+                inicio = HCSR04_Timer1_Read();
+
+                estado = HCSR04_WAIT_FALL;
+            }
+            else if ((estado == HCSR04_WAIT_FALL) && !echo_actual)
+            {
+                fin = HCSR04_Timer1_Read();
+
+                T1CONbits.ON = 0;
+
+                duracion_us = (uint16_t)(fin - inicio);
+
+                HCSR04_GuardarResultado(duracion_us);
+
+                estado = HCSR04_IDLE;
+
+                HCSR04_SiguienteSensor();
+            }
         }
     }
 
 
 
-    T1CONbits.ON = 0;
-    TMR1 = 0;
-    T1CONbits.ON = 1;
 
-    while (HCSR04_LeerEcho(canal) == 1U)
+
+    if ((estado == HCSR04_WAIT_RISE) ||
+        (estado == HCSR04_WAIT_FALL))
     {
-        if (TMR1 >= 30000U)
+        if ((ahora_ms - tiempo_disparo_ms) >= 30UL)
         {
-            T1CONbits.ON = 0;
-            return 0U;
+            gie_anterior = HCSR04_EnterCritical();
+
+            if ((estado == HCSR04_WAIT_RISE) ||
+                (estado == HCSR04_WAIT_FALL))
+            {
+                echo_derecho_activo = 0U;
+                echo_derecho_subida = 0U;
+                echo_derecho_completo = 0U;
+
+                T1CONbits.ON = 0;
+
+                IOCCFbits.IOCCF6 = 0;
+
+                estado = HCSR04_IDLE;
+
+                timeout = 1U;
+            }
+
+            HCSR04_ExitCritical(gie_anterior);
+
+            if (timeout)
+            {
+                HCSR04_InvalidarResultado();
+                HCSR04_SiguienteSensor();
+            }
         }
     }
 
-    T1CONbits.ON = 0;
-
-    duracion_us = TMR1;
 
 
 
-    return duracion_us / 58U;
+
+    if (estado == HCSR04_IDLE)
+    {
+        if ((ahora_ms - ultimo_disparo_ms) >= 70UL)
+        {
+            gie_anterior = HCSR04_EnterCritical();
+
+            echo_derecho_activo = 0U;
+            echo_derecho_subida = 0U;
+            echo_derecho_completo = 0U;
+
+            IOCCFbits.IOCCF6 = 0;
+
+            T1CONbits.ON = 0;
+            TMR1 = 0;
+
+            tiempo_disparo_ms = ahora_ms;
+            ultimo_disparo_ms = ahora_ms;
+
+            estado = HCSR04_WAIT_RISE;
+
+            if (sensor_actual == 0U)
+            {
+                echo_derecho_activo = 1U;
+            }
+
+            T1CONbits.ON = 1;
+
+            HCSR04_ExitCritical(gie_anterior);
+
+            HCSR04_Disparar();
+        }
+    }
 }
 
 
 
 
 
-uint16_t HSR04_derecho(void)
+uint16_t HCSR04_Derecho_Get(void)
 {
-    return HCSR04_MedirDistancia(SENSOR_DERECHO);
+    return distancia_derecha_cm;
 }
 
-uint16_t HSR04_delantero(void)
+uint8_t HCSR04_Derecho_Valido(void)
 {
-    return HCSR04_MedirDistancia(SENSOR_DELANTERO);
+    return distancia_derecha_valida;
 }
 
-uint16_t HSR04_izquierdo(void)
+uint16_t HCSR04_Delantero_Get(void)
 {
-    return HCSR04_MedirDistancia(SENSOR_IZQUIERDO);
+    return distancia_delantera_cm;
+}
+
+uint8_t HCSR04_Delantero_Valido(void)
+{
+    return distancia_delantera_valida;
+}
+
+uint16_t HCSR04_Izquierdo_Get(void)
+{
+    return distancia_izquierda_cm;
+}
+
+uint8_t HCSR04_Izquierdo_Valido(void)
+{
+    return distancia_izquierda_valida;
 }
